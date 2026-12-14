@@ -364,3 +364,9 @@ CASTS_L1.p10_ronaldinho02 = { title: "BRASIL × INGLATERRA · SHIZUOKA · 21/06/
     beck: { label: "BECKHAM", skin: "clara", hair: "loiro", style: "espetado", build: AD52, note: "capitão, cabelo moicano curto" },
     en2: { label: "INGLATERRA 2", skin: "clara", hair: "castanho", style: "curto", build: AD52 }, en3: { label: "INGLATERRA 3", skin: "negra", hair: "preto", style: "raspado", build: AD52 } })],
   ["arbitragem", { ref: { kit: REF66, label: "ÁRBITRO", skin: "clara", hair: "escuro", style: "curto", build: AD52 } }] ] };
+
+// #65 · Jean-Marc Bosman (decisão de 15/12/1995). Sem escudo do Liège; agasalho genérico. Aparência aproximada (cabelo escuro médio, 25 anos em 1990).
+CASTS_L1.p65_bosman = { title: "BOSMAN · 1990–1995 · A DECISÃO", groups: [
+  ["Bosman", { bos: { kit: TRACK, label: "BOSMAN (25)", skin: "clara", hair: "escuro", style: "medio", build: AD52, note: "cabelo escuro médio; aparência aproximada" } }],
+  ["jogadores genéricos", team(WHT94, { p1: { label: "JOGADOR 1", skin: "negra", hair: "preto", style: "curto", build: AD52 }, p2: { label: "JOGADOR 2", skin: "clara", hair: "loiro", style: "curto", build: AD52 },
+    p3: { kit: REDG, label: "JOGADOR 3", skin: "media", hair: "castanho", style: "medio", build: AD52 } })] ] };
