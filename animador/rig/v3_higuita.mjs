@@ -22,8 +22,8 @@ const q = (sec) => Math.round(sec * 24) + D0;
 const QA = SEG[SEG.length - 1][0], QB = SEG[SEG.length - 1][1];
 export const N = q(QB) + Math.round(0.6 * 24);
 // marcas dentro das falas (provisórias; medir no wav montado)
-const L4 = SEG[4], T_DIVE = L4[0] + 0.2, T_HEEL = L4[0] + (L4[1] - L4[0]) * 0.62, T_UPS = L4[0] + (L4[1] - L4[0]) * 0.8;
-const L3 = SEG[3], T_HANDS = L3[0] + (L3[1] - L3[0]) * 0.75;
+// marcas medidas no wav montado (alinhamento por palavra, 14/12): "hands" 12.57 · "heels" 16.53 · "upside" 17.20
+const L3 = SEG[3], T_HANDS = 12.57, T_HEEL = 16.53, T_UPS = 17.2, T_DIVE = T_HEEL - 1.1;
 export const FRZ = 18;   // freeze de 18 quadros no toque do calcanhar
 export const TL = { N, starts: SEG.map(([a]) => q(a)), ends: SEG.map(([, b]) => q(b)), qOn: q(QA) - 6, loopAt: N, virada: q(T_HEEL), silence: [q(L3[1]) + 2, q(L3[1]) + 8] };
 export const FREEZE = [];
@@ -148,7 +148,7 @@ function shScorp(l, len, kD, kHeel, kUps) { const c = camBlock(l, len, [{ s0: 1.
   else s += sc.svg;
   // a bola: desce até os calcanhares; no toque volta para a direita, alto
   let bx, by; const hit = [sc.heel[0] + 24, sc.heel[1] - 52];
-  if (lf < kHeel) { const k = clamp((lf + 20) / (kHeel + 20)); bx = lerp(700, hit[0], k); by = lerp(-60, hit[1], k ** 1.4); }
+  if (lf < kHeel) { const k = clamp((lf - (kHeel - 34)) / 34), k0 = clamp(lf / (kHeel - 34)); bx = lerp(lerp(980, 860, k0), hit[0], k); by = lerp(lerp(-40, 180, k0), hit[1], k ** 1.3); }
   else { const k = clamp(after / 26); bx = hit[0] + 900 * k; by = hit[1] - 600 * Math.sin(Math.PI * k * 0.7); }
   s += bola(bx, by, 34, { ang: lf * 12, ground: GY });
   if (frz) s += `<circle cx="${f2(hit[0])}" cy="${f2(hit[1])}" r="${f2(60 + 4 * (l - kHeel))}" fill="none" stroke="#fff" stroke-width="${f2(Math.max(0, 10 - (l - kHeel) * 0.5))}" stroke-opacity="${f2(0.6 * (1 - (l - kHeel) / FRZ))}"/>`;

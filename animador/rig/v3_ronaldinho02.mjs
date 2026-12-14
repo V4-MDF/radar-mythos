@@ -25,7 +25,8 @@ const QA = SEG[SEG.length - 1][0], QB = SEG[SEG.length - 1][1];
 export const N = q(QB) + Math.round(0.6 * 24);
 const mid = (i, k) => SEG[i][0] + (SEG[i][1] - SEG[i][0]) * k;
 // marcas dentro das falas (provisórias; medir no wav montado)
-const T_HIT = mid(4, 0.55), T_OVER = mid(5, 0.5), T_IN = mid(5, 0.85), T_RED = mid(6, 0.5), T_FLUKE = mid(8, 0.6);
+// marcas medidas no wav montado (alinhamento por palavra, 14/12): "hits" 18.66 · "over the keeper" 21.6 · "drops" 22.96 · "sent" 25.67 · "Beckham" 33.78
+const T_HIT = 18.66, T_OVER = 21.6, T_IN = 23.0, T_RED = 25.67, T_FLUKE = 33.78;
 export const FRZ = 18;
 export const TL = { N, starts: SEG.map(([a]) => q(a)), ends: SEG.map(([, b]) => q(b)), qOn: q(QA) - 6, loopAt: N, virada: q(T_IN), silence: [q(SEG[4][1]) + 1, q(SEG[4][1]) + 13] };
 export const FREEZE = [];
@@ -177,11 +178,12 @@ function shTears(l, len) { const c = camBlock(l, len, [{ s0: 1.0, s1: 1.08, y0: 
   return c.open + s + dust(l, 1920, 12, "#cfd8ff") + c.close + SHADE(720, 0.6); }
 
 // ---------- 8 · tela dividida: as duas versões (citações exatas) ----------
-function shQuotes(l, len, kF) { const c = camBlock(l, len, [{ s0: 1.0, s1: 1.04 }], 540, 1000), split = BZ.out(clamp(l / 10));
+function shQuotes(l, len, kF) { const c = camBlock(l, len, [{ s0: 1.0, s1: 1.09, y0: 0, y1: 24 }], 540, 1000), split = BZ.out(clamp(l / 10)), dl = 22 * Math.sin(l * 0.08), dr = 22 * Math.sin(l * 0.08 + 2.1);
   let s = `<clipPath id="qL"><rect x="0" y="0" width="${f2(540 * split)}" height="1920"/></clipPath><clipPath id="qR"><rect x="${f2(1080 - 540 * clamp((l - kF + 18) / 10))}" y="0" width="540" height="1920"/></clipPath>`;
   s += `<rect width="1080" height="1920" fill="#0b1226"/>`;
-  s += `<g clip-path="url(#qL)"><rect width="540" height="1920" fill="#12306e"/>` + ronFace({ mouth: "grin", eyes: "happy", brow: 0.7 }, l, { cx: 270, hy: 1030, s: 2.3 }) + `</g>`;
-  s += `<g clip-path="url(#qR)"><rect x="540" width="540" height="1920" fill="#3a3f4c"/>` + face(C.beck, { mouth: "press", brow: -0.4 }, l, { cx: 810, hy: 1030, s: 2.3 }) + `</g>`;
+  s += `<g clip-path="url(#qL)"><rect width="540" height="1920" fill="#12306e"/>` + ronFace({ mouth: "grin", eyes: "happy", brow: 0.7 }, l, { cx: 270 + dl, hy: 1030 - 0.6 * dr, s: 2.3 }) + dust(l, 1920, 10, "#cfe0ff") + `</g>`;
+  s += `<g clip-path="url(#qR)"><rect x="540" width="540" height="1920" fill="#3a3f4c"/>` + face(C.beck, { mouth: "press", brow: -0.4 }, l, { cx: 810 + dr, hy: 1030 - 0.6 * dl, s: 2.3 }) + dust(l + 40, 1920, 10, "#f4f4f0") + `</g>`;
+  const sw = ((l * 14) % 1800) - 400; s += `<path d="M${f2(sw)},0 L${f2(sw + 260)},0 L${f2(sw - 340)},1920 L${f2(sw - 600)},1920 Z" fill="#fff" fill-opacity="0.07"/>`;   // faixa de luz varrendo os dois painéis
   s += `<rect x="535" y="0" width="10" height="1920" fill="#f4f4f0" opacity="${f2(split)}"/>`;
   return c.open + s + c.close + SHADE(720, 0.55); }
 function quotesTxt(l, kF) {
