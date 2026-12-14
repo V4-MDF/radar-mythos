@@ -162,3 +162,9 @@ export const KITMAN = kit({ base: "#2a2f3a", line: "#0b0d14", shc: "#04060a", sh
 // #83 regra do recuo: time genérico de vermelho (sem escudo, sem país)
 export const REDG = kit({ base: "#c8202a", line: "#5a0612", shc: "#2a0005", sho: 0.28, hem: "#b81a24", collar: crew("#f4f4f0", 9), cuff: "#f4f4f0",
   name: "", number: " ", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#f4f4f0", "#c8202a", "#8a919c"), sock: sock("#c8202a", "#f4f4f0", "#5a0612") });
+
+// Brasil 2002 reserva (azul, gola e punhos brancos, número branco; calção branco, meião branco) — usada nas quartas contra a Inglaterra (Shizuoka, 21/06/2002)
+export const BRA02A = kit({ base: "#1f4fc0", line: "#0b1f5a", shc: "#06123a", sho: 0.28, rim: "#7fa0ff", rimo: 0.3, hem: "#1b46ad", collar: crew("#f4f4f0", 10, "#f2c400"), cuff: "#f4f4f0",
+  name: "", number: "11", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#f4f4f0", "#1f4fc0", "#8a919c"), sock: sock("#f4f4f0", "#1f4fc0", "#8a919c") });
+export const BRA02A0 = kit({ base: "#1f4fc0", line: "#0b1f5a", shc: "#06123a", sho: 0.28, rim: "#7fa0ff", rimo: 0.3, hem: "#1b46ad", collar: crew("#f4f4f0", 10, "#f2c400"), cuff: "#f4f4f0",
+  name: "", number: " ", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#f4f4f0", "#1f4fc0", "#8a919c"), sock: sock("#f4f4f0", "#1f4fc0", "#8a919c") });

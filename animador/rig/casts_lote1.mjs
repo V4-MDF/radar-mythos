@@ -1,7 +1,7 @@
 // Elencos do lote 1 (roteiros 7–18): traços de fotos da época sobre o rosto estilizado do rig.
 import { BVB2223, MUN0304 } from "./kits2.mjs";
 import { M0523, SCP0203 } from "./kits3.mjs";
-import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG } from "./kits5.mjs";
+import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0 } from "./kits5.mjs";
 import { BAR8283, RMA8283, MUN9899, BAY99, BAY2223, TEE_YEL, COACH, SUIT, REF, gk, POR04, POR16, GRE04, BRA21, ARG21 } from "./kits4.mjs";
 import { player } from "./chars.mjs";
 const team = (kit, list) => Object.fromEntries(Object.entries(list).map(([k, t]) => [k, { kit, ...t }]));
@@ -347,3 +347,20 @@ CASTS_L1.p10_neymar = { title: "BRASIL 2014 · A CAMISA SEM O JOGADOR", groups: 
   ["Alemanha 2014", team(GER14A, { ger: { label: "ALEMANHA", skin: "clara", hair: "loiro", style: "curto" }, ger2: { label: "ALEMANHA 2", skin: "clara", hair: "castanho", style: "curto" } })],
   ["Casa", team(HOODIE, { neyhome: { label: "NEYMAR EM CASA", skin: "media", hair: "preto", style: "espetado" } })],
   ["Colômbia", team(REF74, { col: { label: "ADVERSÁRIO (silhueta)", skin: "media", hair: "preto", style: "curto" } })] ] };
+
+// #81 · Higuita, o escorpião (Wembley, 06/09/1995). Camisa do goleiro genérica (não confirmada a cor real): laranja com detalhes pretos, sem escudo.
+CASTS_L1.p81_higuita = { title: "INGLATERRA × COLÔMBIA · WEMBLEY · 06/09/1995 · O ESCORPIÃO", groups: [
+  ["Colômbia 1995", team(COL90, { higuita: { label: "HIGUITA", kit: gk("#e8662a", "#1b1d22", "1"), skin: "morena", hair: "preto", style: "afro", beard: "bigode", build: AD52, note: "cabelo cacheado volumoso, bigode" },
+    zag: { label: "ZAGUEIRO", skin: "negra", hair: "preto", style: "curto", build: AD52 } })],
+  ["Inglaterra (genérico)", team(WHT94, { cruza: { label: "MEIA INGLÊS", skin: "clara", hair: "castanho", style: "curto", build: AD52, note: "o cruzamento; sem nome" },
+    ata: { label: "ATACANTE", skin: "clara", hair: "loiro", style: "curto", build: AD52 } })] ] };
+
+// #10 · Ronaldinho × o goleiro inglês, quartas da Copa 2002 (Shizuoka, 21/06/2002, Brasil 2–1). O Brasil jogou de AZUL (a 11 do Ronaldinho);
+// Inglaterra de branco. Goleiro inglês: rabo de cavalo e bigode, uniforme de goleiro genérico (cor real não confirmada), sem nome nas costas.
+CASTS_L1.p10_ronaldinho02 = { title: "BRASIL × INGLATERRA · SHIZUOKA · 21/06/2002 · A FALTA", groups: [
+  ["Brasil 2002 (azul)", team(BRA02A, { ron: { ...RON, kit: BRA02A, number: "11" }, br2: { kit: BRA02A0, label: "BRASIL 2", skin: "negra", hair: "preto", style: "raspado", build: AD52 },
+    br3: { kit: BRA02A0, label: "BRASIL 3", skin: "morena", hair: "preto", style: "curto", build: AD52 } })],
+  ["Inglaterra 2002", team(ENG06, { gk: { kit: gk("#3b4150", "#c9cdd6", " "), label: "GOLEIRO INGLÊS", skin: "clara", hair: "escuro", style: "longo", beard: "bigode", build: AD52, note: "rabo de cavalo, bigode" },
+    beck: { label: "BECKHAM", skin: "clara", hair: "loiro", style: "espetado", build: AD52, note: "capitão, cabelo moicano curto" },
+    en2: { label: "INGLATERRA 2", skin: "clara", hair: "castanho", style: "curto", build: AD52 }, en3: { label: "INGLATERRA 3", skin: "negra", hair: "preto", style: "raspado", build: AD52 } })],
+  ["arbitragem", { ref: { kit: REF66, label: "ÁRBITRO", skin: "clara", hair: "escuro", style: "curto", build: AD52 } }] ] };
