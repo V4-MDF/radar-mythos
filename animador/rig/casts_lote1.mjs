@@ -1,7 +1,7 @@
 // Elencos do lote 1 (roteiros 7–18): traços de fotos da época sobre o rosto estilizado do rig.
 import { BVB2223, MUN0304 } from "./kits2.mjs";
 import { M0523, SCP0203 } from "./kits3.mjs";
-import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0, NOR9, SKY9, RED7, TEENAVY } from "./kits5.mjs";
+import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0, NOR9, SKY9, RED7, TEENAVY, CRO98AZ, SEN02 } from "./kits5.mjs";
 import { BAR8283, RMA8283, MUN9899, BAY99, BAY2223, TEE_YEL, COACH, SUIT, REF, gk, POR04, POR16, GRE04, BRA21, ARG21 } from "./kits4.mjs";
 import { player } from "./chars.mjs";
 const team = (kit, list) => Object.fromEntries(Object.entries(list).map(([k, t]) => [k, { kit, ...t }]));
@@ -381,3 +381,8 @@ CASTS_L1.p78_haaland = { title: "HAALAND · 5 COISAS ESTRANHAS", groups: [
 CASTS_L1.p84_evra = { title: "O ALMOÇO NA CASA DO RONALDO · RELATO DO EVRA", groups: [
   ["dupla", { cr: { kit: RED7, label: "RONALDO (7)", skin: "media", hair: "escuro", style: "espetado", build: AD52, note: "topete, maxilar marcado" },
     ev: { kit: TEENAVY, label: "EVRA", skin: "negra", hair: "preto", style: "raspado", beard: "rala", build: AD52, note: "cabeça raspada, barba rala" } }] ] };
+
+// #28 · corte Croácia 1998: o Šuker de perto na reserva AZUL (a das quartas contra a Alemanha, igual ao vídeo publicado) e um jogador genérico do Senegal 2002 (só na pergunta).
+CASTS_L1.p28_cro = { title: "CROÁCIA 1998 · O PAÍS DE 7 ANOS", groups: [
+  ["dupla", { suker: { kit: CRO98AZ, label: "ŠUKER (9)", skin: "clara", hair: "escuro", style: "medio", beard: "rala", build: AD52, note: "cabelo escuro, rosto fino, bigode leve" },
+    sen: { kit: SEN02, label: "SENEGAL 2002", skin: "negra", hair: "preto", style: "raspado", build: AD52, note: "genérico, sem nome" } }] ] };

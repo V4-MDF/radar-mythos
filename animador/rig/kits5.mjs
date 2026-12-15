@@ -180,3 +180,18 @@ export const RED7 = kit({ base: "#c8102e", line: "#7a0a1c", shc: "#4a0610", sho:
   name: "", number: "7", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#f4f4f0", "#c8102e", "#8a919c"), sock: sock("#16181a", "#c8102e", "#0b0d14") });
 export const TEENAVY = kit({ base: "#1f3a6e", line: "#0e1f42", shc: "#081428", sho: 0.3, rim: "#6a8ad0", rimo: 0.25, hem: "#1a3262", collar: crew("#1a3262", 8, "#1a3262"), cuff: "#1a3262",
   name: "", number: " ", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#3a3f4a", "#3a3f4a", "#2a2e36"), sock: sock("#f4f4f0", "#f4f4f0", "#c8ccd4") });
+// Croácia 1998 · reserva AZUL (quartas contra a Alemanha), versão para o rosto de perto: corpo azul, painéis laterais em xadrez
+// vermelho e branco com friso azul-marinho, gola branca com friso vermelho; o 9 na frente. Sem escudo.
+const CZ = { body: "#1a50c2", navy: "#12307e", red: "#c8192f", white: "#f7f7f4", line: "#0a2366" };
+const croSide = (s) => { const out = []; const x0 = s > 0 ? 0.92 : -1.32, w = 0.2;
+  out.push({ pts: rect(s > 0 ? 0.86 : -0.92, s > 0 ? 0.92 : -0.86, -0.3, 1.3), fill: CZ.navy });
+  for (let c = 0; c < 2; c++) for (let r = 0; r < 9; r++) out.push({ pts: rect(x0 + c * w, x0 + (c + 1) * w, -0.3 + r * 0.18, -0.3 + (r + 1) * 0.18), fill: (r + c) % 2 ? CZ.white : CZ.red });
+  return out; };
+const croPanels = [...croSide(1), ...croSide(-1)];
+export const CRO98AZ = kit({ base: CZ.body, line: CZ.line, shc: "#06143f", sho: 0.28, rim: "#9cc0ff", rimo: 0.4, hem: "#123a9c", collar: crew(CZ.white, 10, CZ.red), cuff: CZ.white,
+  front: croPanels, back: croPanels, side: croPanels,
+  name: "ŠUKER", number: "9", nameStyle: { fill: CZ.white, stroke: CZ.line, sw: 0.05 }, numStyle: { fill: CZ.white, stroke: CZ.line, sw: 0.05 },
+  shorts: shorts("#f4f4f1", CZ.body, "#7a8290"), sock: sock(CZ.body, CZ.red, "#0b1a42") });
+// Senegal 2002 (estreia na Copa, 1–0 na França): branca com gola verde e friso amarelo, punho vermelho. Sem escudo.
+export const SEN02 = kit({ base: "#f6f6f2", line: "#5d6670", shc: "#1d2430", sho: 0.16, hem: "#e2e4e6", collar: crew("#0b8a3e", 10, "#f5c800"), cuff: "#e0261c",
+  name: "", number: " ", numStyle: { fill: "#0b8a3e" }, shorts: shorts("#f6f6f2", "#0b8a3e", "#7a8290"), sock: sock("#f6f6f2", "#0b8a3e", "#7a8290") });
