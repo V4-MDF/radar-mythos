@@ -195,3 +195,9 @@ export const CRO98AZ = kit({ base: CZ.body, line: CZ.line, shc: "#06143f", sho: 
 // Senegal 2002 (estreia na Copa, 1–0 na França): branca com gola verde e friso amarelo, punho vermelho. Sem escudo.
 export const SEN02 = kit({ base: "#f6f6f2", line: "#5d6670", shc: "#1d2430", sho: 0.16, hem: "#e2e4e6", collar: crew("#0b8a3e", 10, "#f5c800"), cuff: "#e0261c",
   name: "", number: " ", numStyle: { fill: "#0b8a3e" }, shorts: shorts("#f6f6f2", "#0b8a3e", "#7a8290"), sock: sock("#f6f6f2", "#0b8a3e", "#7a8290") });
+// #80 ranking de viradas: Liverpool genérico de vermelho com braçadeira (o capitão de 2005), Deportivo 2004 (branca com listras azuis). Sem escudo.
+export const LIV05C = kit({ base: "#c8202a", line: "#5a0612", shc: "#2a0005", sho: 0.28, hem: "#b81a24", collar: crew("#f4f4f0", 9), cuff: "#f4f4f0",
+  name: "", number: " ", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#c8202a", "#f4f4f0", "#5a0612"), sock: sock("#c8202a", "#f4f4f0", "#5a0612"), armband: "#e8b400" });
+const depStripes = [-1.3, -0.82, -0.34, 0.14, 0.62, 1.1].map((x) => ({ pts: rect(x, x + 0.24, -0.3, 1.3), fill: "#1f4fa8" }));
+export const DEP04 = kit({ base: "#f6f6f2", line: "#2a3a6a", shc: "#0a1530", sho: 0.2, hem: "#e6e6e2", collar: crew("#1f4fa8", 9), cuff: "#1f4fa8",
+  front: depStripes, back: depStripes, side: depStripes, name: "", number: " ", numStyle: { fill: "#1f4fa8" }, shorts: shorts("#1f4fa8", "#f6f6f2", "#0a1530"), sock: sock("#1f4fa8", "#f6f6f2", "#0a1530") });

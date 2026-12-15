@@ -1,7 +1,7 @@
 // Elencos do lote 1 (roteiros 7–18): traços de fotos da época sobre o rosto estilizado do rig.
-import { BVB2223, MUN0304 } from "./kits2.mjs";
+import { BVB2223, MUN0304, BAR1617 } from "./kits2.mjs";
 import { M0523, SCP0203 } from "./kits3.mjs";
-import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0, NOR9, SKY9, RED7, TEENAVY, CRO98AZ, SEN02 } from "./kits5.mjs";
+import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0, NOR9, SKY9, RED7, TEENAVY, CRO98AZ, SEN02, LIV05C, DEP04 } from "./kits5.mjs";
 import { BAR8283, RMA8283, MUN9899, BAY99, BAY2223, TEE_YEL, COACH, SUIT, REF, gk, POR04, POR16, GRE04, BRA21, ARG21 } from "./kits4.mjs";
 import { player } from "./chars.mjs";
 const team = (kit, list) => Object.fromEntries(Object.entries(list).map(([k, t]) => [k, { kit, ...t }]));
@@ -386,3 +386,14 @@ CASTS_L1.p84_evra = { title: "O ALMOÇO NA CASA DO RONALDO · RELATO DO EVRA", g
 CASTS_L1.p28_cro = { title: "CROÁCIA 1998 · O PAÍS DE 7 ANOS", groups: [
   ["dupla", { suker: { kit: CRO98AZ, label: "ŠUKER (9)", skin: "clara", hair: "escuro", style: "medio", beard: "rala", build: AD52, note: "cabelo escuro, rosto fino, bigode leve" },
     sen: { kit: SEN02, label: "SENEGAL 2002", skin: "negra", hair: "preto", style: "raspado", build: AD52, note: "genérico, sem nome" } }] ] };
+
+// #80 · ranking de viradas: os três rostos do gancho (Neymar 2017, Gerrard 2005, Origi 2019) e figurantes sem nome. Camisas lisas nas cores, sem escudo.
+CASTS_L1.p80_viradas = { title: "RANKING · AS 5 MAIORES VIRADAS", groups: [
+  ["heróis", { ney: { kit: BAR1617, number: "11", name: "NEYMAR JR", label: "NEYMAR (2017)", skin: "media", hair: "loiro", style: "espetado", build: AD52, note: "topo descolorido em 2017" },
+    ger: { kit: LIV05C, label: "GERRARD (2005)", skin: "clara", hair: "castanho", style: "curto", build: AD52, note: "capitão, braçadeira" },
+    ori: { kit: REDG, label: "ORIGI (2019)", skin: "negra", hair: "preto", style: "curto", beard: "rala", build: AD52 } }],
+  ["figurantes", { mil: { kit: MILHOME, label: "MILAN (genérico)", skin: "clara", hair: "escuro", style: "curto", beard: "rala", build: AD52 },
+    lat: { kit: REDG, label: "LATERAL (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    gk: { kit: gk("#2a7a3a", "#1b1d22", "1"), label: "GOLEIRO (genérico)", skin: "clara", hair: "loiro", style: "curto", build: AD52 },
+    zag: { kit: BAR0405, label: "ZAGUEIRO (genérico)", skin: "media", hair: "preto", style: "curto", build: AD52 },
+    bar: { kit: BAR1617, number: " ", name: "", label: "BARCELONA (genérico, o gol do 6–1)", skin: "clara", hair: "escuro", style: "espetado", beard: "rala", build: AD52 } }] ] };
