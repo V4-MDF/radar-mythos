@@ -168,3 +168,9 @@ export const BRA02A = kit({ base: "#1f4fc0", line: "#0b1f5a", shc: "#06123a", sh
   name: "", number: "11", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#f4f4f0", "#1f4fc0", "#8a919c"), sock: sock("#f4f4f0", "#1f4fc0", "#8a919c") });
 export const BRA02A0 = kit({ base: "#1f4fc0", line: "#0b1f5a", shc: "#06123a", sho: 0.28, rim: "#7fa0ff", rimo: 0.3, hem: "#1b46ad", collar: crew("#f4f4f0", 10, "#f2c400"), cuff: "#f4f4f0",
   name: "", number: " ", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#f4f4f0", "#1f4fc0", "#8a919c"), sock: sock("#f4f4f0", "#1f4fc0", "#8a919c") });
+
+// Haaland (#78): Noruega vermelha com o 9 (sem escudo) e azul-celeste liso com o 9 (clube, sem escudo nem patrocinador)
+export const NOR9 = kit({ base: "#c8102e", line: "#7a0a1c", shc: "#4a0610", sho: 0.28, rim: "#ff7a8a", rimo: 0.3, hem: "#b00e28", collar: crew("#f4f4f0", 10, "#0b2a6b"), cuff: "#f4f4f0",
+  name: "", number: "9", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#f4f4f0", "#c8102e", "#8a919c"), sock: sock("#0b2a6b", "#f4f4f0", "#061a44") });
+export const SKY9 = kit({ base: "#5aa2d6", line: "#2a6a9a", shc: "#1a4a70", sho: 0.25, rim: "#cfe8ff", rimo: 0.3, hem: "#5aa2d4", collar: crew("#0b1f4a", 10, "#6cb4e4"), cuff: "#0b1f4a",
+  name: "", number: "9", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#f4f4f0", "#6cb4e4", "#8a919c"), sock: sock("#6cb4e4", "#f4f4f0", "#2a6a9a") });

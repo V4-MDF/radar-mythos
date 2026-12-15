@@ -1,7 +1,7 @@
 // Elencos do lote 1 (roteiros 7–18): traços de fotos da época sobre o rosto estilizado do rig.
 import { BVB2223, MUN0304 } from "./kits2.mjs";
 import { M0523, SCP0203 } from "./kits3.mjs";
-import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0 } from "./kits5.mjs";
+import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0, NOR9, SKY9 } from "./kits5.mjs";
 import { BAR8283, RMA8283, MUN9899, BAY99, BAY2223, TEE_YEL, COACH, SUIT, REF, gk, POR04, POR16, GRE04, BRA21, ARG21 } from "./kits4.mjs";
 import { player } from "./chars.mjs";
 const team = (kit, list) => Object.fromEntries(Object.entries(list).map(([k, t]) => [k, { kit, ...t }]));
@@ -370,3 +370,9 @@ CASTS_L1.p65_bosman = { title: "BOSMAN · 1990–1995 · A DECISÃO", groups: [
   ["Bosman", { bos: { kit: TRACK, label: "BOSMAN (25)", skin: "clara", hair: "escuro", style: "medio", build: AD52, note: "cabelo escuro médio; aparência aproximada" } }],
   ["jogadores genéricos", team(WHT94, { p1: { label: "JOGADOR 1", skin: "negra", hair: "preto", style: "curto", build: AD52 }, p2: { label: "JOGADOR 2", skin: "clara", hair: "loiro", style: "curto", build: AD52 },
     p3: { kit: REDG, label: "JOGADOR 3", skin: "media", hair: "castanho", style: "medio", build: AD52 } })] ] };
+
+// #78 · Haaland: 5 coisas estranhas. Coque loiro alto, maxilar largo, olhos claros; sem escudo.
+CASTS_L1.p78_haaland = { title: "HAALAND · 5 COISAS ESTRANHAS", groups: [
+  ["Haaland", { haa: { kit: SKY9, label: "HAALAND (azul, 9)", skin: "clara", hair: "loiro", style: "coque", build: AD52, note: "coque loiro alto, maxilar largo" },
+    haaN: { kit: NOR9, label: "HAALAND (Noruega, 9)", skin: "clara", hair: "loiro", style: "coque", build: AD52 },
+    baby: { kit: TEE_YEL, label: "BEBÊ", skin: "clara", hair: "loiro", style: "curto", build: { head: 1.0 }, note: "bebê de gorro" } }] ] };
