@@ -174,3 +174,9 @@ export const NOR9 = kit({ base: "#c8102e", line: "#7a0a1c", shc: "#4a0610", sho:
   name: "", number: "9", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#f4f4f0", "#c8102e", "#8a919c"), sock: sock("#0b2a6b", "#f4f4f0", "#061a44") });
 export const SKY9 = kit({ base: "#5aa2d6", line: "#2a6a9a", shc: "#1a4a70", sho: 0.25, rim: "#cfe8ff", rimo: 0.3, hem: "#5aa2d4", collar: crew("#0b1f4a", 10, "#6cb4e4"), cuff: "#0b1f4a",
   name: "", number: "9", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#f4f4f0", "#6cb4e4", "#8a919c"), sock: sock("#6cb4e4", "#f4f4f0", "#2a6a9a") });
+
+// #84 Evra e o almoço: camisa vermelha lisa com o 7 (sem escudo) e camiseta casual azul-marinho
+export const RED7 = kit({ base: "#c8102e", line: "#7a0a1c", shc: "#4a0610", sho: 0.28, rim: "#ff7a8a", rimo: 0.3, hem: "#b00e28", collar: crew("#f4f4f0", 10, "#c8102e"), cuff: "#f4f4f0",
+  name: "", number: "7", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#f4f4f0", "#c8102e", "#8a919c"), sock: sock("#16181a", "#c8102e", "#0b0d14") });
+export const TEENAVY = kit({ base: "#1f3a6e", line: "#0e1f42", shc: "#081428", sho: 0.3, rim: "#6a8ad0", rimo: 0.25, hem: "#1a3262", collar: crew("#1a3262", 8, "#1a3262"), cuff: "#1a3262",
+  name: "", number: " ", numStyle: { fill: "#f4f4f0" }, shorts: shorts("#3a3f4a", "#3a3f4a", "#2a2e36"), sock: sock("#f4f4f0", "#f4f4f0", "#c8ccd4") });

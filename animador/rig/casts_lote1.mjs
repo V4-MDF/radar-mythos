@@ -1,7 +1,7 @@
 // Elencos do lote 1 (roteiros 7–18): traços de fotos da época sobre o rosto estilizado do rig.
 import { BVB2223, MUN0304 } from "./kits2.mjs";
 import { M0523, SCP0203 } from "./kits3.mjs";
-import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0, NOR9, SKY9 } from "./kits5.mjs";
+import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0, NOR9, SKY9, RED7, TEENAVY } from "./kits5.mjs";
 import { BAR8283, RMA8283, MUN9899, BAY99, BAY2223, TEE_YEL, COACH, SUIT, REF, gk, POR04, POR16, GRE04, BRA21, ARG21 } from "./kits4.mjs";
 import { player } from "./chars.mjs";
 const team = (kit, list) => Object.fromEntries(Object.entries(list).map(([k, t]) => [k, { kit, ...t }]));
@@ -376,3 +376,8 @@ CASTS_L1.p78_haaland = { title: "HAALAND · 5 COISAS ESTRANHAS", groups: [
   ["Haaland", { haa: { kit: SKY9, label: "HAALAND (azul, 9)", skin: "clara", hair: "loiro", style: "coque", build: AD52, note: "coque loiro alto, maxilar largo" },
     haaN: { kit: NOR9, label: "HAALAND (Noruega, 9)", skin: "clara", hair: "loiro", style: "coque", build: AD52 },
     baby: { kit: TEE_YEL, label: "BEBÊ", skin: "clara", hair: "loiro", style: "curto", build: { head: 1.0 }, note: "bebê de gorro" } }] ] };
+
+// #84 · Evra e o almoço na casa do Ronaldo (relato do Evra, 2018). Sem escudo; aparência estilizada.
+CASTS_L1.p84_evra = { title: "O ALMOÇO NA CASA DO RONALDO · RELATO DO EVRA", groups: [
+  ["dupla", { cr: { kit: RED7, label: "RONALDO (7)", skin: "media", hair: "escuro", style: "espetado", build: AD52, note: "topete, maxilar marcado" },
+    ev: { kit: TEENAVY, label: "EVRA", skin: "negra", hair: "preto", style: "raspado", beard: "rala", build: AD52, note: "cabeça raspada, barba rala" } }] ] };
