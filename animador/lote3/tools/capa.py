@@ -10,12 +10,12 @@ subprocess.run(["node", "run_vid.mjs", mod, F, str(q)], cwd="/work/animador/rig"
 src = f"{F}/f{q:04d}.svg"; bg = f"{F}/capa_bg.png"
 subprocess.run(["rsvg-convert", "-w", "1080", "-h", "1920", src, "-o", bg], check=True)
 os.remove(src)  # o quadro do vídeo será regerado no próximo render; não deixar o sem-texto no lugar
-LIME, WHITE = "#b8f135", "#ffffff"
+LIME, WHITE = os.environ.get("CAPA_HL", "#b8f135"), "#ffffff"  # CAPA_HL: cor do destaque quando o roteiro pede outra (ex.: dourado)
 lines = [l.split() for l in texto.split("|")]
-n_chars = max(len(" ".join(l)) for l in lines); sz = min(170, int(780 / (n_chars * 0.46)))
+n_chars = max(len(" ".join(l)) for l in lines); sz = min(int(os.environ.get("CAPA_SZ", 170)), int(780 / (n_chars * 0.46)))
 t, wi = "", 0
 for i, ln in enumerate(lines):
-    y = 330 + 0.875 * sz + i * 0.95 * sz; spans = []
+    y = int(os.environ.get("CAPA_Y", 330)) + 0.875 * sz + i * 0.95 * sz; spans = []
     for w in ln:
         spans.append(f'<tspan fill="{LIME if hl <= wi < hl_end else WHITE}">{html.escape(w)} </tspan>'); wi += 1
     t += f'<text xml:space="preserve" x="120" y="{y:.1f}" font-family="Barlow Condensed" font-weight="800" font-style="italic" font-size="{sz}">' + "".join(spans) + "</text>"

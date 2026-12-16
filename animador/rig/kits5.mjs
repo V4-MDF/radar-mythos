@@ -201,3 +201,11 @@ export const LIV05C = kit({ base: "#c8202a", line: "#5a0612", shc: "#2a0005", sh
 const depStripes = [-1.3, -0.82, -0.34, 0.14, 0.62, 1.1].map((x) => ({ pts: rect(x, x + 0.24, -0.3, 1.3), fill: "#1f4fa8" }));
 export const DEP04 = kit({ base: "#f6f6f2", line: "#2a3a6a", shc: "#0a1530", sho: 0.2, hem: "#e6e6e2", collar: crew("#1f4fa8", 9), cuff: "#1f4fa8",
   front: depStripes, back: depStripes, side: depStripes, name: "", number: " ", numStyle: { fill: "#1f4fa8" }, shorts: shorts("#1f4fa8", "#f6f6f2", "#0a1530"), sock: sock("#1f4fa8", "#f6f6f2", "#0a1530") });
+
+// #115 bisht (Lusail, 18/12/2022): Argentina de listras celeste e branca lisa com o 10 (sem escudo nem patrocinador),
+// túnica branca (thobe) para o emir e o advogado (genéricos no rosto), terno para o apresentador e o organizador.
+const ARS = [-1.5, -0.9, -0.3, 0.3, 0.9].map((x) => ({ pts: rect(x - 0.15, x + 0.15, -0.4, 1.3), fill: "#75aadb" }));
+export const ARG22 = kit({ base: "#f6f6f3", line: "#5a6b7a", shc: "#1d2430", sho: 0.16, hem: "#dfe6ec", collar: crew("#1b1d22", 8), cuff: "#75aadb",
+  front: ARS, back: ARS, side: ARS, name: "", number: "10", numStyle: { fill: "#1b1d22" }, shorts: shorts("#1b1d22", "#75aadb", "#000"), sock: sock("#f6f6f3", "#75aadb", "#8f98a3") });
+export const THOBE = kit({ base: "#f6f5ee", line: "#9aa0a8", shc: "#3a4050", sho: 0.16, hem: "#e8e6dc", collar: crew("#f6f5ee", 7, "#e0ded4"), cuff: "#f6f5ee",
+  name: "", number: " ", numStyle: { fill: "#f6f5ee" }, shorts: shorts("#f6f5ee", "#f6f5ee", "#9aa0a8"), sock: sock("#f6f5ee", "#f6f5ee", "#9aa0a8") });
