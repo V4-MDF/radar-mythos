@@ -406,3 +406,11 @@ CASTS_L1.p115_bisht = { title: "LUSAIL 2022 · O MANTO", groups: [
     tv: { kit: SUIT("#1b3a6a"), label: "APRESENTADOR (genérico)", skin: "clara", hair: "grisalho", style: "curto", build: AD52 },
     org: { kit: SUIT("#6a1a2a", "#2a2d34"), label: "ORGANIZADOR (genérico)", skin: "media", hair: "preto", style: "curto", beard: "barba", build: AD52 },
     adv: { kit: THOBE, label: "ADVOGADO (genérico)", skin: "media", hair: "preto", style: "curto", beard: "rala", build: AD52, note: "kumma (gorro bordado) por cima" } }] ] };
+
+// #21 · Messi largou a seleção (2016) e voltou (2022): o Messi de 2016 (cabelo curto escuro, barba cheia) e o de 2022 (igual ao #115),
+// os dois de listras lisas com o 10; goleiros genéricos (2016 de cinza, 2022 de azul), sem escudo nem semelhança proposital.
+CASTS_L1.p21_quit = { title: "MESSI 2016 → 2022 · A VOLTA", groups: [
+  ["cena", { m16: { kit: ARG22, label: "MESSI 2016", skin: "clara", hair: "escuro", style: "curto", beard: "barba", build: AD52, note: "barba cheia escura, cabelo curto" },
+    m22: { kit: ARG22, label: "MESSI 2022", skin: "clara", hair: "castanho", style: "medio", beard: "barba", build: AD52, note: "igual ao #115" },
+    gk16: { kit: gk("#5a5f6a", "#1b1d22", "1"), label: "GOLEIRO 2016 (genérico)", skin: "media", hair: "preto", style: "curto", beard: "rala", build: AD52 },
+    gk22: { kit: gk("#2a5ad0", "#0b1f4a", "1"), label: "GOLEIRO 2022 (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 } }] ] };
