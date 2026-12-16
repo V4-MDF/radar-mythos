@@ -414,3 +414,9 @@ CASTS_L1.p21_quit = { title: "MESSI 2016 → 2022 · A VOLTA", groups: [
     m22: { kit: ARG22, label: "MESSI 2022", skin: "clara", hair: "castanho", style: "medio", beard: "barba", build: AD52, note: "igual ao #115" },
     gk16: { kit: gk("#5a5f6a", "#1b1d22", "1"), label: "GOLEIRO 2016 (genérico)", skin: "media", hair: "preto", style: "curto", beard: "rala", build: AD52 },
     gk22: { kit: gk("#2a5ad0", "#0b1f4a", "1"), label: "GOLEIRO 2022 (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 } }] ] };
+
+// #85 · o goleiro do Messi e a lei: E. Martínez de goleiro verde liso (barba, cabelo curto), o Messi de 2022 (igual ao #115) e um batedor genérico de azul-marinho (sem país escrito nem escudo).
+CASTS_L1.p85_martinez = { title: "LUSAIL 2022 · OS PÊNALTIS", groups: [
+  ["cena", { emi: { kit: gk("#2f9a4a", "#123a1e", "23"), label: "E. MARTÍNEZ (23)", skin: "clara", hair: "escuro", style: "curto", beard: "barba", build: AD52, note: "barba, cabelo curto escuro" },
+    m22: { kit: ARG22, label: "MESSI 2022", skin: "clara", hair: "castanho", style: "medio", beard: "barba", build: AD52 },
+    fra: { kit: TEENAVY, label: "BATEDOR (genérico)", skin: "negra", hair: "preto", style: "raspado", build: AD52 } }] ] };
