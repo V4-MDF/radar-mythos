@@ -420,3 +420,12 @@ CASTS_L1.p85_martinez = { title: "LUSAIL 2022 · OS PÊNALTIS", groups: [
   ["cena", { emi: { kit: gk("#2f9a4a", "#123a1e", "23"), label: "E. MARTÍNEZ (23)", skin: "clara", hair: "escuro", style: "curto", beard: "barba", build: AD52, note: "barba, cabelo curto escuro" },
     m22: { kit: ARG22, label: "MESSI 2022", skin: "clara", hair: "castanho", style: "medio", beard: "barba", build: AD52 },
     fra: { kit: TEENAVY, label: "BATEDOR (genérico)", skin: "negra", hair: "preto", style: "raspado", build: AD52 } }] ] };
+
+// #82 · Messi: 5 segredos — o Messi de hoje (igual ao #115), o menino de 13 (camiseta creme lisa), o de 11 (mesma camiseta), o de 17 (Barça 2004-05, 30)
+// com o Ronaldinho (10) do #74, um goleiro genérico e um diretor genérico de terno (sem semelhança proposital).
+CASTS_L1.p82_messi5 = { title: "MESSI · 5 SEGREDOS", groups: [
+  ["hoje", { m22: { kit: ARG22, label: "MESSI", skin: "clara", hair: "castanho", style: "medio", beard: "barba", build: AD52 } }],
+  ["menino", { kid: { kit: TEE_CREAM, label: "LEO (11–13)", skin: "clara", hair: "castanho", style: "medio", note: "criança, magro" },
+    dir: { kit: SUIT("#2a3a6a"), label: "DIRETOR (genérico)", skin: "clara", hair: "grisalho", style: "curto", build: AD52 } }],
+  ["Barcelona 2004-05", team(BAR0405, { ronB: { ...RON, number: "10" }, messi30: { label: "MESSI (17)", skin: "clara", hair: "castanho", style: "medio", number: "30", build: AD52 } })],
+  ["adversário", { gkA: { kit: gk("#2b2f38", "#f2c400", " "), label: "GOLEIRO", skin: "clara", hair: "escuro", style: "curto", build: AD52 } }] ] };
