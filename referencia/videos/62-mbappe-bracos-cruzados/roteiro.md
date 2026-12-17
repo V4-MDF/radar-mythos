@@ -1,6 +1,6 @@
-# #62 · Por que o Mbappé cruza os braços (irmão Ethan e o videogame) (LEVE · origem-de-gesto)
+# #62 · mbappe-bracos-cruzados
 
-[11/12 00:10 · roteirista-agendado]
+[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-11T03:18). Grade: sem data (ordem de produção).
 
 ## script_md
 
@@ -17,11 +17,6 @@
 | 18–20 s | Coolest celebration today… agree or not? | COOLEST TODAY? | Volta aos braços cruzados do quadro 0 (loop) | — |
 
 Comentário fixado: "Coolest celebration today… agree or not?"
-Título: "Why Mbappé Crosses His Arms After Goals #shorts"
-Legenda (YouTube e TikTok):
-Coolest celebration today… agree or not?
-Send this to a Mbappé fan
-#mbappe #football #celebration
 
 ## fatos_verificar
 

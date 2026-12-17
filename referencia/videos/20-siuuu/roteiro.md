@@ -1,24 +1,15 @@
-# #20 · Por que o Ronaldo grita "SIUUU": a origem real
+# #20 · siuuu
 
-> [08/12 00:25 · roteirista-agendado] Cópia de content_queue (status roteiro). checklist_ok=false (item 3 fraco): fora da ordem de produção.
-
-- Título: Why Does Ronaldo Shout SIUUU? The Real Story 😳 #shorts
-- Capa: HE DOESN'T KNOW WHY
-- Legenda:
-```
-Best celebration ever: SIUUU, or Messi pointing to the sky?
-Send this to a Ronaldo fan 🐐
-#ronaldo #siuuu #realmadrid
-```
+[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-17T03:06). Grade: 2026-12-23 15:00 UTC.
 
 ## script_md
 
 **PRINCIPAL · ~40 s · loop · megastar + "why"**
-**PRIMEIRO FRAME (= capa):** Ronaldo estilizado no ar, braços abertos para baixo, boca aberta gritando, ocupando ~70% da tela, camisa branca nº 7 sem escudo, fundo escuro. Texto: HE DOESN'T KNOW **WHY**.
+**PRIMEIRO FRAME (= capa, brief 14/12):** Ronaldo de FRENTE, rosto ocupando mais da metade da altura, no meio do salto (braços abertos para baixo, boca aberta gritando), traços exagerados (topete, maxilar, sobrancelhas), camisa branca nº 7 lisa sem escudo, fundo escuro. Algo muda a cada 0,5 s (salto → giro → aterrissagem → grito). Texto no terço de cima: RONALDO DOESN'T KNOW **WHY** (WHY em amarelo).
 
 | Tempo | Narração (EN) | Texto na tela | Imagem / animação | Câmera e som |
 |---|---|---|---|---|
-| 0–2 s | Everyone copies it. Even he can't explain it. | HE DOESN'T KNOW WHY | Primeiro frame | Eco de "SIUUU" de torcida |
+| 0–2 s | Ronaldo's SIUUU. Even he can't explain it. | RONALDO DOESN'T KNOW WHY | Primeiro frame (muda a cada 0,5 s) | Eco de "SIUUU" de torcida |
 | 2–7 s | Kids in parks. Players in finals. Athletes in other sports. | — | Ritual: 3 silhuetas diferentes fazendo o mesmo salto, no mesmo enquadramento | Um "siu" a cada corte |
 | 7–12 s | But it didn't start in a final. It started in a friendly. | A FRIENDLY? | Estádio americano em noite de verão, meio cheio | Murmúrio |
 | 12–18 s | Miami, August 2013. Real Madrid against Chelsea, in a pre-season cup. | MIAMI · 2013 | Os dois times em campo, sem escudos | Tambores leves |

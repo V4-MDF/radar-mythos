@@ -1,15 +1,6 @@
-# #19 · Origem do cartão vermelho: Ken Aston, Rattín (Inglaterra x Argentina 1966) e o semáforo de Kensington
+# #19 · cartao-vermelho
 
-> [08/12 00:25 · roteirista-agendado] Cópia de content_queue (status roteiro).
-
-- Título: Red Cards Were Invented at a Traffic Light 🤯 #shorts
-- Capa: INVENTED AT A RED LIGHT
-- Legenda:
-```
-Best invention in football: the red card, or VAR?
-Send this to a referee you know 🟥
-#football #referee #footballhistory
-```
+[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-11T03:18). Grade: sem data (ordem de produção).
 
 ## script_md
 
@@ -32,6 +23,4 @@ Comentário fixado: "Best invention in football: the red card, or VAR?"
 
 ## fatos_verificar
 
-CONFERIDO: Inglaterra x Argentina, quartas da Copa 1966 (Wembley); o árbitro alemão Rudolf Kreitlein expulsou o capitão Antonio Rattín aos 35'; os dois discutiram vários minutos sem língua em comum e Rattín se recusou a sair (FIFA); Ken Aston, chefe dos árbitros, ajudou a convencê-lo; Aston teve a ideia no semáforo da Kensington High Street ("Yellow, take it easy; red, stop, you're off", entrevista à FIFA); cartões estreiam na Copa de 1970.
-CONFERIDO 08/12: os irmãos Charlton souberam pelos jornais que tinham sido advertidos; Jack ligou para a sala de imprensa (onde ficava Aston) para confirmar (Irish Times "Our kid gets booked"; These Football Times; Wikipedia Ken Aston). A FIFA só confirmou as duas advertências em 1998.
-CONFERIDO 08/12: nenhuma expulsão na Copa de 1970; 1º vermelho em Copa = Carlos Caszely, Chile x Alemanha Ocidental, 14/06/1974 (Guinness World Records; Wikipedia "List of FIFA World Cup red cards"; FourFourTwo).
+CONFERIDO: Inglaterra x Argentina, quartas da Copa 1966 (Wembley); o árbitro alemão Rudolf Kreitlein expulsou o capitão Antonio Rattín aos 35'; os dois discutiram vários minutos sem língua em comum e Rattín se recusou a sair (FIFA); Ken Aston, chefe dos árbitros, ajudou a convencê-lo; Aston teve a ideia no semáforo da Kensington High Street ("Yellow, take it easy; red, stop, you're off", entrevista à FIFA); cartões estreiam na Copa de 1970. CONFERIDO 08/12: os irmãos Charlton souberam pelos jornais que tinham sido advertidos; Jack ligou para a sala de imprensa (onde ficava Aston) para confirmar (Irish Times "Our kid gets booked"; These Football Times "The dirty look and the traffic lights…"; Wikipedia Ken Aston). A FIFA só confirmou as duas advertências em 1998. CONFERIDO 08/12: nenhuma expulsão na Copa de 1970 (só amarelos); 1º vermelho em Copa = Carlos Caszely, Chile x Alemanha Ocidental, 14/06/1974 (Guinness World Records; Wikipedia "List of FIFA World Cup red cards"; FourFourTwo "Players sent off at a World Cup"). Batida 35–38 s mantida.

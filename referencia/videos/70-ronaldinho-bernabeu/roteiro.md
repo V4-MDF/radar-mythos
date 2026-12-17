@@ -1,6 +1,6 @@
-# #70 · Ronaldinho aplaudido pelo Bernabéu (19/11/2005) (PRINCIPAL)
+# #70 · ronaldinho-bernabeu
 
-[11/12 00:10 · roteirista-agendado]
+[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-15T03:04). Grade: sem data (ordem de produção).
 
 ## script_md
 
@@ -20,17 +20,8 @@
 | 31–33 s | Would your club's fans ever applaud a rival? | WOULD YOUR FANS DO THIS? | Volta ao sorriso do quadro 0 (loop) | Eco de palmas |
 
 Comentário fixado: "Would your club's fans ever applaud a rival?"
-Título: "Ronaldinho Made Real Madrid's Fans Applaud Him #shorts"
-Legenda (YouTube e TikTok):
-Would your club's fans ever applaud a rival?
-Send this to a Barça or Madrid fan
-#ronaldinho #elclasico #barcelona
 
 ## fatos_verificar
 
 CONFERIDO (FC Barcelona "On this day… standing ovation for Ronaldinho"; Yahoo Sports "Iconic Performances"; beIN Sports; Sportskeeda): 19/11/2005, Santiago Bernabéu, Real Madrid 0–3 Barcelona; Eto'o abriu o placar; Ronaldinho marcou os dois gols dele no 2º tempo, cortando da esquerda; a torcida do Real aplaudiu de pé; antes dele, só Maradona (como jogador do Barça) recebera ovação assim no Bernabéu (Sportskeeda).
 DIVERGÊNCIA (fora da narração): momento exato da ovação — FC Barcelona diz que foi no apito final, outras fontes dizem logo após o 2º gol dele → narração diz só "stand up and applaud", sem cravar o instante. Minutos dos gols (59'/77' pelo site do Barça) fora da narração.
-
-## notas de produção
-- ATENÇÃO: não publicar a menos de 5 posts do #10 (outro close do Ronaldinho).
-- Sugestão do radar de 11/12 (pauta #2).

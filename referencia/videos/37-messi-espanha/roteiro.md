@@ -1,15 +1,6 @@
-# #37 · Messi quase jogou pela Espanha (2004): amistoso Sub-20 marcado às pressas pela Argentina
+# #37 · messi-espanha
 
-> [08/12 00:25 · roteirista-agendado] Cópia de content_queue (status roteiro).
-
-- Título: Messi Almost Played for Spain. Here's Why He Didn't #shorts
-- Capa: SPAIN WANTED HIM
-- Legenda:
-```
-Messi for Spain: even more trophies, or fewer?
-Send this to an Argentina fan 🇦🇷
-#messi #argentina #spain
-```
+[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-11T03:18). Grade: sem data (ordem de produção).
 
 ## script_md
 
@@ -32,5 +23,4 @@ Comentário fixado: "Messi for Spain: even more trophies, or fewer?"
 
 ## fatos_verificar
 
-CONFERIDO: a Espanha tentou levá-lo para a seleção Sub-17 e técnicos da base espanhola queriam convencê-lo (Goal, ESPN); o 1º pedido da AFA ao Barcelona, em abril/2004, escrevia "Leonel Mecci" (Goal); Pékerman disse em 2025 que a papelada para ele jogar pela Espanha estava pronta (é a versão dele); amistoso Sub-20 Argentina x Paraguai em 29/6/2004, no estádio do Argentinos Juniors, com cerca de 500 pessoas; 8–0, Messi entrou e marcou; Messi tinha feito 17 anos 5 dias antes.
-[VERIFICAR] quem disse "My son wants to play for Argentina" (a fonte bdnews não nomeia; provavelmente o pai, Jorge): a frase não está na narração atual.
+CONFERIDO: a Espanha tentou levá-lo para a seleção Sub-17 e técnicos da base espanhola queriam convencê-lo (Goal, ESPN); o 1º pedido da AFA ao Barcelona, em abril/2004, escrevia "Leonel Mecci" (Goal); Pékerman disse em 2025 que a papelada para ele jogar pela Espanha estava pronta (é a versão dele); amistoso Sub-20 Argentina x Paraguai em 29/6/2004, no estádio do Argentinos Juniors, com cerca de 500 pessoas; 8–0, Messi entrou e marcou; Messi tinha feito 17 anos 5 dias antes. [VERIFICAR] quem disse "My son wants to play for Argentina" (a fonte bdnews não nomeia; provavelmente o pai, Jorge): se não confirmar, a tela mostra a frase sem "my son".

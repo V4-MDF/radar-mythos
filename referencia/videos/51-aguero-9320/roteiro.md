@@ -1,6 +1,6 @@
-# #51 · Agüero 93:20 (City 2012) — o outro time já comemorava (PRINCIPAL)
+# #51 · aguero-9320
 
-[11/12 00:10 · roteirista-agendado]
+[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-11T03:18). Grade: sem data (ordem de produção).
 
 ## script_md
 
@@ -20,14 +20,9 @@
 | 31–33 s | Greatest title finish ever… or the cruelest? | GREATEST OR CRUELEST? | Volta ao placar do quadro 0 (loop) | Batida |
 
 Comentário fixado: "Greatest title finish ever… or the cruelest?"
-Título: "They Celebrated the Title Too Early. Then This. #shorts"
-Legenda (YouTube e TikTok):
-Greatest title finish ever… or the cruelest?
-Send this to a Premier League fan
-#manchestercity #aguero #premierleague
 
 ## fatos_verificar
 
-REFRAME (11/12 · roteirista-agendado): a pauta original era "torcedores que saíram antes do gol". Na web (ESPN, Sky Sports, premierleague.com, Wikipedia "Man City 3–2 QPR") NÃO há fonte firme de que torcedores do City que saíram cedo perderam o gol → esse ângulo saiu. Incidente registrado em ops_incidents.
+REFRAME (11/12 · roteirista-agendado): a pauta original era "torcedores que saíram antes do gol". Na web (ESPN, Sky Sports, premierleague.com, Wikipedia "Man City 3–2 QPR") NÃO há fonte firme de que torcedores do City que saíram cedo perderam o gol → esse ângulo saiu.
 CONFERIDO (ESPN "Remembering Aguerooo"; Sky Sports; RTE; premierleague.com; Wikipedia): 13/05/2012, última rodada; o Manchester United venceu 1–0 em Sunderland (gol do Rooney) e terminou primeiro; os jogadores do United ficaram no gramado do Stadium of Light acreditando que eram campeões; o Manchester City perdia por 2–1 para o QPR nos acréscimos no Etihad; Džeko empatou; Agüero marcou aos 93:20 (3–2); o City foi campeão no saldo de gols (única vez assim na Premier League).
 DIVERGÊNCIA (fora da narração): minuto do empate de Džeko (~92'). A narração não crava clube nem nome — nomes ficam só na legenda (sem megastar da lista dentro do vídeo).
