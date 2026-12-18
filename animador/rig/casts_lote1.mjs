@@ -441,3 +441,11 @@ CASTS_L1.p62_mbappe = { title: "MBAPPÉ · O GESTO DO IRMÃO", groups: [
     k1: { kit: TEE_YEL, label: "CRIANÇA 1", skin: "clara", hair: "castanho", style: "medio" },
     k2: { kit: TEENAVY, label: "CRIANÇA 2", skin: "media", hair: "preto", style: "curto" },
     k3: { kit: TEE_CREAM, label: "CRIANÇA 3", skin: "negra", hair: "preto", style: "curto" } }] ] };
+// #53 · Ronaldo e a final de 1998: Brasil amarelo liso com o 9 (sem escudo), França azul genérica, médico de jaleco verde, companheiros de camiseta.
+CASTS_L1.p53_r98 = { title: "RONALDO · FINAL DE 1998", groups: [
+  ["cena", { r9: { kit: BRA94, number: "9", label: "RONALDO 9", skin: "media", hair: "preto", style: "raspado", build: AD52, note: "cabeça raspada, 21 anos" },
+    r9T: { kit: TEE_CREAM, label: "RONALDO (hotel)", skin: "media", hair: "preto", style: "raspado", build: AD52 },
+    tm1: { kit: BRA94, number: "5", label: "COMPANHEIRO 1 (genérico)", skin: "negra", hair: "preto", style: "curto", build: AD52 },
+    tm2: { kit: BRA94, number: "6", label: "COMPANHEIRO 2 (genérico)", skin: "clara", hair: "castanho", style: "medio", build: AD52 },
+    fra: { kit: FRA02, number: "10", label: "FRANÇA (genérico)", skin: "clara", hair: "castanho", style: "raspado", build: AD52 },
+    doc: { kit: MEDIC, label: "MÉDICO (genérico)", skin: "clara", hair: "grisalho", style: "curto", build: AD52 } }] ] };
