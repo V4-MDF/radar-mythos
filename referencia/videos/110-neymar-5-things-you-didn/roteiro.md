@@ -1,29 +1,32 @@
 # #110 · neymar-5-things-you-didn
 
-[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-16T03:12). Grade: 2026-12-27 11:00 UTC.
+[18/12 04:05 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-18 03:08:06; brief 11 aplicado, tarefa 238). Grade: 2026-12-27 11:00 UTC.
 
 ## script_md
 
-**PRINCIPAL · ~38 s · loop · fatos-estranhos-megastar**
-**PRIMEIRO FRAME (= capa, brief 14/12):** rosto do Neymar adulto de FRENTE ocupando mais da metade da altura (cabelo descolorido exagerado em topete, barba rala, camisa amarela lisa sem escudo), sorriso largo, segurando ao lado do rosto uma cadeirinha de carro de bebê antiga e vazia; fundo azul-escuro liso. Texto no terço de cima: NEYMAR: 5 **SECRETS** (SECRETS em amarelo).
+**PRINCIPAL · ~38 s · loop · fatos-estranhos-megastar (5 things → título = fato #5)**
+**PRIMEIRO FRAME (= capa, brief 11):** rosto do Neymar adulto de FRENTE ocupando mais da metade da altura (cabelo descolorido exagerado em topete, barba rala, camisa amarela lisa sem escudo), olhar sério e surpreso, segurando ao lado do rosto uma cadeirinha de carro de bebê antiga e vazia; fundo azul-escuro liso. Texto no terço de cima já no quadro 0: BABY NEYMAR'S **CRASH**? (CRASH em amarelo).
 
 | Tempo | Narração (EN) | Texto na tela | Imagem / animação | Câmera e som |
 |---|---|---|---|---|
-| 0–2 s | Neymar survived a car crash as a baby. | NEYMAR: 5 SECRETS | Primeiro frame; muda a cada 0,5 s: cadeirinha sobe → sorriso some → push-in nos olhos → dissolve para estrada à noite | Freada curta, abafada |
-| 2–9 s | Number one. His parents' car crashed. The baby vanished. They found him under the seat, with just a small cut. | 1/5 · UNDER THE SEAT | Estrada em ilustração suave; carro parado; pai (adulto, camisa lisa) se abaixa e encontra o bebê sob o banco; nada gráfico | Grilos; respiração de alívio; corte em 2 s |
-| 9–15 s | Number two. His dad, Neymar Senior, was a pro footballer too. Small clubs. Never got rich. | 2/5 · DAD PLAYED TOO | Pai jovem de chuteira num campo de várzea; split com o filho adulto no mesmo gesto | Bola batendo; torcida pequena |
-| 15–21 s | Number three. As a young teen, he trained with Real Madrid. Then went home to Santos. | 3/5 · MADRID SAID YES | Garoto magro (rosto de adolescente, não criança pequena) com mala diante de um campo de treino; avião dando meia-volta | Turbina de avião; whoosh |
-| 21–27 s | Number four. He played a monk in Money Heist. His name: João. | 4/5 · THE MONK | Neymar de hábito marrom de monge, cabeça baixa, depois pisca para a câmera | Sino de mosteiro; zoom no capuz |
-| 27–33 s | Number five. 2023. Two goals against Bolivia. He passes Pelé as Brazil's official top scorer. | 5/5 · PAST PELÉ | Neymar comemorando com dedo para o céu; contador animado sobe até 79; 0,5 s de silêncio antes do 79 | Silêncio 0,5 s; freeze ~18 quadros no 79; estádio explode |
-| 33–38 s | Most surprising: the crash… or the monk? | CRASH OR MONK? | Volta ao Neymar com a cadeirinha do quadro 0 (loop) | Freada abafada (som do início) |
+| 0–2 s | How did baby Neymar survive a car crash? | BABY NEYMAR'S CRASH? | Primeiro frame; muda a cada 0,5 s: cadeirinha sobe → olhar sério → push-in nos olhos → faróis na estrada à noite | Freada curta, abafada |
+| 2–8 s | Five secrets. Number one: his dad, Neymar Senior, played pro too. Small clubs. Never rich. | 1/5 · DAD PLAYED TOO | Pai jovem de chuteira num campo de várzea; split com o filho adulto no mesmo gesto | Bola batendo; torcida pequena |
+| 8–14 s | Number two: as a young teen, he trained with Real Madrid. Then went home to Santos. | 2/5 · MADRID SAID YES | Garoto magro (rosto de adolescente) com mala diante de um campo de treino; avião dando meia-volta | Turbina de avião; whoosh |
+| 14–20 s | Number three: he played a monk in Money Heist. His name: João. | 3/5 · THE MONK | Neymar de hábito marrom de monge, cabeça baixa, depois pisca para a câmera | Sino de mosteiro; zoom no capuz |
+| 20–26 s | Number four: 2023, two goals against Bolivia. He passes Pelé as Brazil's official top scorer. | 4/5 · PAST PELÉ | Neymar comemorando com dedo para o céu; contador animado sobe até 79 | Estádio explode |
+| 26–30 s | Neymar or Pelé: who's Brazil's real top scorer? | NEYMAR OR PELÉ? | Tela dividida: Neymar e Pelé (adulto, sorriso largo, camisa amarela lisa) de frente | Tum-tum |
+| 30–34 s | Number five. As a baby, his parents' car crashed. The baby vanished. | 5/5 · THE BABY VANISHED | Estrada em ilustração suave; carro parado; pais procurando; cadeirinha vazia; nada gráfico; 0,5 s de silêncio no fim | Grilos; silêncio 0,5 s |
+| 34–38 s | They found him under the seat, with just a small cut. | UNDER THE SEAT | Pai (adulto, camisa lisa) se abaixa e encontra o bebê sob o banco; freeze ~18 quadros no alívio; volta ao Neymar com a cadeirinha do quadro 0 (loop) | Respiração de alívio → freada abafada (som do início) |
 
-Comentário fixado: "Most surprising: the crash… or the monk?"
-Título: "Neymar: 5 Things You Didn't Know #shorts"
+**LOOP:** "They found him under the seat, with just a small cut." → "How did baby Neymar survive a car crash?"
+
+Comentário fixado: "Neymar or Pelé: who's Brazil's real top scorer?"
+Título: "How Did Baby Neymar Survive a Car Crash? #shorts"
 Legenda (YouTube e TikTok):
-Most surprising: the crash… or the monk?
-Send this to a Neymar fan
-#neymar #football #brazil
-
+How did baby Neymar survive a car crash?
+Send this to a Neymar fan who thinks he knows everything about him
+Neymar or Pelé: who's Brazil's real top scorer?
+#neymar #santos #pele #brazil
 
 ## fatos_verificar
 

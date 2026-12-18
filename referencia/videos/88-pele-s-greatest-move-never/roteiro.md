@@ -1,32 +1,35 @@
 # #88 · pele-s-greatest-move-never
 
-[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-16T03:12). Grade: 2026-12-22 15:00 UTC.
+[18/12 04:05 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-18 03:05:38; brief 11 aplicado, tarefa 238). Grade: 2026-12-22 15:00 UTC.
 
 ## script_md
 
-**PRINCIPAL · ~43 s · loop · historia**
-**PRIMEIRO FRAME (= capa, brief 14/12):** rosto do Pelé adulto (1970: cabelo curto crespo, testa larga, sorriso aberto) de FRENTE, ocupando mais da metade da altura, corpo inclinado para um lado e olhos virados para o outro (a finta), bola branca passando rente ao queixo em primeiro plano sem que ele a toque; camisa amarela lisa sem número nem escudo; fundo verde-esmeralda chapado. Diferente da capa do #11 (promessa ao pai): aqui é o gesto da finta. Texto no terço de cima: PELÉ'S **GHOST** DRIBBLE (GHOST em amarelo).
+**PRINCIPAL · ~43 s · loop · historia (megastar-why)**
+**PRIMEIRO FRAME (= capa, brief 11):** rosto do Pelé adulto (1970: cabelo curto crespo, testa larga, sorriso aberto) de FRENTE, ocupando mais da metade da altura, corpo inclinado para um lado e olhos virados para o outro (a finta), bola branca passando rente ao queixo em primeiro plano sem que ele a toque; camisa amarela lisa sem número nem escudo; fundo verde-esmeralda chapado. Texto no terço de cima já no quadro 0: PELÉ'S GOAL THAT **WASN'T** (WASN'T em amarelo).
 
 | Tempo | Narração (EN) | Texto na tela | Imagem / animação | Câmera e som |
 |---|---|---|---|---|
-| 0–2 s | Pelé fooled a goalkeeper without touching the ball. | PELÉ'S GHOST DRIBBLE | Primeiro frame; muda a cada 0,5 s: corpo pende à esquerda → olhos à direita → bola passa → push-in no sorriso | Batida grave + swoosh |
-| 2–6 s | Mexico, 1970. World Cup semi-final. Brazil against Uruguay. | SEMI-FINAL · 1970 | Estádio ensolarado lotado, amarelo × celeste, sem escudos | Torcida + tambores |
-| 6–10 s | Tostão slides a pass through the defence. | THE PASS | Passe diagonal riscando o gramado, câmera seguindo a bola | Toque seco |
-| 10–14 s | Uruguay's keeper, Mazurkiewicz, sprints off his line. | THE KEEPER | Goleiro de preto de frente, correndo para a câmera, braços abertos | Passos rápidos |
-| 14–19 s | Pelé gets there first. And he does… nothing. | …NOTHING | Câmera lenta; zoom na bola entre os dois; Pelé abre o corpo sem tocar | Som some, só respiração |
-| 19–23 s | The ball rolls one side. Pelé runs the other. | ONE WAY / THE OTHER | Split: bola para a esquerda do goleiro, Pelé para a direita; setas animadas | Swoosh duplo |
-| 23–27 s | The keeper is frozen, facing nowhere. | FROZEN | Goleiro de frente, olhando para o lado errado; freeze ~18 quadros | Freeze + estalo |
-| 27–31 s | Pelé circles back to the ball. He shoots. | HE SHOOTS | Pelé gira e chuta de ângulo fechado; 0,5 s de silêncio antes da revelação | Silêncio → pancada |
-| 31–35 s | Wide. Just past the far post. | WIDE | Bola passa rente à trave e sai; torcida com as mãos na cabeça | Suspiro coletivo |
-| 35–39 s | Brazil still win three–one. The goal that never was. | 3–1 · THE GOAL THAT NEVER WAS | Pelé de frente sorrindo, balançando a cabeça | Trilha sobe |
-| 39–43 s | Greatest miss ever… or greatest move ever? | MISS OR MASTERPIECE? | Volta ao Pelé em finta do quadro 0 (loop) | Swoosh |
+| 0–3 s | Pelé's most famous goal never happened. Why? | PELÉ'S GOAL THAT WASN'T | Primeiro frame; muda a cada 0,5 s: corpo pende à esquerda → olhos à direita → bola passa → push-in no sorriso | Batida grave + swoosh |
+| 3–7 s | Mexico, 1970. World Cup semi-final. Brazil against Uruguay. | SEMI-FINAL · 1970 | Estádio ensolarado lotado, amarelo × celeste, sem escudos | Torcida + tambores |
+| 7–11 s | Tostão slides a pass through. But watch the keeper… | THE PASS | Passe diagonal riscando o gramado, câmera seguindo a bola | Toque seco |
+| 11–15 s | Mazurkiewicz sprints off his line. Pelé gets there first. | THE KEEPER | Goleiro de preto de frente, correndo para a câmera, braços abertos; Pelé chega antes | Passos rápidos |
+| 15–19 s | And he does… nothing. He never touches the ball. | …NOTHING | Câmera lenta; zoom na bola entre os dois; Pelé abre o corpo sem tocar | Som some, só respiração |
+| 19–23 s | The ball rolls one way. Pelé runs the other. | ONE WAY / THE OTHER | Split: bola para um lado do goleiro, Pelé para o outro; setas animadas | Swoosh duplo |
+| 23–27 s | The keeper is frozen, facing nowhere. But it's not over… | FROZEN | Goleiro de frente, olhando para o lado errado; freeze ~18 quadros | Freeze + estalo |
+| 27–31 s | Pelé circles back to the ball. Tight angle. Goal wide open. | OPEN GOAL | Pelé gira e alcança a bola de ângulo fechado, gol vazio à frente | Tambores sobem |
+| 31–35 s | Pelé or Maradona: who finishes this chance? | PELÉ OR MARADONA? | Freeze no Pelé armando o chute; texto pulsa | Batida única, 0,5 s de silêncio |
+| 35–39 s | He shoots… | HE SHOOTS | Chute de ângulo fechado; câmera lenta seguindo a bola | Silêncio → pancada |
+| 39–43 s | Wide. Just past the far post. And that's how… | WIDE | Bola passa rente à trave e sai; torcida com as mãos na cabeça; corte para o Pelé em finta do quadro 0 (loop) | Suspiro coletivo → swoosh do início |
 
-Comentário fixado: "Greatest miss ever… or greatest move ever?"
-Título: "Pelé's Greatest Move Never Touched the Ball #shorts"
+**LOOP:** "Wide. Just past the far post. And that's how…" → "Pelé's most famous goal never happened. Why?"
+
+Comentário fixado: "Pelé or Maradona: who finishes this chance?"
+Título: "Pelé's Most Famous Goal Never Happened. Why? #shorts"
 Legenda (YouTube e TikTok):
-Greatest miss ever… or greatest move ever?
-Send this to a Brazil fan
-#pele #worldcup #football
+Why did Pelé's most famous goal never happen?
+Send this to a Brazil fan who thinks Pelé never missed
+Pelé or Maradona: who finishes this chance?
+#pele #brazil #uruguay #worldcup1970
 
 ## fatos_verificar
 

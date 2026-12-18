@@ -1,28 +1,32 @@
 # #112 · zidane-5-things-you-didn
 
-[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-16T03:13). Grade: 2026-12-25 11:00 UTC.
+[18/12 04:05 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-18 03:08:19; brief 11 aplicado, tarefa 238). Grade: 2026-12-25 11:00 UTC.
 
 ## script_md
 
-**PRINCIPAL · ~38 s · loop · fatos-estranhos-megastar**
-**PRIMEIRO FRAME (= capa, brief 14/12):** rosto do Zidane adulto de FRENTE ocupando mais da metade da altura (careca brilhante exagerada com coroa de cabelo raspado, olhar intenso, sorriso discreto, camisa branca lisa sem escudo), girando o corpo na roleta (gesto famoso) com a bola colada no pé; um crachá de papel escrito "YAZID?" balança preso no peito; fundo bordô. Texto no terço de cima: ZIDANE: 5 **SECRETS** (SECRETS em amarelo).
+**PRINCIPAL · ~38 s · loop · fatos-estranhos-megastar (5 Things — fato mais forte no #5)**
+**PRIMEIRO FRAME (= capa, brief 11):** rosto do Zidane adulto de FRENTE ocupando mais da metade da altura (careca brilhante exagerada com coroa de cabelo raspado, olhar intenso, sorriso discreto, camisa branca lisa sem escudo), girando o corpo na roleta (gesto famoso) com a bola colada no pé; um crachá de papel escrito "YAZID?" balança preso no peito; fundo bordô. Texto no terço de cima já no quadro 0: WHY "**YAZID**"? (YAZID em amarelo).
 
 | Tempo | Narração (EN) | Texto na tela | Imagem / animação | Câmera e som |
 |---|---|---|---|---|
-| 0–2 s | Zidane had a different name at home. | ZIDANE: 5 SECRETS | Primeiro frame; muda a cada 0,5 s: roleta começa → crachá "YAZID?" balança → olhar para a câmera → push-in no crachá | Whoosh da roleta |
-| 2–8 s | Number one. As a kid, his family called him Yazid. His middle name. | 1/5 · YAZID | Zidane menino de frente num corredor de prédio, mãe chamando da janela; letreiro "ZINEDINE YAZID ZIDANE" com YAZID acendendo | Voz distante chamando (sem palavras), bola quicando |
-| 8–14 s | Number two. His parents came from Kabylie, in Algeria. | 2/5 · ROOTS | Mapa desenhado: linha do norte da Argélia até a França; montanhas da Cabília em traço de giz | Vento + sopro de flauta suave |
-| 14–20 s | Number three. He grew up in La Castellane, a housing estate in Marseille. | 3/5 · MARSEILLE | Zidane adolescente de frente driblando entre prédios altos, bola na praça de concreto | Eco de bola no concreto, crianças |
-| 20–27 s | Number four. Blackburn could have signed him in 1995. They passed. | 4/5 · BLACKBURN SAID NO | Contrato voando por cima de uma mesa e caindo no lixo; Zidane de frente erguendo a sobrancelha | Papel amassando, "boing" cômico |
-| 27–33 s | Number five. France debut, 1994. On from the bench, 2–0 down. He scores twice. | 5/5 · DEBUT DOUBLE | Placar desenhado 0–2; Zidane entra, chute de esquerda, depois cabeçada; placar vira 2–2; freeze ~18 quadros na cabeçada (0,5 s de silêncio antes) | Silêncio 0,5 s, rede dupla + estádio |
-| 33–38 s | Most surprising: Blackburn's no, or the debut double? | BLACKBURN OR DEBUT? | Volta ao Zidane girando com o crachá do quadro 0 (loop) | Whoosh da roleta |
+| 0–2 s | Why did Zidane's family call him Yazid? | WHY "YAZID"? | Primeiro frame; muda a cada 0,5 s: roleta começa → crachá "YAZID?" balança → olhar para a câmera → push-in no crachá | Whoosh da roleta |
+| 2–4 s | Five things you didn't know. Number five answers it. | 5 SECRETS · WAIT FOR #5 | Cinco cartas viradas em leque; a quinta brilha | Tambor curto |
+| 4–10 s | One. His parents came from Kabylie, in Algeria. | 1/5 · ROOTS | Mapa desenhado: linha do norte da Argélia até a França; montanhas da Cabília em traço de giz | Vento + flauta suave |
+| 10–16 s | Two. He grew up in La Castellane, a housing estate in Marseille. | 2/5 · MARSEILLE | Zidane adolescente de frente driblando entre prédios altos, bola na praça de concreto | Eco de bola no concreto, crianças |
+| 16–22 s | Three. Blackburn could have signed him in 1995. They passed. | 3/5 · BLACKBURN SAID NO | Contrato voando por cima de uma mesa e caindo no lixo; Zidane de frente erguendo a sobrancelha | Papel amassando, "boing" cômico |
+| 22–29 s | Four. France debut, 1994. On from the bench, 2–0 down. He scores twice. | 4/5 · DEBUT DOUBLE | Placar desenhado 0–2; Zidane entra, chute de esquerda, depois cabeçada; placar vira 2–2 | Rede dupla + estádio |
+| 29–33 s | Most surprising so far: Blackburn's no, or the debut double? | BLACKBURN OR DEBUT? | Tela dividida: lixeira com contrato × placar 2–2 | Whoosh duplo |
+| 33–38 s | (0,5 s silêncio) Five. His full name: Zinedine Yazid Zidane. At home, he was just Yazid… | 5/5 · YAZID | Zidane menino de frente num corredor de prédio, mãe chamando da janela; letreiro "ZINEDINE YAZID ZIDANE" com YAZID acendendo; freeze ~18 quadros → volta ao Zidane girando com o crachá do quadro 0 (loop) | Silêncio 0,5 s, voz distante chamando (sem palavras), whoosh da roleta |
 
-Comentário fixado: "Most surprising: Blackburn's 'no' or the debut double?"
-Título: "Zidane: 5 Things You Didn't Know #shorts"
+**LOOP:** "At home, he was just Yazid…" → "Why did Zidane's family call him Yazid?"
+
+Comentário fixado: "Most surprising: Blackburn's 'no' or Zidane's debut double?"
+Título: "Why Did Zidane's Family Call Him Yazid? #shorts"
 Legenda (YouTube e TikTok):
-Most surprising: Blackburn's 'no' or the debut double?
-Send this to a Real Madrid fan
-#zidane #football #realmadrid
+Why did Zidane's family call him Yazid?
+Send this to a Real Madrid fan who thinks they know everything about Zizou
+Most surprising: Blackburn's 'no' or Zidane's debut double?
+#zidane #zizou #realmadrid #equipedefrance
 
 ## fatos_verificar
 

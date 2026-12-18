@@ -1,31 +1,35 @@
 # #92 · garrincha-the-bent-legs-nobody
 
-[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-16T03:13). Grade: 2026-12-25 15:00 UTC.
+[18/12 04:05 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-18 03:08:36; brief 11 aplicado, tarefa 238). Grade: 2026-12-25 15:00 UTC.
 
 ## script_md
 
-**PRINCIPAL · ~42 s · loop · historia**
-**PRIMEIRO FRAME (= capa, brief 14/12):** rosto do Garrincha adulto de FRENTE ocupando mais da metade da altura (cabelo preto curto penteado, sorriso maroto de lado, sobrancelhas arqueadas, camisa amarela lisa sem escudo), corpo em ginga de drible com as pernas tortas visíveis e exageradas (uma curvando para dentro, outra para fora), a bola parada entre os pés e um zagueiro borrado caindo atrás; fundo azul-escuro. Texto no terço de cima: THE **BENT** LEGS (BENT em amarelo).
+**PRINCIPAL · ~43 s · loop · historia**
+**PRIMEIRO FRAME (= capa, brief 11):** rosto do Pelé adulto jovem (cabelo curto, 21 anos, cara adulta) de FRENTE ocupando mais da metade da altura, segurando a coxa com dor contida (nada gráfico); camisa amarela lisa sem escudo; atrás, borrado, um jogador de camisa amarela em ginga de drible com pernas tortas exageradas e um zagueiro caindo (rosto não legível); fundo azul-escuro. Texto no terço de cima: PELÉ WAS **OUT** (OUT em amarelo). Texto do gancho já no quadro 0.
 
 | Tempo | Narração (EN) | Texto na tela | Imagem / animação | Câmera e som |
 |---|---|---|---|---|
-| 0–2 s | Garrincha's legs were bent like question marks. | THE BENT LEGS | Primeiro frame; muda a cada 0,5 s: ginga para a esquerda → para a direita → zagueiro cai → sorriso para a câmera | Whoosh de drible + "oof" |
-| 2–7 s | One bent in. One bent out. One shorter than the other. | ONE IN · ONE OUT | Close nas pernas desenhadas; setas de giz mostrando a curva de cada uma e a diferença de altura | Giz riscando |
-| 7–12 s | Nobody built a star like that. He became one anyway. | HE BECAME ONE ANYWAY | Garrincha jovem de frente driblando num campo de terra, galinhas e crianças correndo atrás | Risadas, bola na terra |
-| 12–17 s | 1962 World Cup, Chile. Brazil have Pelé. | BRAZIL HAVE PELÉ | Pelé de frente sorrindo, aquecendo; Garrincha ao lado piscando | Torcida, samba de fundo |
-| 17–22 s | Two games in, Pelé gets injured. Out of the tournament. | PELÉ IS OUT | Pelé de frente segurando a coxa, expressão de dor contida (nada gráfico); luz do estádio esfria | Música corta, silêncio pesado |
-| 22–27 s | So the bent legs take over. | THE BENT LEGS TAKE OVER | Zoom nas pernas tortas; Garrincha passa por um, dois, três zagueiros que giram como pinos | Whoosh triplo, tambores |
-| 27–32 s | Goals with his head. Goals with a curling shot. Four in total. | 4 GOALS | Cabeçada para o gol; depois chute com curva, linha luminosa desenhando o efeito | Rede + rugido |
-| 32–35 s | A Chilean paper asked what planet he came from. | WHAT PLANET? | Jornal desenhado com manchete em espanhol borrada e um planeta ilustrado; Garrincha de frente sorrindo | Papel + efeito espacial cômico |
-| 35–38 s | (0,5 s silêncio) Brazil are world champions. Garrincha, best player of the tournament. | WORLD CHAMPIONS | Garrincha erguido nos ombros dos companheiros; freeze ~18 quadros no sorriso | Silêncio 0,5 s, depois explosão do estádio |
-| 38–42 s | Greatest dribbler ever: Garrincha or Messi? | GARRINCHA OR MESSI? | Volta à ginga do Garrincha do quadro 0 (loop) | Whoosh de drible |
+| 0–2 s | Pelé got injured. Who won Brazil the Cup? | PELÉ IS OUT. WHO WON? | Primeiro frame; muda a cada 0,5 s: Pelé segura a coxa → luz esfria → a figura borrada atrás gira o quadril → zagueiro cai | Música corta + "oof" |
+| 2–6 s | 1962 World Cup, Chile. Brazil have Pelé. | CHILE 1962 | Pelé de frente sorrindo, aquecendo | Torcida, samba de fundo |
+| 6–10 s | Two games in, he's hurt. Out of the tournament. | OUT OF THE CUP | Pelé no banco, expressão contida; estádio esfria | Silêncio pesado |
+| 10–14 s | But Brazil have someone else. Look at his legs. | LOOK AT HIS LEGS | Câmera desce de um rosto fora de quadro até as pernas tortas | Tambor grave |
+| 14–19 s | One bent in. One bent out. One shorter than the other. | ONE IN · ONE OUT | Setas de giz mostrando a curva de cada perna e a diferença de altura | Giz riscando |
+| 19–24 s | Bent like question marks. Defenders can't read them. | ? ? ? | Pernas viram pontos de interrogação; três zagueiros giram como pinos | Whoosh triplo |
+| 24–29 s | Goals with his head. Goals with a curling shot. Four in total. | 4 GOALS | Cabeçada para o gol; depois chute com curva, linha luminosa desenhando o efeito (rosto ainda de costas) | Rede + rugido |
+| 29–33 s | A Chilean paper asked what planet he came from. | WHAT PLANET? | Jornal desenhado com manchete em espanhol borrada e um planeta ilustrado | Papel + efeito espacial cômico |
+| 33–36 s | Brazil are world champions. Without Pelé on the pitch. | WORLD CHAMPIONS | Jogador erguido nos ombros dos companheiros, de costas; Pelé aplaudindo de fora | Explosão do estádio |
+| 36–39 s | Messi or him: who's the greatest dribbler ever? | MESSI OR HIM? | Split: Messi de frente x silhueta de pernas tortas | Whoosh de drible |
+| 39–43 s | (0,5 s silêncio) Best player of the Cup: Garrincha. Garrincha won it when Pelé got injured. | GARRINCHA | Payoff: Garrincha vira de FRENTE (sorriso maroto, sobrancelhas arqueadas); freeze ~18 quadros; corte para o quadro 0 (loop) | Silêncio 0,5 s, depois samba |
 
-Comentário fixado: "Greatest dribbler ever: Garrincha or Messi?"
-Título: "Garrincha: The Bent Legs Nobody Could Stop #shorts"
+**LOOP:** "Garrincha won it when Pelé got injured." → "Pelé got injured. Who won Brazil the Cup?"
+
+Comentário fixado: "Messi or him: who's the greatest dribbler ever?"
+Título: "Pelé Got Injured. Who Won Brazil the Cup?"
 Legenda (YouTube e TikTok):
-Greatest dribbler ever: Garrincha or Messi?
-Send this to a Botafogo fan
-#garrincha #worldcup #brazil
+Pelé got injured. So who won Brazil the Cup?
+Send this to a Brazil fan who thinks Pelé won 1962 alone
+Messi or Garrincha: who's the greatest dribbler ever?
+#pele #brazil #worldcup #botafogo
 
 ## fatos_verificar
 

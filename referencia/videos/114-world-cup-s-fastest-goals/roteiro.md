@@ -1,31 +1,34 @@
 # #114 · world-cup-s-fastest-goals
 
-[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-16T03:13). Grade: 2026-12-26 11:00 UTC.
+[18/12 04:05 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-18 03:07:41; brief 11 aplicado, tarefa 238). Grade: 2026-12-26 11:00 UTC.
 
 ## script_md
 
 **PRINCIPAL · ~42 s · loop · ranking-contagem**
-**PRIMEIRO FRAME (= capa, brief 14/12):** rosto do Clint Dempsey adulto (barba, laterais raspadas) de FRENTE ocupando mais da metade da altura, gritando em comemoração e erguendo ao lado do rosto um cronômetro analógico com os ponteiros borrados (sem número legível); camisa branca lisa sem escudo; fundo preto liso. Texto no terço de cima: **FASTEST** WORLD CUP GOALS EVER (FASTEST em vermelho).
+**PRIMEIRO FRAME (= capa, brief 11):** rostos de Messi (barba, cabelo castanho) e Cristiano Ronaldo (topete, mandíbula marcada) adultos de FRENTE, lado a lado, ocupando mais da metade da altura, os dois de olhos arregalados olhando para um cronômetro analógico gigante entre eles com os ponteiros borrados (sem número legível); camisas lisas sem escudo; fundo preto liso. Texto no terço de cima: **NOT** MESSI. **NOT** RONALDO. (NOT em vermelho). Texto do gancho já no quadro 0.
 
 | Tempo | Narração (EN) | Texto na tela | Imagem / animação | Câmera e som |
 |---|---|---|---|---|
-| 0–2 s | Blink, and these World Cup goals are gone. | FASTEST WORLD CUP GOALS EVER | Primeiro frame; muda a cada 0,5 s: Dempsey grita de frente → cronômetro na mão gira → piscar de olho gigante → corte seco | Tique-taque acelerado |
-| 2–4 s | Top five fastest. Wait for number one. | TOP 5 · WAIT FOR #1 | Contagem '5' explode na tela sobre o gramado | Whoosh |
-| 4–10 s | Number five. Clint Dempsey, USA against Ghana, 2014. About half a minute in. | #5 · DEMPSEY · 2014 | Dempsey (barba, cabeça raspada dos lados) entra driblando e chuta cruzado; cronômetro desenhado sem número | Chute + rede |
-| 10–16 s | Number four. Bryan Robson, England against France, 1982. Under thirty seconds. | #4 · ROBSON · 1982 | Robson (cabelo anos 80, bigode leve) sobe de voleio na área; camisa branca lisa | Rede + torcida vintage |
-| 16–22 s | Number three. Ernst Lehner, Germany against Austria, 1934. Faster still. | #3 · LEHNER · 1934 | Traço sépia, bola de couro com cordão, Lehner chutando de bigode e calção longo | Som de rádio antigo |
-| 22–28 s | Number two. Václav Mašek, Czechoslovakia against Mexico, 1962. Fifteen seconds. | #2 · MAŠEK · 15 s | Mašek corre direto da saída e chuta; números '15' batem na tela | Batida forte |
-| 28–28.5 s | (0,5 s de silêncio) | #1 | Freeze ~18 quadros no apito do árbitro na boca | Silêncio |
-| 28.5–35 s | Number one. Hakan Şükür, Turkey against South Korea, 2002. Eleven seconds. | #1 · ŞÜKÜR · 11 s | ZOOM no objeto-símbolo: cronômetro parando em 11; Şükür (careca, alto) de frente comemorando | Apito + rede + estouro |
-| 35–38 s | Still the record. One fast goal is missing. Did we miss yours? | DID WE MISS ONE? | Silhueta de um sexto jogador com '?' no peito | Tique-taque baixo |
-| 38–42 s | Can anyone beat 11 seconds: yes or no? | BEAT 11 SECONDS? YES OR NO | Volta ao quadro 0: Dempsey de frente com o cronômetro (loop) | Tique-taque acelerado |
+| 0–2 s | Fastest World Cup goal ever? Not Messi. Not Ronaldo. | NOT MESSI. NOT RONALDO. | Primeiro frame; muda a cada 0,5 s: ponteiro dispara → Messi balança a cabeça → Ronaldo balança a cabeça → X vermelho em cada um | Tique-taque acelerado + buzina de erro dupla |
+| 2–4 s | Top five. Wait for number one. | TOP 5 · WAIT FOR #1 | Contagem '5' explode na tela sobre o gramado | Whoosh |
+| 4–10 s | Number five. Clint Dempsey, USA against Ghana, 2014. About half a minute in. | #5 · DEMPSEY · 2014 | Dempsey (barba, laterais raspadas) entra driblando e chuta cruzado; cronômetro sem número | Chute + rede |
+| 10–16 s | Number four. Bryan Robson, England against France, 1982. Under thirty seconds. | #4 · ROBSON · 1982 | Robson (cabelo anos 80) sobe de voleio na área; camisa branca lisa | Rede + torcida vintage |
+| 16–22 s | Number three. Ernst Lehner, Germany against Austria, 1934. Faster still. | #3 · LEHNER · 1934 | Traço sépia, bola de couro com cordão, Lehner de bigode e calção longo | Som de rádio antigo |
+| 22–28 s | Number two. Václav Mašek, Czechoslovakia against Mexico, 1962. Fifteen seconds. | #2 · MAŠEK · 15 s | Mašek corre direto da saída e chuta; '15' bate na tela | Batida forte |
+| 28–31.5 s | Before number one: did we forget someone? Name him. | DID WE FORGET SOMEONE? | Silhueta de um sexto jogador com '?' no peito | Tique-taque baixo |
+| 31.5–32 s | (0,5 s de silêncio) | #1 | Freeze ~18 quadros no apito do árbitro na boca | Silêncio |
+| 32–37.5 s | Number one. Turkey against South Korea, 2002. Still the record. | #1 · 2002 | Jogador alto de costas na saída de bola; cronômetro começa a correr | Apito + passos |
+| 37.5–42 s | Eleven seconds. Hakan Şükür. Not Messi. Not Ronaldo. | 11 s · ŞÜKÜR | Payoff: cronômetro trava em 11; Şükür (careca, alto) vira de frente comemorando; corte para o quadro 0 (loop) | Rede + estouro; tique-taque no corte |
 
-Comentário fixado: "Can anyone beat 11 seconds: yes or no?"
-Título: "World Cup's Fastest Goals Ever: Wait for #1 #shorts"
+**LOOP:** "Eleven seconds. Hakan Şükür. Not Messi. Not Ronaldo." → "Fastest World Cup goal ever? Not Messi. Not Ronaldo."
+
+Comentário fixado: "Did we forget someone? Name him."
+Título: "Not Messi, Not Ronaldo: Fastest World Cup Goal? Wait for #1"
 Legenda (YouTube e TikTok):
-Can anyone beat 11 seconds: yes or no?
-Tag a fan who's always late to kickoff
-#worldcup #football #fastestgoal
+Fastest World Cup goal ever: not Messi, not Ronaldo. So who?
+Send this to a World Cup fan who always misses kickoff
+Did we forget someone? Name him.
+#worldcup #messi #ronaldo #fastestgoal
 
 ## fatos_verificar
 

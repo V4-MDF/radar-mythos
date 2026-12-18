@@ -1,29 +1,31 @@
 # #60 · messi-s-argentina-debut-went
 
-[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-16T03:13). Grade: 2026-12-23 23:00 UTC.
+[18/12 04:05 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-18 03:06:33; brief 11 aplicado, tarefa 238). Grade: 2026-12-23 23:00 UTC.
 
 ## script_md
 
-**LEVE · ~22 s · loop · historia**
-**PRIMEIRO FRAME (= capa, brief 14/12):** rosto do Messi aos 18 (adulto jovem, rosto fino mas NÃO infantil, cabelo comprido castanho até a orelha, sem barba) de FRENTE, ocupando mais da metade da altura, entrando em campo correndo com sorriso nervoso e olhos arregalados, braço erguido saudando; camisa listrada celeste e branca lisa sem número nem escudo; fundo bordô chapado. Texto no terço de cima: MESSI'S NIGHTMARE **DEBUT** (DEBUT em amarelo).
+**LEVE · ~22 s · loop · megastar-why (historia)**
+**PRIMEIRO FRAME (= capa, brief 11):** rosto do Messi aos 18 (adulto jovem, rosto fino mas NÃO infantil, cabelo comprido castanho até a orelha, sem barba) de FRENTE, ocupando mais da metade da altura, olhos marejados e lábio tremendo, mão puxando a gola da camisa; camisa listrada celeste e branca lisa sem número nem escudo; fundo bordô chapado. Texto no terço de cima já no quadro 0: WHY DID MESSI **CRY**? (CRY em amarelo).
 
 | Tempo | Narração (EN) | Texto na tela | Imagem / animação | Câmera e som |
 |---|---|---|---|---|
-| 0–2 s | Messi's first Argentina game lasted under a minute. | MESSI'S NIGHTMARE DEBUT | Primeiro frame; muda a cada 0,5 s: corrida → sorriso → push-in nos olhos → cronômetro surge no canto | Apito + tique de relógio |
-| 2–5 s | August 2005. Budapest. A friendly against Hungary. | BUDAPEST · 2005 | Estádio noturno, vermelho × celeste e branco, sem escudos | Torcida |
-| 5–8 s | Messi is eighteen. He comes off the bench. | AGE 18 | Messi de frente na linha lateral, ajeitando a camisa, entra correndo | Ovação curta |
-| 8–11 s | He gets the ball. A defender grabs his shirt. | GRABBED | Zagueiro de vermelho puxa a camisa; zoom no tecido esticado | Tecido rasgando |
-| 11–14 s | Messi pulls his arm free. It catches the defender. | ARM FREE | Braço se solta; zagueiro cai de costas exagerando | Swoosh + queda |
-| 14–16 s | Straight red card. | RED | 0,5 s de silêncio; mão do árbitro (sem rosto) ergue cartão vermelho; freeze ~18 quadros | Silêncio → apito longo |
-| 16–19 s | He walks off in tears. Less than a minute played. | UNDER A MINUTE | Messi de frente saindo, enxugando os olhos; cronômetro para antes de 1:00 | Trilha triste |
-| 19–22 s | Harsh red card… or fair call? | HARSH OR FAIR? | Volta ao Messi sorrindo do quadro 0 (loop) | Apito |
+| 0–2 s | Why did Messi cry on his Argentina debut? | WHY DID MESSI CRY? | Primeiro frame; muda a cada 0,5 s: lágrima brilha → olhar para baixo → push-in nos olhos → cronômetro surge no canto | Tique de relógio + apito distante |
+| 2–5 s | August 2005. Budapest. Messi is eighteen. | BUDAPEST · AGE 18 | Estádio noturno, vermelho × celeste e branco, sem escudos; Messi de frente na linha lateral ajeitando a camisa | Torcida |
+| 5–8 s | He comes off the bench. First touch of the ball… | FIRST TOUCH | Messi entra correndo, sorriso nervoso, recebe a bola | Ovação curta |
+| 8–11 s | Then a defender grabs his shirt. | GRABBED | Zagueiro de vermelho puxa a camisa; zoom no tecido esticado | Tecido esticando |
+| 11–14 s | But that's not the strange part. Messi pulls his arm free… and it catches the defender. | ARM FREE | Braço se solta; zagueiro cai de costas exagerando | Swoosh + queda |
+| 14–17 s | Ref or Messi: whose side are you on? | REF OR MESSI? | Mão do árbitro (sem rosto) descendo devagar até o bolso; tela dividida árbitro × Messi | Tambor de suspense |
+| 17–22 s | (0,5 s silêncio) Straight red. Under a minute played. He walked off crying… | RED · UNDER A MINUTE | Cartão vermelho erguido; freeze ~18 quadros; cronômetro para antes de 1:00; Messi de frente saindo e enxugando os olhos → volta ao quadro 0 (loop) | Silêncio → apito longo → trilha triste |
 
-Comentário fixado: "Harsh red card… or fair call?"
-Título: "Messi's Argentina Debut Went Horribly Wrong #shorts"
+**LOOP:** "He walked off crying…" → "Why did Messi cry on his Argentina debut?"
+
+Comentário fixado: "Ref or Messi: whose side are you on?"
+Título: "Why Did Messi Cry on His Argentina Debut? #shorts"
 Legenda (YouTube e TikTok):
-Harsh red card… or fair call?
-Send this to an Argentina fan
-#messi #argentina #football
+Why did Messi cry on his Argentina debut?
+Send this to a Messi fan who thinks he never gets sent off
+Ref or Messi: whose side are you on?
+#messi #leomessi #argentina #seleccionargentina
 
 ## fatos_verificar
 

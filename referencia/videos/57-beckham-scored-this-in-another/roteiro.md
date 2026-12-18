@@ -1,33 +1,37 @@
 # #57 · beckham-scored-this-in-another
 
-[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-16T03:11). Grade: 2026-12-25 19:00 UTC.
+[18/12 04:05 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-18 03:07:24; brief 11 aplicado, tarefa 238). Grade: 2026-12-25 19:00 UTC.
 
 ## script_md
 
-**PRINCIPAL · ~41 s · loop · historia**
-**PRIMEIRO FRAME (= capa, brief 14/12):** rosto do Beckham jovem (21 anos, cara adulta, franja loira caída exagerada) de FRENTE ocupando mais da metade da altura, gritando de braços abertos logo após o chute, a perna direita ainda no alto em primeiro plano mostrando a chuteira lisa (sem marca); camisa vermelha lisa sem escudo; fundo vermelho-escuro liso. Texto no terço de cima: IN ANOTHER MAN'S **BOOTS** (BOOTS em amarelo).
+**PRINCIPAL · ~42 s · loop · historia**
+**PRIMEIRO FRAME (= capa, brief 11):** rosto do Beckham jovem (21 anos, cara adulta, franja loira caída exagerada) de FRENTE ocupando mais da metade da altura, gritando de braços abertos logo após o chute, a perna direita ainda no alto em primeiro plano mostrando a chuteira lisa (sem marca) com a língua bordada mas o nome coberto por um borrão/tarja; camisa vermelha lisa sem escudo; fundo vermelho-escuro liso. Texto no terço de cima: WHOSE **BOOTS**? (BOOTS em amarelo). Texto do gancho já no quadro 0.
 
 | Tempo | Narração (EN) | Texto na tela | Imagem / animação | Câmera e som |
 |---|---|---|---|---|
-| 0–2 s | Beckham scored this in another man's boots. | IN ANOTHER MAN'S BOOTS | Primeiro frame; muda a cada 0,5 s: perna termina o chute → rosto vira para a câmera gritando → push-in na chuteira → o pé balança e mostra a língua da chuteira (ainda sem nome legível) | Chute seco + torcida subindo |
-| 2–5 s | August 1996. Opening day. He is 21. | AUGUST 1996 · AGE 21 | Beckham jovem (franja loira caída) amarrando a chuteira no vestiário, câmera girando | Vestiário, eco de travas |
+| 0–2 s | Whose name was on Beckham's boots here? | WHOSE BOOTS? | Primeiro frame; muda a cada 0,5 s: perna termina o chute → rosto vira para a câmera gritando → push-in na língua da chuteira → borrão tremendo sobre o nome | Chute seco + torcida subindo |
+| 2–5 s | August 1996. Opening day. He is 21. | AUGUST 1996 · AGE 21 | Beckham jovem amarrando a chuteira no vestiário, câmera girando | Vestiário, eco de travas |
 | 5–9 s | He needs new boots. Only one pair fits. | ONLY ONE PAIR FITS | Caixas de chuteira lisas (sem marca) caindo de uma prateleira; só uma brilha | Caixas caindo + 'ding' |
-| 9–13 s | They were made for someone else. Rangers' Charlie Miller. | MADE FOR CHARLIE MILLER | Split: Charlie Miller (ruivo, cara adulta) à esquerda olhando o par de chuteiras sumir para a direita | Whoosh |
-| 13–17 s | His name is stitched on the tongue. | "CHARLIE" | ZOOM no objeto-símbolo: a língua da chuteira com 'CHARLIE' bordado em linha branca | Agulha costurando; música baixa |
+| 9–13 s | But they weren't made for him. | NOT HIS BOOTS | Etiqueta da caixa com nome riscado/borrado; Beckham franze a testa | Disco arranhando |
+| 13–17 s | Another player's name is stitched on the tongue. | ANOTHER NAME | ZOOM no objeto-símbolo: agulha bordando letras na língua, cobertas por tarja | Agulha costurando; música baixa |
 | 17–21 s | Against Wimbledon, United already lead 2–0. Late on. | 2–0 · LATE ON | Placar genérico desenhado, relógio correndo sem número | Torcida, apito distante |
 | 21–25 s | Ball at his feet. On the halfway line. | HALFWAY LINE | Plano alto: Beckham sobre a linha do meio-campo, câmera desce até ele | Batida de tambor |
-| 25–28 s | He looks up. The keeper is off his line. | KEEPER OFF HIS LINE | Close nos olhos de Beckham → corte para Neil Sullivan adiantado, longe do gol | Coração batendo |
-| 28–29 s | (0,5 s de silêncio) |  | Pé recua; freeze ~18 quadros na chuteira com 'CHARLIE' no instante do contato | Silêncio total |
-| 29–33 s | He shoots. It drops over Neil Sullivan. 3–0. | 3–0 | Bola em arco longo, câmera segue; Sullivan agarrado à rede olhando para cima | Estouro da torcida |
-| 33–37 s | A star is born. In boots with Charlie's name. | A STAR IS BORN | Beckham de braços abertos, flashes; corte para a língua 'CHARLIE' de novo | Flashes de câmera |
-| 37–41 s | Bigger story: the goal… or the boots? | GOAL OR BOOTS? | Volta ao quadro 0: rosto do Beckham de frente comemorando, perna no fim do chute (loop) | Chute seco (mesmo som do início) |
+| 25–28 s | He looks up. The keeper is off his line. | KEEPER OFF HIS LINE | Close nos olhos de Beckham → corte para Neil Sullivan adiantado | Coração batendo |
+| 28–29 s | (0,5 s de silêncio) |  | Freeze ~18 quadros na chuteira (nome ainda tarjado) no instante do contato | Silêncio total |
+| 29–33 s | He shoots. It drops over Neil Sullivan. 3–0. | 3–0 | Bola em arco longo; Sullivan agarrado à rede olhando para cima | Estouro da torcida |
+| 33–36 s | A star is born. In someone else's boots. | A STAR IS BORN | Beckham de braços abertos, flashes | Flashes de câmera |
+| 36–38.5 s | Beckham or Ronaldo: who'd you trust from halfway? | BECKHAM OR RONALDO? | Split: Beckham e Ronaldo de frente sobre a linha do meio-campo | Batida |
+| 38.5–42 s | The name? Charlie. Rangers' Charlie Miller. Charlie Miller's name, on Beckham's boots. | "CHARLIE" | Payoff: a tarja arranca e mostra 'CHARLIE' bordado em linha branca; split com Charlie Miller (ruivo, cara adulta) piscando; corte para o quadro 0 (loop) | Rasgo de fita + chute seco (mesmo som do início) |
 
-Comentário fixado: "Bigger story: the goal… or the boots?"
-Título: "Beckham Scored This in Another Man's Boots #shorts"
+**LOOP:** "Charlie Miller's name, on Beckham's boots." → "Whose name was on Beckham's boots here?"
+
+Comentário fixado: "Beckham or Ronaldo: who'd you trust from halfway?"
+Título: "Whose Name Was on Beckham's Boots?"
 Legenda (YouTube e TikTok):
-Bigger story: the goal… or the boots?
-Send this to a Manchester United fan
-#beckham #football #footballstory
+Whose name was on Beckham's boots for this goal?
+Send this to a Manchester United fan who still has this goal on repeat
+Beckham or Ronaldo: who'd you trust from halfway?
+#beckham #manutd #rangers #premierleague
 
 ## fatos_verificar
 

@@ -1,31 +1,34 @@
 # #87 · messi-and-ronaldo-kept-passing
 
-[17/12 03:45 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-16T03:12). Grade: 2026-12-25 23:00 UTC.
+[18/12 04:05 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-18 03:07:24; brief 11 aplicado, tarefa 238). Grade: 2026-12-25 23:00 UTC.
 
 ## script_md
 
-**LEVE · ~22 s · loop · corrida-de-numeros**
-**PRIMEIRO FRAME (= capa, brief 14/12):** rostos de Messi (barba, cabelo castanho) e Cristiano Ronaldo (topete, mandíbula marcada) adultos, de FRENTE, lado a lado, ocupando mais da metade da altura, os dois puxando ao mesmo tempo uma bola dourada brilhante genérica (sem logo) no centro; camisas lisas sem escudo (Messi listrada azul-grená lisa, Ronaldo branca lisa); fundo azul-marinho liso. Texto no terço de cima: TEN YEARS, **TWO** NAMES (TWO em dourado).
+**LEVE · ~23 s · loop · corrida-de-numeros**
+**PRIMEIRO FRAME (= capa, brief 11):** rostos de Messi (barba, cabelo castanho) e Cristiano Ronaldo (topete, mandíbula marcada) adultos, de FRENTE, lado a lado, ocupando mais da metade da altura, os dois puxando ao mesmo tempo uma bola dourada brilhante genérica (sem logo) no centro; camisas lisas sem escudo (Messi listrada azul-grená lisa, Ronaldo branca lisa); fundo azul-marinho liso. Texto no terço de cima: TEN YEARS, **TWO** NAMES (TWO em dourado). Texto do gancho já no quadro 0.
 
 | Tempo | Narração (EN) | Texto na tela | Imagem / animação | Câmera e som |
 |---|---|---|---|---|
 | 0–2 s | Messi and Ronaldo kept passing this golden ball. | MESSI VS RONALDO | Primeiro frame; muda a cada 0,5 s: Ronaldo puxa a bola dourada → Messi puxa de volta → flash → contador '2008' entra girando | Tilintar metálico a cada troca |
-| 2–4 s | 2008: Ronaldo. | 2008 · RONALDO | Número grande; bola dourada pula para as mãos do Ronaldo (pose de pernas abertas) | Batida + 'ding' |
-| 4–7 s | 2009. 2010. 2011. 2012. Messi. Messi. Messi. Messi. | 2009–2012 · MESSI x4 | Números correndo como contador; Messi empilhando quatro bolas douradas | Quatro 'dings' rápidos |
+| 2–4 s | 2008: Ronaldo. | 2008 · RONALDO | Bola dourada pula para as mãos do Ronaldo | Batida + 'ding' |
+| 4–7 s | 2009. 2010. 2011. 2012. Messi. Messi. Messi. Messi. | 2009–2012 · MESSI x4 | Contador correndo; Messi empilhando quatro bolas douradas | Quatro 'dings' rápidos |
 | 7–9 s | 2013, 2014: Ronaldo. Ronaldo. | 2013–2014 · RONALDO x2 | Ronaldo toma duas bolas da pilha | Dois 'dings' |
 | 9–10.5 s | 2015: Messi. | 2015 · MESSI | Messi recupera uma | 'Ding' |
 | 10.5–12.5 s | 2016, 2017: Ronaldo. Ronaldo. | 2016–2017 · RONALDO x2 | Ronaldo pega mais duas, sorriso largo | Dois 'dings' |
 | 12.5–14 s | Ten years. Five each. | 5 – 5 | Os dois lado a lado, cinco bolas cada, se encarando | Música para |
-| 14–14.5 s | (0,5 s de silêncio) | 2018 | Freeze ~18 quadros no número 2018 entrando | Silêncio |
-| 14.5–18 s | Then 2018. A Croatian midfielder took it. Luka Modrić. | 2018 · MODRIĆ | Modrić (cabelo longo, faixa) entra de lado e pega a bola das mãos dos dois | 'Ding' grave + torcida |
-| 18–22 s | Better in those ten years: Messi or Ronaldo? | MESSI OR RONALDO? | Volta ao quadro 0: Messi e Ronaldo de frente puxando a bola dourada (loop) | Tilintar metálico |
+| 14–17 s | Messi or Ronaldo: who was better in those ten years? | MESSI OR RONALDO? | Split com as duas pilhas de cinco; um '?' gira entre eles | Tique-taque |
+| 17–17.5 s | (0,5 s de silêncio) | 2018 | Freeze ~18 quadros no número 2018 entrando | Silêncio |
+| 17.5–23 s | Then 2018. Croatia's Luka Modrić took it. Modrić took the golden ball they kept passing. | 2018 · MODRIĆ | Payoff: Modrić (cabelo longo, faixa) entra de lado e pega a bola das mãos dos dois; corte para o quadro 0 (loop) | 'Ding' grave + torcida; tilintar metálico no corte |
 
-Comentário fixado: "Better in those ten years: Messi or Ronaldo?"
-Título: "Messi and Ronaldo Kept Passing This Trophy Around #shorts"
+**LOOP:** "Modrić took the golden ball they kept passing." → "Messi and Ronaldo kept passing this golden ball."
+
+Comentário fixado: "Messi or Ronaldo: who was better in those ten years?"
+Título: "Messi and Ronaldo Kept Passing This Trophy Around"
 Legenda (YouTube e TikTok):
-Better in those ten years: Messi or Ronaldo?
-Tag a fan who still argues Messi vs Ronaldo
-#messi #ronaldo #ballondor
+Who finally stopped Messi and Ronaldo passing this around?
+Send this to a Barcelona fan who still argues Messi vs Ronaldo
+Messi or Ronaldo: who was better in those ten years?
+#messi #ronaldo #modric #ballondor
 
 ## fatos_verificar
 
