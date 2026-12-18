@@ -470,3 +470,9 @@ CASTS_L1.p37_mespa = { title: "MESSI · A ESPANHA QUERIA", groups: [
     kidA: { kit: ARG22, number: " ", label: "MESSI (Sub-20)", skin: "clara", hair: "castanho", style: "medio", build: { head: 1.04 } },
     co1: { kit: TRACK, label: "TÉCNICO 1 (genérico)", skin: "clara", hair: "grisalho", style: "curto", build: AD52 }, co2: { kit: TRACK, label: "TÉCNICO 2 (genérico)", skin: "media", hair: "escuro", style: "calvo", build: AD52 },
     afa: { kit: SHIRT_DAD, label: "FUNCIONÁRIO (genérico)", skin: "media", hair: "escuro", style: "curto", build: AD52 } }] ] };
+// #29 · por que o gol tem rede (1889–1891): dois times de época genéricos (branco e azul-escuro, sem escudo), árbitro de preto, o engenheiro de terno.
+CASTS_L1.p29_redes = { title: "AS REDES DO GOL", groups: [
+  ["1889", { atk: { kit: FRA31, number: " ", label: "ATACANTE (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52, note: "bigode de época" },
+    def: { kit: ENG31, number: " ", label: "ZAGUEIRO (genérico)", skin: "clara", hair: "loiro", style: "medio", build: AD52 },
+    ref: { kit: REF66, label: "ÁRBITRO", skin: "clara", hair: "grisalho", style: "calvo", build: AD52 },
+    eng: { kit: SUIT("#3a2d24", "#4a3a2e"), label: "ENGENHEIRO (genérico)", skin: "clara", hair: "escuro", style: "curto", build: AD52 } }] ] };
