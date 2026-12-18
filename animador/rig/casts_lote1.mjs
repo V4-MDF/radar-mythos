@@ -459,3 +459,7 @@ CASTS_L1.p70_r10b = { title: "RONALDINHO · OVAÇÃO NO BERNABÉU", groups: [
 CASTS_L1.p51_cedo = { title: "O TÍTULO COMEMORADO CEDO", groups: [
   ["vermelho", { red1: { kit: RED7, number: "7", label: "VERMELHO 1", skin: "clara", hair: "castanho", style: "curto", build: AD52 }, red2: { kit: RED7, number: "5", label: "VERMELHO 2", skin: "negra", hair: "preto", style: "raspado", build: AD52 }, red3: { kit: RED7, number: "3", label: "VERMELHO 3", skin: "media", hair: "preto", style: "medio", build: AD52 } }],
   ["celeste", { sky: { kit: SKY9, number: "16", label: "ATACANTE (genérico)", skin: "media", hair: "preto", style: "curto", build: AD52 }, sky2: { kit: SKY9, number: "4", label: "CELESTE 2", skin: "clara", hair: "loiro", style: "curto", build: AD52 } }] ] };
+// #31 · o pênalti passado: goleiros genéricos (2016 de verde-limão escuro, 1982 de cinza), sem nomes nem escudos.
+CASTS_L1.p31_cruyff = { title: "O PÊNALTI PASSADO", groups: [
+  ["goleiros", { gk16: { kit: gk("#2b6a3a", "#f2c400", "1"), label: "GOLEIRO 2016 (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    gk82: { kit: gk("#5a5f6a", "#1a1a1a", "1"), label: "GOLEIRO 1982 (genérico)", skin: "clara", hair: "loiro", style: "medio", build: AD52 } }] ] };
