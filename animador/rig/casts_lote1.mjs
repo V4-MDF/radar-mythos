@@ -1,6 +1,6 @@
 // Elencos do lote 1 (roteiros 7–18): traços de fotos da época sobre o rosto estilizado do rig.
 import { BVB2223, MUN0304, BAR1617 } from "./kits2.mjs";
-import { M0523, SCP0203 } from "./kits3.mjs";
+import { M0523, SCP0203, RMA1617 } from "./kits3.mjs";
 import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0, NOR9, SKY9, RED7, TEENAVY, CRO98AZ, SEN02, LIV05C, DEP04, ARG22, THOBE } from "./kits5.mjs";
 import { BAR8283, RMA8283, MUN9899, BAY99, BAY2223, TEE_YEL, COACH, SUIT, REF, gk, POR04, POR16, GRE04, BRA21, ARG21 } from "./kits4.mjs";
 import { player } from "./chars.mjs";
@@ -429,3 +429,15 @@ CASTS_L1.p82_messi5 = { title: "MESSI · 5 SEGREDOS", groups: [
     dir: { kit: SUIT("#2a3a6a"), label: "DIRETOR (genérico)", skin: "clara", hair: "grisalho", style: "curto", build: AD52 } }],
   ["Barcelona 2004-05", team(BAR0405, { ronB: { ...RON, number: "10" }, messi30: { label: "MESSI (17)", skin: "clara", hair: "castanho", style: "medio", number: "30", build: AD52 } })],
   ["adversário", { gkA: { kit: gk("#2b2f38", "#f2c400", " "), label: "GOLEIRO", skin: "clara", hair: "escuro", style: "curto", build: AD52 } }] ] };
+
+// #50 · Ronaldo sem tatuagens: camisa branca lisa com o 7 (sem escudo), antebraços limpos.
+CASTS_L1.p50_tattoo = { title: "RONALDO · SEM TATUAGEM", groups: [
+  ["cena", team(RMA1617, { cr7: { label: "RONALDO 7", skin: "media", hair: "castanho", style: "espetado", number: "7", build: AD52, note: "adulto, topete, maxilar marcado, antebraços sem tatuagem" } })] ] };
+// #62 · Mbappé e os braços cruzados: azul-marinho liso com o 10 (sem escudo); o irmão mais novo (criança) e crianças genéricas copiando o gesto.
+CASTS_L1.p62_mbappe = { title: "MBAPPÉ · O GESTO DO IRMÃO", groups: [
+  ["cena", { mbappe: { kit: FRA16, number: "10", label: "MBAPPÉ 10", skin: "negra", hair: "preto", style: "raspado", build: AD52, note: "cabeça raspada, sorriso largo" },
+    mbappeT: { kit: TEENAVY, label: "KYLIAN (casa)", skin: "negra", hair: "preto", style: "raspado", build: AD52 },
+    ethan: { kit: TEE_CREAM, label: "ETHAN (criança)", skin: "negra", hair: "preto", style: "curto" },
+    k1: { kit: TEE_YEL, label: "CRIANÇA 1", skin: "clara", hair: "castanho", style: "medio" },
+    k2: { kit: TEENAVY, label: "CRIANÇA 2", skin: "media", hair: "preto", style: "curto" },
+    k3: { kit: TEE_CREAM, label: "CRIANÇA 3", skin: "negra", hair: "preto", style: "curto" } }] ] };
