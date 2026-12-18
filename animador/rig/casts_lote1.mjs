@@ -455,3 +455,7 @@ CASTS_L1.p70_r10b = { title: "RONALDINHO · OVAÇÃO NO BERNABÉU", groups: [
     rma: { kit: RMA0809, number: "4", label: "REAL (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
     fan1: { kit: RMA0809, number: " ", label: "TORCEDOR 1", skin: "clara", hair: "grisalho", style: "curto", build: AD52 },
     fan2: { kit: RMA0809, number: " ", label: "TORCEDORA 2", skin: "media", hair: "castanho", style: "longo", build: AD52 } }] ] };
+// #51 · título no último minuto (sem nomes no vídeo): time de vermelho liso comemorando cedo, time de azul-celeste liso virando, sem escudos.
+CASTS_L1.p51_cedo = { title: "O TÍTULO COMEMORADO CEDO", groups: [
+  ["vermelho", { red1: { kit: RED7, number: "7", label: "VERMELHO 1", skin: "clara", hair: "castanho", style: "curto", build: AD52 }, red2: { kit: RED7, number: "5", label: "VERMELHO 2", skin: "negra", hair: "preto", style: "raspado", build: AD52 }, red3: { kit: RED7, number: "3", label: "VERMELHO 3", skin: "media", hair: "preto", style: "medio", build: AD52 } }],
+  ["celeste", { sky: { kit: SKY9, number: "16", label: "ATACANTE (genérico)", skin: "media", hair: "preto", style: "curto", build: AD52 }, sky2: { kit: SKY9, number: "4", label: "CELESTE 2", skin: "clara", hair: "loiro", style: "curto", build: AD52 } }] ] };
