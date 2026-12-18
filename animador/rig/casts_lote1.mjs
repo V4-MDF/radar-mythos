@@ -463,3 +463,10 @@ CASTS_L1.p51_cedo = { title: "O TÍTULO COMEMORADO CEDO", groups: [
 CASTS_L1.p31_cruyff = { title: "O PÊNALTI PASSADO", groups: [
   ["goleiros", { gk16: { kit: gk("#2b6a3a", "#f2c400", "1"), label: "GOLEIRO 2016 (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
     gk82: { kit: gk("#5a5f6a", "#1a1a1a", "1"), label: "GOLEIRO 1982 (genérico)", skin: "clara", hair: "loiro", style: "medio", build: AD52 } }] ] };
+// #37 · Messi quase da Espanha (2004): o garoto da base (17 anos, cabelo comprido, magro) de treino azul-grená sem número, depois na seleção Sub-20 (listras, sem número nem escudo);
+// técnicos da base espanhola genéricos de agasalho; funcionário genérico da federação argentina de camisa.
+CASTS_L1.p37_mespa = { title: "MESSI · A ESPANHA QUERIA", groups: [
+  ["2004", { kid: { kit: BAR0405, number: " ", label: "MESSI (17)", skin: "clara", hair: "castanho", style: "medio", build: { head: 1.04 }, note: "magro, cabelo comprido" },
+    kidA: { kit: ARG22, number: " ", label: "MESSI (Sub-20)", skin: "clara", hair: "castanho", style: "medio", build: { head: 1.04 } },
+    co1: { kit: TRACK, label: "TÉCNICO 1 (genérico)", skin: "clara", hair: "grisalho", style: "curto", build: AD52 }, co2: { kit: TRACK, label: "TÉCNICO 2 (genérico)", skin: "media", hair: "escuro", style: "calvo", build: AD52 },
+    afa: { kit: SHIRT_DAD, label: "FUNCIONÁRIO (genérico)", skin: "media", hair: "escuro", style: "curto", build: AD52 } }] ] };
