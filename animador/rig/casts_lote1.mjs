@@ -449,3 +449,9 @@ CASTS_L1.p53_r98 = { title: "RONALDO · FINAL DE 1998", groups: [
     tm2: { kit: BRA94, number: "6", label: "COMPANHEIRO 2 (genérico)", skin: "clara", hair: "castanho", style: "medio", build: AD52 },
     fra: { kit: FRA02, number: "10", label: "FRANÇA (genérico)", skin: "clara", hair: "castanho", style: "raspado", build: AD52 },
     doc: { kit: MEDIC, label: "MÉDICO (genérico)", skin: "clara", hair: "grisalho", style: "curto", build: AD52 } }] ] };
+// #70 · Ronaldinho aplaudido no Bernabéu (19/11/2005): Barça listrado azul-grená liso com o 10 (sem escudo), Real Madrid branco genérico, torcedores de branco.
+CASTS_L1.p70_r10b = { title: "RONALDINHO · OVAÇÃO NO BERNABÉU", groups: [
+  ["cena", { ron: { ...RON, kit: BAR0405, number: "10" }, bar: { kit: BAR0405, number: "9", label: "BARÇA 9 (genérico)", skin: "negra", hair: "preto", style: "raspado", build: AD52 },
+    rma: { kit: RMA0809, number: "4", label: "REAL (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    fan1: { kit: RMA0809, number: " ", label: "TORCEDOR 1", skin: "clara", hair: "grisalho", style: "curto", build: AD52 },
+    fan2: { kit: RMA0809, number: " ", label: "TORCEDORA 2", skin: "media", hair: "castanho", style: "longo", build: AD52 } }] ] };
