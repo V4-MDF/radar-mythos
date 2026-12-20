@@ -476,3 +476,21 @@ CASTS_L1.p29_redes = { title: "AS REDES DO GOL", groups: [
     def: { kit: ENG31, number: " ", label: "ZAGUEIRO (genérico)", skin: "clara", hair: "loiro", style: "medio", build: AD52 },
     ref: { kit: REF66, label: "ÁRBITRO", skin: "clara", hair: "grisalho", style: "calvo", build: AD52 },
     eng: { kit: SUIT("#3a2d24", "#4a3a2e"), label: "ENGENHEIRO (genérico)", skin: "clara", hair: "escuro", style: "curto", build: AD52 } }] ] };
+// #108 · Ronaldo e o nome de Reagan (5 fatos): adulto de camisa vermelha lisa com o 7 (sem escudo); menino da Madeira (~9) de camiseta lisa; adolescente (15) de camiseta azul-marinho lisa;
+// Messi menino de camiseta creme; pais genéricos (pai de camisa, mãe de cardigã); médico genérico. Sem escudos nem marcas.
+CASTS_L1.p108_reagan = { title: "RONALDO · NOME DE PRESIDENTE", groups: [
+  ["Ronaldo", { cr: { kit: RED7, label: "RONALDO (adulto, 7)", skin: "media", hair: "escuro", style: "espetado", build: AD52, note: "topete, maxilar marcado, sobrancelhas marcadas" },
+    kid: { kit: TEE_CREAM, label: "RONALDO (9, Madeira)", skin: "media", hair: "escuro", style: "curto", note: "criança magra" },
+    teen: { kit: TEENAVY, label: "RONALDO (15)", skin: "media", hair: "escuro", style: "espetado", build: { head: 0.9, arm: 1.12, sx: 1.0, sy: 1.12, adult: 1 }, note: "15 anos, magro" } }],
+  ["outros", { mate1: { kit: TEE_YEL, label: "COLEGA 1 (genérico)", skin: "clara", hair: "castanho", style: "curto" }, mate2: { kit: TEENAVY, label: "COLEGA 2 (genérico)", skin: "media", hair: "preto", style: "raspado" },
+    messi: { kit: TEE_CREAM, label: "MESSI (menino)", skin: "clara", hair: "castanho", style: "medio", note: "criança pequena" },
+    dad: { kit: SHIRT_DAD, label: "PAI (genérico)", skin: "media", hair: "escuro", style: "curto", beard: "rala", build: AD52 },
+    mom: { kit: CARDIGAN, label: "MÃE (genérica)", skin: "media", hair: "escuro", style: "longo", build: AD52 },
+    doc: { kit: MEDIC, label: "MÉDICO (genérico)", skin: "clara", hair: "grisalho", style: "curto", build: AD52 } }] ] };
+// #89 · hat-trick: Haaland adulto de celeste liso com o 9 (sem escudo); Ronaldo adulto de vermelho liso com o 7; jogador de críquete vitoriano genérico (branco, costeletas e bigode); plateia de época.
+CASTS_L1.p89_hattrick = { title: "HAT-TRICK · O CHAPÉU", groups: [
+  ["hoje", { haa: { kit: SKY9, label: "HAALAND (9)", skin: "clara", hair: "loiro", style: "coque", build: AD52, note: "coque loiro alto, maxilar largo" },
+    cr: { kit: RED7, label: "RONALDO (7)", skin: "media", hair: "escuro", style: "espetado", build: AD52 } }],
+  ["1858", { steph: { kit: TEE_CREAM, label: "ARREMESSADOR 1858 (genérico)", skin: "clara", hair: "escuro", style: "medio", beard: "barba", build: AD52, note: "costeletas e bigode de época" },
+    bat: { kit: TEE_CREAM, label: "REBATEDOR (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    gent: { kit: SUIT("#3a2d24", "#4a3a2e"), label: "CAVALHEIRO (genérico)", skin: "clara", hair: "grisalho", style: "curto", beard: "rala", build: AD52 } }] ] };
