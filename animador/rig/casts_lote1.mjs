@@ -494,3 +494,21 @@ CASTS_L1.p89_hattrick = { title: "HAT-TRICK · O CHAPÉU", groups: [
   ["1858", { steph: { kit: TEE_CREAM, label: "ARREMESSADOR 1858 (genérico)", skin: "clara", hair: "escuro", style: "medio", beard: "barba", build: AD52, note: "costeletas e bigode de época" },
     bat: { kit: TEE_CREAM, label: "REBATEDOR (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
     gent: { kit: SUIT("#3a2d24", "#4a3a2e"), label: "CAVALHEIRO (genérico)", skin: "clara", hair: "grisalho", style: "curto", beard: "rala", build: AD52 } }] ] };
+// #95 · Messi e o hormônio: menino (Rosário, camiseta creme), adulto de azul-celeste/branco liso com o 10 (sem escudo), pais e médico genéricos, colegas altos; Ronaldo adolescente não entra (o duelo virou "born or built").
+CASTS_L1.p95_hormonio = { title: "MESSI · A AGULHA", groups: [
+  ["Messi", { kid: { kit: TEE_CREAM, label: "MESSI (menino)", skin: "clara", hair: "castanho", style: "medio", note: "o menor do time" },
+    m22: { kit: ARG22, label: "MESSI (adulto)", skin: "clara", hair: "castanho", style: "medio", beard: "barba", build: AD52 } }],
+  ["outros", { tall1: { kit: TEE_YEL, label: "COLEGA ALTO 1", skin: "media", hair: "preto", style: "curto", build: { head: 0.95, sy: 1.18, adult: 0 } },
+    tall2: { kit: TEENAVY, label: "COLEGA ALTO 2", skin: "clara", hair: "castanho", style: "raspado", build: { head: 0.95, sy: 1.18, adult: 0 } },
+    dad: { kit: SHIRT_DAD, label: "PAI (genérico)", skin: "clara", hair: "escuro", style: "curto", beard: "rala", build: AD52 },
+    mom: { kit: CARDIGAN, label: "MÃE (genérica)", skin: "clara", hair: "escuro", style: "longo", build: AD52 },
+    doc: { kit: MEDIC, label: "MÉDICO (genérico)", skin: "clara", hair: "grisalho", style: "curto", build: AD52 } }] ] };
+// #96 · Barbados × Granada 1994: Barbados de azul liso, Granada de vermelho liso (sem escudos); zagueiro de Barbados (Sealey, cartoon genérico); Zidane de azul liso com o 10.
+CASTS_L1.p96_barbados = { title: "BARBADOS × GRANADA 1994", groups: [
+  ["Barbados", { seal: { kit: FRA02, number: "4", label: "ZAGUEIRO DE BARBADOS (cartoon)", skin: "escura", hair: "preto", style: "raspado", beard: "rala", build: AD52 },
+    gk: { kit: gk("#f2c40c", "#1a1a1a"), label: "GOLEIRO DE BARBADOS", skin: "escura", hair: "preto", style: "curto", build: AD52 },
+    b2: { kit: FRA02, number: "8", label: "BARBADOS 8", skin: "escura", hair: "preto", style: "curto", build: AD52 } }],
+  ["Granada", { g1: { kit: RED7, number: "9", label: "GRANADA 9", skin: "escura", hair: "preto", style: "curto", build: AD52 },
+    g2: { kit: RED7, number: "11", label: "GRANADA 11", skin: "escura", hair: "preto", style: "raspado", build: AD52 },
+    coach: { kit: SUIT("#2a2d34", "#3a3d44"), label: "TÉCNICO DE GRANADA (genérico)", skin: "escura", hair: "grisalho", style: "curto", build: AD52 } }],
+  ["Euro 2000", { zid: { kit: FRA02, number: "10", label: "ZIDANE", skin: "media", hair: "escuro", style: "careca", build: AD52 } }] ] };
