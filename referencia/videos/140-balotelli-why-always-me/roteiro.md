@@ -23,11 +23,11 @@
 Comentário fixado: "Funniest celebration ever, or do you know a better one?"
 Título: "Balotelli's House Caught Fire. Then He Did This 😂 #shorts"
 Legenda (YouTube e TikTok):
-Balotelli's house caught fire. Two days later he did this.
+Balotelli's house caught fire. Days later he did this.
 Send this to a United fan who still remembers 6-1
 Funniest celebration ever, or comment a better one 👇
 #balotelli #mancity #manchesterderby #premierleague #whyalwaysme
 
 ## fatos_verificar
 
-CONFERIDO: Manchester United 1–6 Manchester City, Old Trafford, 23/10/2011; Balotelli abriu o placar (22') e mostrou a camiseta "Why always me?" (Sky Sports; mancity.com "City DNA"; Irish Times; Yahoo Sports; The Week). Incêndio na casa de Balotelli causado por fogos de artifício disparados no banheiro, pouco antes do clássico; bombeiros foram chamados (Sky Sports "Remembering when a firework set Mario Balotelli's house on fire"; FourFourTwo; Irish Times). Camiseta impressa a pedido dele pelo roupeiro Les Chapman (mancity.com). Divergências: momento exato do incêndio (madrugada de sábado 22/10 ou "véspera") → narração diz "Just after"/"two days later" só na legenda; quem acendeu os fogos (Balotelli negou e culpou um amigo) → narração NÃO diz que foi ele ("Fireworks went off inside his bathroom"). Legenda "Two days later": [VERIFICAR] se o incêndio foi na madrugada de 21→22/10; se não confirmar, trocar por "Days later".
+CONFERIDO: Manchester United 1–6 Manchester City, Old Trafford, 23/10/2011; Balotelli abriu o placar (22') e mostrou a camiseta "Why always me?" (Sky Sports; mancity.com "City DNA"; Irish Times; Yahoo Sports; The Week). Incêndio na casa de Balotelli causado por fogos de artifício disparados no banheiro, pouco antes do clássico; bombeiros foram chamados (Sky Sports "Remembering when a firework set Mario Balotelli's house on fire"; FourFourTwo; Irish Times). Camiseta impressa a pedido dele pelo roupeiro Les Chapman (mancity.com). Divergências: momento exato do incêndio (madrugada de sábado 22/10 ou "véspera") → narração diz "Just after" e a legenda "Days later"; quem acendeu os fogos (Balotelli negou e culpou um amigo) → narração NÃO diz que foi ele ("Fireworks went off inside his bathroom"). Legenda usa "Days later" (sem número de dias) para não depender da data exata do incêndio.
