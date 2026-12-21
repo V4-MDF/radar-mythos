@@ -505,10 +505,10 @@ CASTS_L1.p95_hormonio = { title: "MESSI · A AGULHA", groups: [
     doc: { kit: MEDIC, label: "MÉDICO (genérico)", skin: "clara", hair: "grisalho", style: "curto", build: AD52 } }] ] };
 // #96 · Barbados × Granada 1994: Barbados de azul liso, Granada de vermelho liso (sem escudos); zagueiro de Barbados (Sealey, cartoon genérico); Zidane de azul liso com o 10.
 CASTS_L1.p96_barbados = { title: "BARBADOS × GRANADA 1994", groups: [
-  ["Barbados", { seal: { kit: FRA02, number: "4", label: "ZAGUEIRO DE BARBADOS (cartoon)", skin: "escura", hair: "preto", style: "raspado", beard: "rala", build: AD52 },
-    gk: { kit: gk("#f2c40c", "#1a1a1a"), label: "GOLEIRO DE BARBADOS", skin: "escura", hair: "preto", style: "curto", build: AD52 },
-    b2: { kit: FRA02, number: "8", label: "BARBADOS 8", skin: "escura", hair: "preto", style: "curto", build: AD52 } }],
-  ["Granada", { g1: { kit: RED7, number: "9", label: "GRANADA 9", skin: "escura", hair: "preto", style: "curto", build: AD52 },
-    g2: { kit: RED7, number: "11", label: "GRANADA 11", skin: "escura", hair: "preto", style: "raspado", build: AD52 },
-    coach: { kit: SUIT("#2a2d34", "#3a3d44"), label: "TÉCNICO DE GRANADA (genérico)", skin: "escura", hair: "grisalho", style: "curto", build: AD52 } }],
+  ["Barbados", { seal: { kit: FRA02, number: "4", label: "ZAGUEIRO DE BARBADOS (cartoon)", skin: "negra", hair: "preto", style: "raspado", beard: "rala", build: AD52 },
+    gk: { kit: gk("#f2c40c", "#1a1a1a"), label: "GOLEIRO DE BARBADOS", skin: "negra", hair: "preto", style: "curto", build: AD52 },
+    b2: { kit: FRA02, number: "8", label: "BARBADOS 8", skin: "negra", hair: "preto", style: "curto", build: AD52 } }],
+  ["Granada", { g1: { kit: RED7, number: "9", label: "GRANADA 9", skin: "negra", hair: "preto", style: "curto", build: AD52 },
+    g2: { kit: RED7, number: "11", label: "GRANADA 11", skin: "negra", hair: "preto", style: "raspado", build: AD52 },
+    coach: { kit: SUIT("#2a2d34", "#3a3d44"), label: "TÉCNICO DE GRANADA (genérico)", skin: "negra", hair: "grisalho", style: "curto", build: AD52 } }],
   ["Euro 2000", { zid: { kit: FRA02, number: "10", label: "ZIDANE", skin: "media", hair: "escuro", style: "careca", build: AD52 } }] ] };
