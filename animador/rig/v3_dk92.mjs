@@ -89,7 +89,7 @@ function table(l, k0, banned = -1) { const rows = [["YUGOSLAVIA", "14"], ["DENMA
   const st = clamp((l - k0) / 10); s += `<path d="M-400,-14 L${f2(-400 + 800 * BZ.out(st))},-14" stroke="${RED}" stroke-width="16" stroke-linecap="round"/>`;
   if (banned >= 0) s += `<g transform="translate(0 -130)">` + stampT("BANNED", banned, 0, 0, 120, -6) + `</g>`;
   return s + `</g>`; }
-function shTable(l, len) { const c = camBlock(l, len, [{ s0: 1.0, s1: 1.14, x0: 30, x1: -30 }], 540, 1050);
+function shTable(l, len) { const kS = Math.round(len * 0.5), cl = l >= kS, c = cl ? camBlock(l - kS, len - kS, [{ s0: 1.7, s1: 1.8 }], 240, 1060) : camBlock(l, kS, [{ s0: 1.0, s1: 1.1, x0: 30, x1: -30 }], 540, 1050);
   return c.open + bg("bgT", "#2a3a5a", "#080c16") + table(l, Math.round(len * 0.55)) + c.close + SHADE(720, 0.3) + tag("DIDN'T QUALIFY", l - Math.round(len * 0.55) - 2, 1720, "#ff8a8a"); }
 
 // ---------- 2 · Iugoslávia excluída (carimbo na tabela) → telefone num vestiário vazio → calendário ----------
@@ -108,11 +108,13 @@ function shCall(l, len) { const kC = q(T.call) - S.call, kW = q(11.75) - S.call;
   return c.open + s + c.close + tag("&lt; 2 WEEKS", k - 2, 1720, YEL); }
 
 // ---------- 3 · o mito da praia: cadeira de praia com bola → carimbo MYTH ----------
-function shBeach(l, len) { const kM = q(T.myth) - S.beach, c = l < kM ? camBlock(l, kM, [{ s0: 1.0, s1: 1.08 }], 540, 1100) : camBlock(l - kM, len - kM, [{ s0: 1.2, s1: 1.3 }], 540, 1100);
+function shBeach(l, len) { const kM = q(T.myth) - S.beach, c = l < kM ? camBlock(l, kM, [{ s0: 1.0, s1: 1.18, x0: -60, x1: 40 }], 540, 1100) : camBlock(l - kM, len - kM, [{ s0: 1.7, s1: 2.0, x0: -60, x1: 60 }], 540, 1450);
   let s = bg("bgS", "#6ac0f0", "#2a80c0") + `<circle cx="820" cy="560" r="110" fill="#ffe070"/>` + glow(820, 560, 300, 300, 0.4, "#fff0a0", "sun") +
     `<path d="M0,${f2(1050 + 10 * Math.sin(l * 0.15))} Q270,${f2(1020 + 10 * Math.sin(l * 0.15 + 1))} 540,${f2(1050 + 10 * Math.sin(l * 0.15 + 2))} T1080,1050 L1080,1240 L0,1240Z" fill="#2a90d0"/><rect y="1200" width="1080" height="720" fill="#f0d898"/>` +
     `<g transform="translate(540 1450)"><path d="M-160,-200 L160,-200 L200,140 L-200,140Z" fill="#c8102e" stroke="#4a0610" stroke-width="8"/>` + [-120, -40, 40, 120].map((x) => `<rect x="${x - 20}" y="-200" width="40" height="340" fill="#f4f4f0" opacity="0.9"/>`).join("") + `<path d="M-200,140 L-240,300 M200,140 L240,300 M-160,-200 L-220,300 M160,-200 L220,300" stroke="#8a6a3a" stroke-width="14"/></g>` + ball(420, 1720, 60);
-  if (l >= kM) s += `<rect width="1080" height="1920" fill="#000" fill-opacity="${f2(0.35 * clamp((l - kM) / 6))}"/>` + stampT("MYTH", l - kM, 540, 1300, 230, -10);
+  s += Array.from({ length: 3 }, (_, i) => `<ellipse cx="${f2((200 + i * 380 + l * (2 + i)) % 1300 - 100)}" cy="${300 + i * 90}" rx="${120 + i * 30}" ry="40" fill="#fff" fill-opacity="0.7"/>`).join("");
+  s += Array.from({ length: 40 }, (_, i) => { const R = rng(2200 + i), x = (R() * 1300 + l * (6 + R() * 8)) % 1300 - 100, y = 1250 + R() * 600; return `<ellipse cx="${f2(x)}" cy="${f2(y + 6 * Math.sin(l * 0.3 + i))}" rx="${f2(4 + R() * 6)}" ry="3" fill="#c8a868" opacity="0.8"/>`; }).join("");
+  if (l >= kM) s += `<rect width="1080" height="1920" fill="#1a0a10" fill-opacity="0.55"/>` + stampT("MYTH", l - kM, 540, 1450, 130, -10 + 2 * Math.sin((l - kM) * 0.15));
   return c.open + s + c.close + SHADE(720, 0.3) + (l < kM ? tag("BEACH?", l - 4, 1720, YEL) : ""); }
 
 // ---------- 4 · Laudrup em casa, no sofá, vendo TV de tubo → close na TV ----------

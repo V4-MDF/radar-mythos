@@ -4,7 +4,7 @@ import { M0523, SCP0203, RMA1617 } from "./kits3.mjs";
 import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0, NOR9, SKY9, RED7, TEENAVY, CRO98AZ, SEN02, LIV05C, DEP04, ARG22, THOBE } from "./kits5.mjs";
 import { BAR8283, RMA8283, MUN9899, BAY99, BAY2223, TEE_YEL, COACH, SUIT, REF, gk, POR04, POR16, GRE04, BRA21, ARG21 } from "./kits4.mjs";
 import { player } from "./chars.mjs";
-import { KHAKI14, FGREY14, SKY10, DEN92, NED92, GER92, FRA92 } from "./kits6.mjs";
+import { KHAKI14, FGREY14, SKY10, DEN92, NED92, GER92, FRA92, INT00, LAZ00, BRA02 } from "./kits6.mjs";
 const team = (kit, list) => Object.fromEntries(Object.entries(list).map(([k, t]) => [k, { kit, ...t }]));
 export const CASTS_L1 = {
   r5_dortmund: { title: "DORTMUND × MAINZ · 27/05/2023 · AS CAMISETAS JÁ IMPRESSAS", groups: [
@@ -571,3 +571,51 @@ CASTS_L1.p72_dk92 = { title: "DENMARK · EURO 92", groups: [
     ger: { kit: GER92, label: "ALEMANHA", skin: "clara", hair: "loiro", style: "curto", build: AD52 },
     fra: { kit: FRA92, label: "FRANÇA", skin: "media", hair: "escuro", style: "curto", build: AD52 },
     buf: { kit: gk("#5a5f6a", "#2a2d34", " "), label: "BUFFON", skin: "clara", hair: "castanho", style: "longo", build: AD52 } }] ] };
+// #123 · Lehmann e o papel na meia (Copa 2006): Lehmann goleiro (cinza-escuro liso), Ayala e Cambiasso de Argentina lisa (sem nome/número), técnico de goleiros genérico.
+CASTS_L1.p123_lehmann = { title: "LEHMANN · THE PAPER", groups: [
+  ["Alemanha", { leh: { kit: gk("#3a3d44", "#14161c", " "), label: "LEHMANN", skin: "clara", hair: "loiro", style: "curto", build: { ...AD52, sy: 1.28 }, note: "alto, loiro penteado para trás, queixo marcado" },
+    gkc: { kit: TRACK, label: "TREINADOR DE GOLEIROS (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 } }],
+  ["Argentina", { aya: { kit: ARG21, name: "", number: " ", label: "AYALA", skin: "clara", hair: "escuro", style: "medio", build: AD52 },
+    cam: { kit: ARG21, name: "", number: " ", label: "CAMBIASSO", skin: "clara", hair: "escuro", style: "careca", build: AD52, note: "cabeça raspada" } }] ] };
+// #60 · estreia do Messi (2005): Messi 18 anos de Argentina lisa (sem nome/número), zagueiro húngaro de branco liso, árbitro.
+CASTS_L1.p60_messi05 = { title: "MESSI · DEBUT 2005", groups: [
+  ["Argentina", { me: { kit: ARG21, name: "", number: " ", label: "MESSI (18)", skin: "clara", hair: "castanho", style: "medio", build: { head: 0.95, arm: 1.12, sx: 1.06, sy: 1.08, adult: 1 }, note: "cabelo comprido, magro, rosto de menino" } }],
+  ["Hungria", { hun: { kit: DEN92, label: "VANCZÁK (zagueiro, Hungria de vermelho liso)", skin: "clara", hair: "castanho", style: "curto", build: AD52 } }],
+  ["árbitro", { ref: { kit: REF, label: "ÁRBITRO", skin: "clara", hair: "grisalho", style: "calvo", build: AD52 } }] ] };
+// #57 · Beckham × Wimbledon 1996: Beckham 21 anos (vermelho liso, sem nome/número), Sullivan goleiro, Charlie Miller (ruivo, azul liso), Ronaldo (7) no duelo.
+CASTS_L1.p57_beckham = { title: "BECKHAM · CHARLIE'S BOOTS", groups: [
+  ["United", { bk: { kit: MUN9899, name: "", number: " ", label: "BECKHAM (21)", skin: "clara", hair: "loiro", style: "medio", build: AD52, note: "franja loira caída" } }],
+  ["Wimbledon", { sul: { kit: gk("#2a7a3a", "#0e3a1a", " "), label: "NEIL SULLIVAN", skin: "clara", hair: "castanho", style: "curto", build: AD52 } }],
+  ["outros", { cm: { kit: FRA92, label: "CHARLIE MILLER (Rangers, azul liso)", skin: "clara", hair: "ruivo", style: "curto", build: AD52 },
+    cr: { kit: RED7, label: "RONALDO (7)", skin: "media", hair: "escuro", style: "espetado", build: AD52 } }] ] };
+// #88 · Pelé × Mazurkiewicz (México 1970): Pelé de amarelo liso (sem número), Tostão, Mazurkiewicz de preto, uruguaio de celeste, Maradona (duelo) de Argentina lisa.
+CASTS_L1.p88_pele70 = { title: "PELÉ · THE GOAL THAT WASN'T", groups: [
+  ["Brasil", { pele: { kit: BRA21, name: "", number: " ", label: "PELÉ (1970)", skin: "negra", hair: "preto", style: "curto", build: AD52, note: "testa larga, sorriso aberto" },
+    tos: { kit: BRA21, name: "", number: " ", label: "TOSTÃO", skin: "media", hair: "escuro", style: "medio", build: AD52 } }],
+  ["Uruguai", { maz: { kit: gk("#14161c", "#3a3d44", " "), label: "MAZURKIEWICZ", skin: "clara", hair: "escuro", style: "medio", build: AD52 },
+    uru: { kit: URU50, name: "", number: " ", label: "URUGUAIO", skin: "clara", hair: "escuro", style: "curto", build: AD52 } }],
+  ["duelo", { dm: { kit: ARG21, name: "", number: " ", label: "MARADONA", skin: "media", hair: "escuro", style: "afro", build: { head: 0.9, arm: 1.1, sx: 1.12, sy: 1.05, adult: 1 } } }] ] };
+// #140 · Balotelli 2011: Balotelli (celeste liso), jogador do United (vermelho liso), bombeiro genérico.
+CASTS_L1.p140_balo = { title: "BALOTELLI · WHY ALWAYS ME", groups: [
+  ["City", { bal: { kit: SKY10, label: "BALOTELLI", skin: "negra", hair: "preto", style: "raspado", build: AD52, note: "moicano curto, rosto impassível" } }],
+  ["United", { mu: { kit: MUN9899, name: "", number: " ", label: "UNITED (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    mug: { kit: gk("#2a2d34", "#14161c", " "), label: "GOLEIRO UNITED (genérico)", skin: "clara", hair: "loiro", style: "curto", build: AD52 } }],
+  ["outros", { fire: { kit: TEE_YEL, label: "BOMBEIRO (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 } }] ] };
+// #111 · Ronaldo Fenômeno, joelho (2000) → final de 2002: R9 de Inter lisa (listras), R9 2002 de amarelo liso (corte "Cascão"), zagueiro da Lazio celeste, alemão de branco, silhueta camisa 7.
+CASTS_L1.p111_r9 = { title: "R9 · THE KNEE", groups: [
+  ["R9", { r9: { kit: INT00, label: "RONALDO (Inter, 2000)", skin: "media", hair: "preto", style: "careca", build: AD52, note: "cabeça raspada, dentes da frente marcados" },
+    r9b: { kit: BRA02, label: "RONALDO (Brasil, 2002)", skin: "media", hair: "preto", style: "careca", build: AD52, note: "tufo na frente (Cascão) desenhado na cena" },
+    r9y: { kit: BRA02, label: "RONALDO (Paris 1998)", skin: "media", hair: "preto", style: "careca", build: AD52 } }],
+  ["outros", { laz: { kit: LAZ00, label: "LAZIO (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    ger: { kit: GER92, label: "ALEMANHA (genérico)", skin: "clara", hair: "loiro", style: "curto", build: AD52 },
+    gkg: { kit: gk("#5a5f2a", "#2a2d14", " "), label: "GOLEIRO ALEMÃO (genérico)", skin: "clara", hair: "loiro", style: "curto", build: AD52 },
+    cr: { kit: RED7, label: "CRISTIANO (silhueta 7)", skin: "media", hair: "escuro", style: "espetado", build: AD52 },
+    med: { kit: MEDIC, label: "MÉDICO (genérico)", skin: "clara", hair: "grisalho", style: "curto", build: AD52 } }] ] };
+// #144 · 5 regras: Messi adulto (Argentina lisa, sem nome/número), árbitro, bandeirinha, zagueiro/goleiro/atacante genéricos.
+CASTS_L1.p144_rules = { title: "5 RULES", groups: [
+  ["Messi", { me: { kit: ARG21, name: "", number: " ", label: "MESSI", skin: "clara", hair: "castanho", style: "medio", beard: "barba", build: AD52 } }],
+  ["jogo", { ref: { kit: REF, label: "ÁRBITRO", skin: "clara", hair: "grisalho", style: "calvo", build: AD52 },
+    lin: { kit: REF, label: "BANDEIRINHA", skin: "media", hair: "escuro", style: "curto", build: AD52 },
+    def: { kit: DEN92, label: "ZAGUEIRO (genérico)", skin: "clara", hair: "loiro", style: "curto", build: AD52 },
+    att: { kit: SKY10, label: "ATACANTE (genérico)", skin: "negra", hair: "preto", style: "raspado", build: AD52 },
+    gk: { kit: gk("#2ab07a", "#0e4a30", " "), label: "GOLEIRO (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 } }] ] };

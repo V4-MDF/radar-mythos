@@ -1,0 +1,3 @@
+{"textos": ["Why did Messi cry on his Argentina debut?", "August 2005. Budapest. Messi is eighteen.", "He comes off the bench. First touch of the ball…", "Then a defender grabs his shirt.", "But that's not the strange part. Messi pulls his arm free… and it catches the defender.", "Ref or Messi: whose side are you on?", "Straight red. Under a minute played. He walked off crying…"],
+ "grupos": [[0],[1,2,3],[4,5],[6],[7,8,9],[10,11,12],[13,14,15]],
+ "atempo": 1.1, "pausa_interna": 0.13, "pausa_fala": 0.28, "inicio": 0.06, "pausas": {"6": 0.55}, "aperto": [0.12, 0.06]}

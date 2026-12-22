@@ -1,0 +1,3 @@
+{"textos": ["Balotelli's house caught fire. Then he did this.", "October 2011. Fireworks went off inside his bathroom.", "Firefighters. Headlines. Every paper in England.", "Just after, City visit Manchester United.", "He scores the first goal. Then he lifts his shirt.", "City win 6–1. At Old Trafford.", "And his shirt asked one question: Why always me?"],
+ "grupos": [[0,1],[2,3],[4,5,6],[7,8],[9,10],[11,12],[13,14]],
+ "atempo": 1.1, "pausa_interna": 0.14, "pausa_fala": 0.3, "inicio": 0.06, "pausas": {"6": 0.5}, "aperto": [0.12, 0.06]}

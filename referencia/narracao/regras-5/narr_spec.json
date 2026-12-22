@@ -1,0 +1,3 @@
+{"textos": ["Even Messi can't score this goal. Five real rules.", "Five. Throw it straight into the net? No goal. Just a goal kick.", "Four. Throw it into your OWN net? Corner kick.", "Three. You can't be offside from a throw-in.", "Two. Goalkeeper throws it the length of the pitch, into the net? Goal kick.", "And number one: you CAN score straight from kick-off. It was banned until 1997.", "Which one did you know? Did we miss one? Even Messi can't score from a throw-in."],
+ "grupos": [[0,1],[2,3,4,5],[6,7,8],[9,10],[11,12,13],[14,15,16],[17,18,19]],
+ "atempo": 1.1, "pausa_interna": 0.14, "pausa_fala": 0.3, "inicio": 0.06, "pausas": {"6": 0.45}, "aperto": [0.12, 0.06]}

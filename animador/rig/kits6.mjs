@@ -20,3 +20,12 @@ export const GER92 = kit({ base: "#f6f6f3", line: "#6b7079", shc: "#1d2430", sho
   name: "", number: " ", numStyle: { fill: "#111" }, shorts: shorts("#14161c", "#f6f6f3", "#000"), sock: sock("#f6f6f3", "#14161c", "#6b7079") });
 export const FRA92 = kit({ base: "#1f3f9a", line: "#0a1640", shc: "#050a20", sho: 0.26, hem: "#1a3688", collar: crew("#f4f4f0", 8), cuff: "#f4f4f0",
   name: "", number: " ", numStyle: { fill: "#fff" }, shorts: shorts("#f4f4f0", "#1f3f9a", "#7a8290"), sock: sock("#d8263a", "#f4f4f0", "#4a0610") });
+// #111 · Inter 2000 (listras azul e preta lisas, sem escudo), Lazio celeste, Brasil 2002 amarelo liso, Alemanha 2002 branca
+import { rect } from "./kits2.mjs";
+const intStripes = [-1.3, -0.82, -0.34, 0.14, 0.62, 1.1].map((x) => ({ pts: rect(x, x + 0.24, -0.3, 1.3), fill: "#111216" }));
+export const INT00 = kit({ base: "#1f4fc0", line: "#0b1f5a", shc: "#06123a", sho: 0.26, hem: "#1a44a8", collar: crew("#111216", 8), cuff: "#111216",
+  front: intStripes, back: intStripes, side: intStripes, name: "", number: " ", numStyle: { fill: "#fff" }, shorts: shorts("#111216", "#1f4fc0", "#000"), sock: sock("#111216", "#1f4fc0", "#000") });
+export const LAZ00 = kit({ base: "#8ec5ea", line: "#2a5a7a", shc: "#0e2a40", sho: 0.24, hem: "#7ab4da", collar: crew("#f4f4f0", 8), cuff: "#f4f4f0",
+  name: "", number: " ", numStyle: { fill: "#fff" }, shorts: shorts("#f4f4f0", "#8ec5ea", "#7a8290"), sock: sock("#f4f4f0", "#8ec5ea", "#7a8290") });
+export const BRA02 = kit({ base: "#f7d117", line: "#6b5a00", shc: "#3a2a00", sho: 0.2, hem: "#dcb800", collar: crew("#009b3a", 9), cuff: "#009b3a",
+  name: "", number: " ", numStyle: { fill: "#1f4fc0" }, shorts: shorts("#1f4fc0", "#f4f4f0", "#0b1f5a"), sock: sock("#f4f4f0", "#1f4fc0", "#8a8a86") });

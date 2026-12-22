@@ -66,9 +66,9 @@ const tree = (x, y, s, l) => `<g transform="translate(${f2(x)} ${f2(y)}) scale($
 const trench = (id, l) => night(id, "#24406e", "#05080f") + snow(l, 20, 0.6) + `<rect y="1350" width="1080" height="570" fill="#3a2e24"/><path d="M0,1360 Q540,1330 1080,1360" stroke="#d8e4f0" stroke-width="10" fill="none" opacity="0.5"/>` +
   [0, 1].map((side) => Array.from({ length: 7 }, (_, r) => Array.from({ length: 3 }, (_, c) => { const x = side ? 1080 - 60 - c * 110 - (r % 2) * 50 : 60 + c * 110 + (r % 2) * 50, y = 1320 - r * 90; return `<rect x="${x - 55}" y="${y}" width="110" height="80" rx="26" fill="${(r + c) % 2 ? "#8a7a5a" : "#7a6a4a"}" stroke="#3a2e1e" stroke-width="5"/><rect x="${x - 45}" y="${y}" width="90" height="12" rx="6" fill="#e8f0f8" opacity="0.7"/>`; }).join("")).join("")).join("");
 const wire = (y, l) => `<path d="M0,${y} ${Array.from({ length: 22 }, (_, i) => `Q${i * 50 + 25},${y + (i % 2 ? -26 : 26)} ${(i + 1) * 50},${y}`).join(" ")}" stroke="#6a6a70" stroke-width="4" fill="none"/>` + Array.from({ length: 10 }, (_, i) => `<path d="M${60 + i * 105},${y - 50} L${60 + i * 105},${y + 40}" stroke="#4a3a28" stroke-width="10"/>`).join("");
-const noMans = (id, l, dawn = 0) => bg(id, dawn ? "#e8a07a" : "#24406e", dawn ? "#3a3a6a" : "#05080f") + (dawn ? glow(540, 1050, 700, 200, 0.6, "#ffd0a0", "dn") : "") + `<rect y="1050" width="1080" height="870" fill="#cfdff2"/>` +
-  Array.from({ length: 6 }, (_, i) => { const R = rng(400 + i); return `<ellipse cx="${f2(R() * 1080)}" cy="${f2(1150 + R() * 700)}" rx="${f2(80 + R() * 90)}" ry="${f2(24 + R() * 20)}" fill="#a8b4c4" opacity="0.6"/>`; }).join("") + wire(1060, l) + (dawn ? `<rect width="1080" height="1920" fill="#ff8a5a" fill-opacity="0.12"/>` : "");
-const bank = (y, l, col = "#d6e4f4") => `<path d="M-20,${y + 30} Q160,${y - 40} 340,${y + 10} T700,${y} T1100,${y + 20} L1100,1940 L-20,1940Z" fill="${col}"/><path d="M-20,${y + 60} Q300,${y + 10} 620,${y + 50} T1100,${y + 40}" stroke="#b8c6d6" stroke-width="8" fill="none" opacity="0.7"/>`;
+const noMans = (id, l, dawn = 0) => bg(id, dawn ? "#e8a07a" : "#24406e", dawn ? "#3a3a6a" : "#05080f") + (dawn ? glow(540, 1050, 700, 200, 0.6, "#ffd0a0", "dn") : "") + `<rect y="1050" width="1080" height="870" fill="#b4cdee"/>` +
+  Array.from({ length: 6 }, (_, i) => { const R = rng(400 + i); return `<ellipse cx="${f2(R() * 1080)}" cy="${f2(1150 + R() * 700)}" rx="${f2(80 + R() * 90)}" ry="${f2(24 + R() * 20)}" fill="#a8b4c4" opacity="0.6"/>`; }).join("") + wire(1060, l) + (dawn ? `<rect width="1080" height="1920" fill="#ff7a4a" fill-opacity="0.2"/>` : "");
+const bank = (y, l, col = "#bcd3f0") => `<path d="M-20,${y + 30} Q160,${y - 40} 340,${y + 10} T700,${y} T1100,${y + 20} L1100,1940 L-20,1940Z" fill="${col}"/><path d="M-20,${y + 60} Q300,${y + 10} 620,${y + 50} T1100,${y + 40}" stroke="#b8c6d6" stroke-width="8" fill="none" opacity="0.7"/>`;
 const sandFront = (y) => `<rect y="${y}" width="1080" height="${1960 - y}" fill="#3a2e24"/>` + Array.from({ length: 10 }, (_, i) => `<rect x="${i * 115 - 30}" y="${y - 40 + (i % 2) * 10}" width="120" height="84" rx="26" fill="${i % 2 ? "#8a7a5a" : "#7a6a4a"}" stroke="#3a2e1e" stroke-width="5"/><rect x="${i * 115 - 20}" y="${y - 40 + (i % 2) * 10}" width="100" height="12" rx="6" fill="#e8f0f8" opacity="0.7"/>`).join("");
 const gloves = (x, y, r) => [-1, 1].map((d) => `<ellipse cx="${f2(x + d * r * 0.95)}" cy="${f2(y + r * 0.15)}" rx="${f2(r * 0.32)}" ry="${f2(r * 0.5)}" fill="#6a5e3a" stroke="#2a2412" stroke-width="5"/>`).join("");
 function brClose(l, o = {}) { const S = o.s ?? 3.2, hy = o.hy ?? 780, cx = o.cx ?? 540, feet = hy + 700 * S, top = feet - 790 * S, M = o.M ?? C.brit;
@@ -142,11 +142,11 @@ function shSwap(l, len) { const kc = Math.round(len * 0.5), two = l >= kc, k = t
 const letter = (x, y, r, s = 1) => `<g transform="translate(${f2(x)} ${f2(y)}) rotate(${f2(r)}) scale(${f2(s)})"><rect x="-120" y="-160" width="240" height="320" fill="#f2e6c8" stroke="#a08a5a" stroke-width="5"/>` +
   Array.from({ length: 8 }, (_, i) => `<path d="M-90,${-120 + i * 34} q20,-8 40,0 t40,0 t40,0 t40,0" stroke="#4a3a2a" stroke-width="4" fill="none" opacity="0.5"/>`).join("") + `</g>`;
 function shLetters(l, len) { const kc = Math.round(len * 0.4);
-  if (l < kc) { const c = camBlock(l, kc, [{ s0: 1.0, s1: 1.1 }], 540, 960); let s = bg("bgL", "#5a4a3a", "#140e08");
+  if (l < kc) { const c = camBlock(l, kc, [{ s0: 1.0, s1: 1.1 }], 540, 960); let s = bg("bgL", "#7a4a1a", "#1a0a04");
     for (let i = 0; i < 7; i++) { const R = rng(600 + i), p = (l + i * 8) / 50; s += letter(f2(R() * 1080), f2(1900 - p * 1300 - R() * 200), 30 * Math.sin(l * 0.06 + i), 0.8 + R() * 0.5); }
     return c.open + s + c.close + tag("100 YEARS LATER", l - 4, 1720); }
   const k = l - kc, c = camBlock(k, len - kc, [{ s0: 1.0, s1: 1.08 }], 540, 1100);
-  let s = bg("bgL2", "#3a3d4a", "#0a0b10") + glow(540, 900, 600, 500, 0.35, "#ffe0b0", "l2");
+  let s = bg("bgL2", "#2a3a7a", "#080a1a") + glow(540, 900, 600, 500, 0.35, "#ffe0b0", "l2");
   s += whoV("front", { armL: [30, 120], armR: [30, 120], handL: "open", handR: "open", face: { mouth: "press", brow: 0.1, look: [0, 8] } }, C.bale, 290, 1950, 1.35) + letter(290, 1330, -4, 0.7);
   s += whoV("front", { armL: [30, 120], armR: [30, 120], handL: "open", handR: "open", face: { mouth: "press", brow: 0.1, look: [0, 8] } }, C.rooney, 790, 1950, 1.35) + letter(790, 1330, 5, 0.7) + `<rect y="1520" width="1080" height="420" fill="#1a1c22"/><rect y="1510" width="1080" height="16" fill="#3a3d48"/>`;
   return c.open + s + c.close + SHADE(720, 0.3); }
@@ -185,7 +185,7 @@ function shKick(l, len) { const kK = q(T.kick) - S.kick, hold = l >= kK + 8 && l
 // ---------- 10 · a bola sozinha na neve, a luz esfria → volta ao soldado do quadro 0 (loop) ----------
 function shEnd(l, len) { const kE = len - 30;
   if (l < kE) { const kD = q(T.days) - S.end, cl = l >= kD, c = cl ? camBlock(l - kD, kE - kD, [{ s0: 1.8, s1: 1.95 }], 540, 1560) : camBlock(l, kD, [{ s0: 1.0, s1: 1.12 }], 540, 1500), cool = clamp(l / kE);
-    let s = noMans("bgE", l, 0) + `<rect width="1080" height="1920" fill="#e8a07a" fill-opacity="${f2(0.25 * (1 - cool))}"/>` + oldBall(540, 1560, 70, cool * 0.8, 6) + `<ellipse cx="540" cy="1630" rx="80" ry="14" fill="#7a8aa0" opacity="0.5"/>` + snow(l, 50);
+    let s = noMans("bgE", l, 0) + `<rect width="1080" height="1920" fill="#e8a07a" fill-opacity="${f2(0.25 * (1 - cool))}"/><rect width="1080" height="1920" fill="#3a6ad0" fill-opacity="${f2(0.18 * cool)}"/>` + oldBall(540, 1560, 70, cool * 0.8, 6) + `<ellipse cx="540" cy="1630" rx="80" ry="14" fill="#7a8aa0" opacity="0.5"/>` + snow(l, 50);
     return c.open + s + c.close + SHADE(720, 0.4) + tag("NEVER PROVEN", l - q(T.never) + S.end - 2, 1720, "#9ac8ff"); }
   return shHook(l - kE, 30, { end: true }); }
 
