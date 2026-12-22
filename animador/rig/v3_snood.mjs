@@ -98,7 +98,7 @@ function shWatch(l, len) { const kc = Math.round(len * 0.55), cl = l >= kc, k = 
   return c.open + s + c.close + SHADE(720, 0.4); }
 
 // ---------- 4 · março de 2011: a gola sobre a mesa como prova, martelo ----------
-function shTable(l, len) { const kT = q(T.table) - S.table, kM = q(T.meet) - S.table, c = l < kM ? camBlock(l, kM, [{ s0: 1.0, s1: 1.05 }], 540, 1000) : camBlock(l - kM, len - kM, [{ s0: 1.25, s1: 1.6, x0: -40, x1: 40, ease: "out" }], 540, 1250);
+function shTable(l, len) { const kT = q(T.table) - S.table, kM = q(T.meet) - S.table, c = l < kM ? camBlock(l, kM, [{ s0: 1.0, s1: 1.05 }], 540, 1000) : camBlock(l - kM, len - kM, [{ s0: 1.25, s1: 1.6, x0: -40, x1: 40 }], 540, 1250);
   let s = bg("bgM", "#3a2e24", "#0e0a06") + `<ellipse cx="540" cy="1250" rx="620" ry="300" fill="#5a3a20" stroke="#2a1a0c" stroke-width="10"/>`;
   if (l < kM) s += [[200, 900], [540, 860], [880, 900]].map(([x, y], j) => whoV("front", { armL: [20, 60], armR: [20, 60], face: { mouth: "press", brow: 0.3 } }, j % 2 ? C.suit2 : C.suit1, x, y + 700 * 0.9, 0.9)).join("") + `<ellipse cx="540" cy="1250" rx="620" ry="300" fill="#5a3a20" fill-opacity="0.9"/>`;
   s += `<g transform="translate(540 1250) rotate(-8)">` + snood(0, -100, 2.4, 0.5).replace(/translate\(0 /, "translate(0 ") + `</g>`;

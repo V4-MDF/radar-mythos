@@ -58,7 +58,7 @@ const peClose = (l, o = {}) => face(C.pele, { mouth: o.mouth ?? "smile", brow: o
 // ---------- 0 · gancho = capa: a finta. A cada 0,5 s: corpo pende → olhos para o outro lado → bola passa → push-in no sorriso ----------
 function shHook(l, len, o = {}) { const end = !!o.end, b = end ? 0 : Math.min(4, Math.floor(l / 12));
   const lean = end ? 1 : b === 0 ? 0.6 + 0.4 * BZ.out(clamp(l / 10)) : 1, look = b >= 1 || end ? [10, 0] : [0, 0];
-  const push = end ? 1.0 + 0.1 * (1 - BZ.io(clamp(l / len))) : b < 3 ? 1.0 + 0.05 * BZ.io(clamp(l / 36)) : 1.05 + 0.3 * BZ.io(clamp((l - 36) / 9)) - (b >= 4 ? 0.25 * BZ.io(clamp((l - 48) / Math.max(1, len - 48))) : 0);
+  const push = end ? 1.0 + 0.1 * (1 - BZ.io(clamp(l / len))) : b < 3 ? 1.0 + 0.1 * BZ.io(clamp(l / 36)) : 1.05 + 0.3 * BZ.io(clamp((l - 36) / 9)) - (b >= 4 ? 0.25 * BZ.io(clamp((l - 48) / Math.max(1, len - 48))) : 0);
   const c = camBlock(l, len, [{ s0: push, s1: push }], 540, b >= 3 && !end ? 980 : 950);
   let s = bg("bgH", "#0e7a4a", "#02200e") + glow(540, 900, 560, 520, 0.35, "#f7e070", "h") + peClose(l, { rot: -10 * lean, look, mouth: "grin" });
   const bu = end ? 0 : b === 2 ? clamp((l - 24) / 12) : b > 2 ? 1 : 0;
@@ -95,7 +95,7 @@ function shNothing(l, len) { const u = BZ.io(clamp(l / len)), c = camBlock(l, le
   return c.open + s + c.close + SHADE(720, 0.35) + tag("…NOTHING", l - 10, 1720, YEL); }
 
 // ---------- 5 · a bola por um lado, Pelé pelo outro (tela dividida, setas) ----------
-function shSplit(l, len) { const kc = Math.round(len * 0.5), sw = l >= kc, u = BZ.out(clamp((sw ? l - kc : l) / 10)), c = camBlock(sw ? l - kc : l, sw ? len - kc : kc, [{ s0: sw ? 1.3 : 1.0, s1: sw ? 1.38 : 1.06 }], sw ? 810 : 270, 1400);
+function shSplit(l, len) { const kc = Math.round(len * 0.5), sw = l >= kc, u = BZ.out(clamp((sw ? l - kc : l) / 10)), c = camBlock(sw ? l - kc : l, sw ? len - kc : kc, [{ s0: sw ? 1.3 : 1.0, s1: sw ? 1.45 : 1.15, x0: sw ? 20 : -20, x1: sw ? -20 : 20 }], sw ? 810 : 270, 1400);
   let s = `<rect width="540" height="1920" fill="#2a8a3a"/><rect x="540" width="540" height="1920" fill="#3a9a3a"/>` + whoV("front", { armL: [100, 10], armR: [100, 10], face: { mouth: "o", brow: 0.9, look: [8, 0] } }, C.maz, 540, 1700, 0.9);
   s += ball(lerp(480, 150, u), 1680, 30) + arrow(400, 1500, -1, u) + (sw ? whoV("front", runFront(l * 0.5, { face: { mouth: "smile", brow: 0.5 } }), C.pele, lerp(640, 900, BZ.out(clamp((l - kc) / 10))), 1700, 0.9) + arrow(680, 1500, 1, BZ.out(clamp((l - kc) / 10))) : "");
   s += `<rect x="534" y="0" width="12" height="1920" fill="#f4f4f0"/>`;
@@ -111,10 +111,13 @@ function shFrozen(l, len) { const kF = q(T.frozen) - S.froz, kO = q(T.over) - S.
   return c.open + pitch("bgF2") + whoV("front", runFront(l * 0.5, { face: { mouth: "press", brow: 0.8 } }), C.pele, 540, 1900, 1.1) + c.close + SHADE(720, 0.35); }
 
 // ---------- 7 · Pelé dá a volta na bola: ângulo fechado, gol vazio ----------
-function shOpen(l, len) { const u = BZ.io(clamp(l / len)), c = camBlock(l, len, [{ s0: 1.0, s1: 1.12, x0: -30, x1: 30 }], 540, 1300);
+function shOpen(l, len) { const kc = Math.round(len * 0.6);
+  if (l >= kc) { const k = l - kc, c = camBlock(k, len - kc, [{ s0: 1.5, s1: 1.6, x0: -130, x1: -130 }], 810, 1320);
+    return c.open + pitch("bgO2") + goalSide(980, 1500, 1.3) + `<rect width="1080" height="1920" fill="#fff6c0" fill-opacity="0.08"/>` + c.close + SHADE(720, 0.35) + tag("GOAL WIDE OPEN", k - 2, 1720, YEL); }
+  const u = BZ.io(clamp(l / kc)), c = camBlock(l, kc, [{ s0: 1.0, s1: 1.12, x0: -30, x1: 30 }], 540, 1300);
   let s = pitch("bgO") + goalSide(980, 1500, 1.3) + whoV("front", runFront(l * 0.5, { face: { mouth: "press", brow: 0.8, look: [8, 0] } }), C.pele, lerp(200, 420, u), 1900, 1.1) + ball(lerp(280, 500, u), 1870, 32);
   s += whoV("front", { armL: [60, 20], armR: [60, 20], face: { mouth: "o", brow: 0.9 } }, C.maz, 160, 1500, 0.55);
-  return c.open + s + c.close + SHADE(720, 0.35) + tag("OPEN GOAL", l - 8, 1720, YEL); }
+  return c.open + s + c.close + SHADE(720, 0.35) + tag("TIGHT ANGLE", l - 8, 1720, YEL); }
 
 // ---------- 8 · duelo: Pelé × Maradona ----------
 function shDuel(l, len) { const kc = Math.round(len * 0.5), sw = l >= kc, c = camBlock(sw ? l - kc : l, sw ? len - kc : kc, [{ s0: sw ? 1.6 : 1.0, s1: sw ? 1.7 : 1.08 }], 540, sw ? 1000 : 1100);

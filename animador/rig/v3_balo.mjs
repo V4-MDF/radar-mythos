@@ -63,7 +63,7 @@ const balClose = (l, o = {}) => face(C.bal, { mouth: o.mouth ?? "press", brow: o
 function shHook(l, len, o = {}) { const end = !!o.end, b = end ? 0 : Math.min(4, Math.floor(l / 12));
   const push = end ? 1.0 + 0.1 * (1 - BZ.io(clamp(l / len))) : b < 3 ? 1.0 + 0.06 * BZ.io(clamp(l / 36)) : 1.06 + 0.18 * BZ.io(clamp((l - 36) / 10));
   const c = camBlock(l, len, [{ s0: push, s1: push }], 540, 900);
-  let s = bg("bgH", "#16244a", "#04060e") + house(540, 880, 1.25) + smoke(330, 560, l) + burst(830, 640, l, -8, YEL, 260) + burst(240, 760, l, 12, ORG, 240) + burst(880, 820, l, 24, "#ff4a6a", 260) + burst(220, 600, l, 36, YEL, 240) + burst(800, 700, l, 48, ORG, 260) + (end ? burst(830, 640, l, 6, YEL, 260) : "");
+  let s = bg("bgH", "#16244a", "#04060e") + house(540, 880, 1.25) + smoke(330, 560, l) + (end ? burst(830, 640, l, len - 9, YEL, 260) : burst(830, 640, l, -8, YEL, 260) + burst(240, 760, l, 12, ORG, 240) + burst(880, 820, l, 24, "#ff4a6a", 260) + burst(220, 600, l, 36, YEL, 240) + burst(800, 700, l, 48, ORG, 260));
   s += balClose(l, { s: 2.5, hy: 900, mouth: "press", brow: 0.1, look: b === 2 ? [-8, 0] : [0, 0] });
   return c.open + s + c.close + SHADE(700, 0.4); }
 
@@ -110,7 +110,7 @@ function shirtLift(u, rev) { const top = lerp(1700, 1060, u);
     `<rect x="310" y="${f2(top - 70)}" width="460" height="90" rx="40" fill="#8ec5ea" stroke="#2a5a7a" stroke-width="6"/>`; }
 
 // ---------- 5 · 6–1 em Old Trafford: placar girando, torcedores de vermelho indo embora ----------
-function shSix(l, len) { const cnt = Math.min(6, 1 + Math.floor(l / 7)), c = camBlock(l, len, [{ s0: 1.0, s1: 1.12 }], 540, 1100);
+function shSix(l, len) { const kc = Math.round(len * 0.55), cl = l >= kc, cnt = Math.min(6, 1 + Math.floor(l / 7)), c = cl ? camBlock(l - kc, len - kc, [{ s0: 1.8, s1: 1.9 }], 540, 1050) : camBlock(l, kc, [{ s0: 1.0, s1: 1.12 }], 540, 1100);
   let s = pitch("bgS") + `<g transform="translate(540 1050)"><rect x="-380" y="-150" width="760" height="300" rx="20" fill="#0b0d14" stroke="#5a5f6a" stroke-width="8"/><text x="-150" y="50" font-family="Barlow Condensed" font-weight="800" font-size="150" text-anchor="middle" fill="#d8263a">1</text><text x="0" y="40" font-family="Barlow Condensed" font-weight="800" font-size="110" text-anchor="middle" fill="#9a9aa0">–</text><text x="150" y="50" font-family="Barlow Condensed" font-weight="800" font-size="150" text-anchor="middle" fill="#8ec5ea">${cnt}</text></g>`;
   for (let i = 0; i < 6; i++) { const R = rng(600 + i), x = (R() * 1080 + l * (3 + R() * 3) * (i % 2 ? 1 : -1) + 2000) % 1080; s += `<circle cx="${f2(x)}" cy="${f2(1500 + R() * 200)}" r="26" fill="#c8102e"/><rect x="${f2(x - 24)}" y="${f2(1526 + R() * 200)}" width="48" height="80" rx="14" fill="#c8102e"/>`; }
   return c.open + s + c.close + SHADE(720, 0.35) + board("CITY 6–1 · OLD TRAFFORD", l - 2, 1700, YEL); }

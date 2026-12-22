@@ -122,11 +122,11 @@ function shSeason(l, len) { const c = camBlock(l, len, [{ s0: 1.0, s1: 1.12 }], 
   return c.open + s + c.close + SHADE(720, 0.3) + tag("SEASON OVER", l - 6, 1720, "#9ac8ff"); }
 
 // ---------- 8 · dois anos antes: final perdida em Paris (flashback, azulado) ----------
-function shParis(l, len) { const c = camBlock(l, len, [{ s0: 1.0, s1: 1.1 }], 540, 950);
+function shParis(l, len) { const kc = Math.round(len * 0.5), cl = l >= kc, c = cl ? camBlock(l - kc, len - kc, [{ s0: 1.6, s1: 1.75, y0: 0, y1: -30 }], 540, 800) : camBlock(l, kc, [{ s0: 1.0, s1: 1.15, x0: -30, x1: 30 }], 540, 950);
   return c.open + bg("bgP", "#2a3a5a", "#06080e") + `<g filter="url(#sat4)">` + r9Close(l, { M: C.r9y, mouth: "press", brow: -0.8, look: [0, 10] }) + `</g><rect width="1080" height="1920" fill="#3a6ad0" fill-opacity="0.12"/>` + c.close + SHADE(700, 0.4) + tag("PARIS · 1998", l - 4, 1720, "#9ac8ff"); }
 
 // ---------- 9 · duelo: R9 × silhueta 7 ----------
-function shDuel(l, len) { const kc = Math.round(len * 0.5), sw = l >= kc, c = camBlock(sw ? l - kc : l, sw ? len - kc : kc, [{ s0: sw ? 1.6 : 1.0, s1: sw ? 1.7 : 1.08 }], 540, sw ? 1000 : 1100);
+function shDuel(l, len) { const kc = Math.round(len * 0.5), sw = l >= kc, c = camBlock(sw ? l - kc : l, sw ? len - kc : kc, [{ s0: sw ? 1.6 : 1.0, s1: sw ? 1.8 : 1.1, x0: sw ? 40 : -30, x1: sw ? -40 : 30 }], 540, sw ? 1000 : 1100);
   let s = `<rect width="540" height="1920" fill="${sw ? "#a88a00" : "#f7d117"}"/><rect x="540" width="540" height="1920" fill="${sw ? "#14161c" : "#3a3d48"}"/>`;
   s += whoV("front", { armL: [20, 10], armR: [20, 10], face: { mouth: "grin", brow: 0.4 } }, C.r9b, 270, 1980, 1.3) + `<g filter="url(#silDark)">` + who("back", { armL: [20, 10], armR: [20, 10] }, C.cr, 810, 1980, 1.3) + `</g><text x="810" y="1360" font-family="Barlow Condensed" font-weight="800" font-size="200" text-anchor="middle" fill="none" stroke="#f4f4f0" stroke-width="6">7</text>`;
   s += `<rect x="534" y="0" width="12" height="1920" fill="#f4f4f0"/>`;

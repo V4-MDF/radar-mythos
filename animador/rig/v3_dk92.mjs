@@ -73,11 +73,11 @@ function shot(l, len, o) { const kick = o.kick ?? 10, fly = o.fly ?? 14, uu = (l
 
 // ---------- 0 · gancho = capa: Schmeichel gritando, braços em estrela, troféu. A cada 0,5 s: braços abrem → grito → troféu treme → push-in nas luvas ----------
 function shHook(l, len, o = {}) { const end = !!o.end, b = end ? 1 : Math.min(4, Math.floor(l / 12));
-  const open = end ? 1 : b === 0 ? lerp(0.6, 1, BZ.out(clamp(l / 10))) : 1, S = 2.4, hy = 820;
+  const open = end ? lerp(1, 0.6, BZ.io(clamp((l - (len - 12)) / 11))) : b === 0 ? lerp(0.6, 1, BZ.out(clamp(l / 10))) : 1, S = 2.4, hy = 820;
   const push = end ? 1.0 + 0.15 * (1 - BZ.io(clamp(l / len))) : b < 3 ? 1.0 + 0.04 * BZ.io(clamp(l / 36)) : b === 3 ? 1.04 + 0.28 * BZ.io(clamp((l - 36) / 9)) : 1.32 - 0.22 * BZ.io(clamp((l - 48) / Math.max(1, len - 48)));
   const c = camBlock(l, len, [{ s0: push, s1: push }], 540, b >= 3 ? 1350 : 1000);
   let s = bg("bgH", "#b0182a", "#3a0408") + glow(540, 1000, 600, 600, 0.35, "#ffd070", "h");
-  s += face(C.sch, { mouth: b >= 1 || end ? "shout" : "open", brow: 0.9, look: [0, 0] }, l, { s: S, hy, armL: [lerp(60, 105, open), lerp(40, 0, open)], armR: [lerp(60, 105, open), lerp(40, 0, open)], handL: "open", handR: "open" });
+  s += face(C.sch, { mouth: end ? (l > len - 8 ? "open" : "shout") : b >= 1 ? "shout" : "open", brow: 0.9, look: [0, 0] }, l, { s: S, hy, armL: [lerp(60, 105, open), lerp(40, 0, open)], armR: [lerp(60, 105, open), lerp(40, 0, open)], handL: "open", handR: "open" });
   const sh = b === 2 ? 6 * Math.sin(l * 2.2) : 0;
   s += trophy(540 + sh, 1540, 1.5, sh * 0.6) + glove(400, 1480, 1.0, -20) + glove(680, 1480, 1.0, 20);
   return c.open + s + c.close + SHADE(700, 0.4); }

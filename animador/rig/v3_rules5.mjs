@@ -18,7 +18,7 @@ const QA = SEG[SEG.length - 1][0], QB = SEG[SEG.length - 1][1];
 export const N = q(QB) + Math.round(1.2 * 24);
 export const TL = { N, starts: SEG.map(([a]) => q(a)), ends: SEG.map(([, b]) => q(b)), qOn: q(QA) - 6, loopAt: N, virada: q(SEG[5][0]), silence: [q(SEG[4][1]) + 2, q(SEG[5][0]) - 2], T: {} };
 export const FREEZE = [];
-export const HOLDS = [[q(SEG[6][0]) - 32, q(SEG[6][0]) - 14]];
+export const HOLDS = [[q(SEG[6][0]) - 32, q(SEG[6][0]) - 3]];
 export let DOODLE = 0;
 const C = castL1Plain("p144_rules");
 const lerp = (a, b, u) => a + (b - a) * u;
@@ -62,10 +62,11 @@ const messiUp = (l, x, y, s, f = {}) => whoV("front", { armL: [168, 4], armR: [1
 
 // ---------- 0 · gancho = capa: Messi com a bola acima da cabeça (lateral), cara de espanto ----------
 function shHook(l, len, o = {}) { const end = !!o.end, b = end ? 0 : Math.min(4, Math.floor(l / 12));
+  if (!end && l >= 50) { const k = l - 50, c = camBlock(k, len - 50, [{ s0: 2.0, s1: 2.15 }], 540, 1080); return c.open + bg("bgH", "#1f5a2a", "#04140a") + messiUp(l, 540, 2260, 1.55, { look: [0, -4], mouth: "o" }) + ball(540, 720 + 6 * Math.sin(l * 0.3), 78) + c.close + SHADE(700, 0.4); }
   const push = end ? 1.0 + 0.1 * (1 - BZ.io(clamp(l / len))) : b < 2 ? 1.0 + 0.05 * BZ.io(clamp(l / 24)) : b === 2 ? 1.05 + 0.25 * BZ.io(clamp((l - 24) / 10)) : 1.3 - 0.2 * BZ.io(clamp((l - 36) / Math.max(1, len - 36)));
   const c = camBlock(l, len, [{ s0: push, s1: push }], 540, 1000);
   let s = bg("bgH", "#1f5a2a", "#04140a") + `<rect y="1600" width="1080" height="14" fill="#f4f4f0" opacity="0.8"/>` + messiUp(l, 540, 2260, 1.55, { look: b === 1 ? [-8, 0] : [0, -4] }) + ball(540, 720 + 6 * Math.sin(l * 0.3), 78);
-  const badge = end ? 1 : clamp((l - 6) / 6);
+  const badge = end ? clamp((len - 2 - l) / 8) : clamp((l - 6) / 6);
   return c.open + s + c.close + SHADE(700, 0.4) + `<g transform="translate(900 1520) rotate(8) scale(${f2(0.7 + 0.3 * BZ.out(badge))})" opacity="${f2(badge)}"><rect x="-150" y="-60" width="300" height="120" rx="20" fill="${YEL}"/><text y="26" font-family="Barlow Condensed" font-weight="800" font-size="72" text-anchor="middle" fill="#0b0d14">#5 → #1</text></g>`; }
 
 // ---------- 1 · #5: lateral direto na rede → tiro de meta ----------
@@ -105,6 +106,8 @@ function shTwo(l, len) { const kc = Math.round(len * 0.6);
 
 // ---------- 5 · #1: gol direto do pontapé inicial vale (proibido até 1997) → freeze no 1997 ----------
 function shOne(l, len) { const kH = len - 30, hold = l >= kH && l < kH + 18, kick = 14;
+  if (l >= kick + 30 && l < kH) { const k = l - kick - 30, c = camBlock(k, kH - kick - 30, [{ s0: 1.6, s1: 1.7 }], 540, 860);
+    return c.open + pitch("bgK2") + goalNet(Math.exp(-(k + 8) / 8)) + ball(600, GY + 40, 16) + c.close + SHADE(720, 0.35) + num(1, 20, LIME) + board("KICK-OFF GOAL: YES", 20, 1700, LIME); }
   if (l < kH) { const u = clamp((l - kick) / 22), c = camBlock(l, kH, [{ s0: 1.0, s1: 1.12 }], 540, 1300);
     let s = pitch("bgK") + goalNet(u >= 1 ? Math.exp(-(l - kick - 22) / 8) : 0) + `<ellipse cx="540" cy="1700" rx="420" ry="120" stroke="#f4f4f0" stroke-width="8" fill="none"/><circle cx="540" cy="1700" r="10" fill="#f4f4f0"/>`;
     s += whoV("front", l < kick ? { armL: [60, 0], armR: [60, 0], face: { mouth: "press", brow: 0.8 } } : { armL: [120, 0], armR: [40, -40], face: { mouth: "shout", brow: 0.9 } }, C.me, 480, 1900, 1.05) + ball(lerp(560, 600, u), lerp(1700, GY - 10, u) - 500 * Math.sin(Math.PI * u), lerp(30, 16, u));
@@ -115,7 +118,7 @@ function shOne(l, len) { const kH = len - 30, hold = l >= kH && l < kH + 18, kic
 
 // ---------- 6 · qual você sabia? → volta ao Messi do quadro 0 ----------
 function shOut(l, len) { const kE = len - 28; if (l >= kE) return shHook(l - kE, 28, { end: true });
-  const c = camBlock(l, kE, [{ s0: 1.12, s1: 1.0 }], 540, 1000);
+  const kc = Math.round(kE * 0.5), cl = l >= kc, c = cl ? camBlock(l - kc, kE - kc, [{ s0: 1.5, s1: 1.4 }], 540, 1000) : camBlock(l, kc, [{ s0: 1.12, s1: 1.0 }], 540, 1000);
   let s = bg("bgQ", "#1f5a2a", "#04140a") + `<rect y="1600" width="1080" height="14" fill="#f4f4f0" opacity="0.8"/>` + messiUp(l, 540, 2260, 1.55, { mouth: "smile", brow: 0.6, look: [0, -4] }) + ball(540, 720 + 6 * Math.sin(l * 0.3), 78);
   const row = [5, 4, 3, 2, 1].map((n, i) => { const u = BZ.out(clamp((l - i * 4) / 6)); return `<g transform="translate(${180 + i * 180} 1480) scale(${f2(0.5 + 0.5 * u)})" opacity="${f2(u)}"><circle r="74" fill="#0b0d14" stroke="${n === 1 ? LIME : YEL}" stroke-width="8"/><text y="36" font-family="Barlow Condensed" font-style="italic" font-weight="800" font-size="100" text-anchor="middle" fill="${n === 1 ? LIME : YEL}">#${n}</text></g>`; }).join("");
   return c.open + s + c.close + SHADE(700, 0.35) + row + board("DID WE MISS ONE?", l - 10, 1700, YEL); }
