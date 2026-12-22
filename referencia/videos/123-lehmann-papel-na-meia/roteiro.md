@@ -12,7 +12,7 @@
 | 0–2 s | Lehmann hid a secret in his sock. | SECRET IN HIS SOCK | Primeiro frame; zoom no papel saindo da meia | Papel amassando + torcida abafada |
 | 2–5 s | World Cup 2006. Germany against Argentina. Penalties. | PENALTIES | Lehmann de frente caminhando para o gol; Messi de frente no banco, de agasalho, sem entrar | Tambor grave |
 | 5–9 s | Before every kick, he pulled out a tiny paper. | 👀 | Lehmann desdobra o papel, lê, vira para o batedor | Clique + "hmm" cômico |
-| 9–13 s | His coaches had written where each Argentine would shoot. | WHERE THEY SHOOT | Close no papel a lápis com setas ← → (sem nomes legíveis), papel úmido de suor | Rabisco de lápis |
+| 9–13 s | His coach had written where Argentina's shooters like to aim. | WHERE THEY SHOOT | Close no papel a lápis com setas ← → (sem nomes legíveis), papel úmido de suor | Rabisco de lápis |
 | 13–16 s | He saved Ayala. The paper looked like magic. | SAVED | Lehmann voa e defende; papel brilha | Defesa + estouro de torcida |
 | 16–19 s | Then Cambiasso stepped up. Lehmann read the paper again... | CAMBIASSO? | Cambiasso de frente vindo para a bola; Lehmann lendo devagar, encarando | 0,5 s de silêncio |
 | 19–21 s | Saved. Germany through. | SAVED AGAIN | Defesa; freeze ~18 quadros | Explosão de torcida |

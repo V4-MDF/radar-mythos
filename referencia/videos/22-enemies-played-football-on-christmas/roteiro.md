@@ -26,7 +26,7 @@
 Nota: tema datado (24/12) mantido. Não há ponte factual com megastar (Messi/Ronaldo etc.); a ligação mais forte conferida é o filme da UEFA de 2014 com Bale e Rooney lendo cartas, usada no meio, não no gancho. Pergunta final mantida como "match or myth" (lado a escolher, sem megastar), por respeito ao tema.
 
 Comentário fixado: "Christmas 1914: real match, or beautiful myth?"
-Título: "Did Enemy Soldiers Really Play Football at Christmas? 🎄 #shorts"
+Título: "Did Enemies Really Play Football at Christmas? 🎄 #shorts"
 Legenda (YouTube e TikTok):
 Did enemy soldiers really play football at Christmas?
 Send this to a fan who believes football once stopped a war
