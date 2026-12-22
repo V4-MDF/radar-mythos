@@ -58,7 +58,7 @@ const peClose = (l, o = {}) => face(C.pele, { mouth: o.mouth ?? "smile", brow: o
 // ---------- 0 · gancho = capa: a finta. A cada 0,5 s: corpo pende → olhos para o outro lado → bola passa → push-in no sorriso ----------
 function shHook(l, len, o = {}) { const end = !!o.end, b = end ? 0 : Math.min(4, Math.floor(l / 12));
   const lean = end ? 1 : b === 0 ? 0.6 + 0.4 * BZ.out(clamp(l / 10)) : 1, look = b >= 1 || end ? [10, 0] : [0, 0];
-  const push = end ? 1.0 + 0.1 * (1 - BZ.io(clamp(l / len))) : b < 3 ? 1.0 + 0.1 * BZ.io(clamp(l / 36)) : 1.05 + 0.3 * BZ.io(clamp((l - 36) / 9)) - (b >= 4 ? 0.25 * BZ.io(clamp((l - 48) / Math.max(1, len - 48))) : 0);
+  const push = end ? 1.0 + 0.1 * (1 - BZ.io(clamp(l / len))) : b < 3 ? 1.0 + 0.1 * clamp(l / 36) : 1.05 + 0.3 * BZ.io(clamp((l - 36) / 9)) - (b >= 4 ? 0.25 * BZ.io(clamp((l - 48) / Math.max(1, len - 48))) : 0);
   const c = camBlock(l, len, [{ s0: push, s1: push }], 540, b >= 3 && !end ? 980 : 950);
   let s = bg("bgH", "#0e7a4a", "#02200e") + glow(540, 900, 560, 520, 0.35, "#f7e070", "h") + peClose(l, { rot: -10 * lean, look, mouth: "grin" });
   const bu = end ? 0 : b === 2 ? clamp((l - 24) / 12) : b > 2 ? 1 : 0;
@@ -76,7 +76,7 @@ function shPass(l, len) { const kW = q(T.watch) - S.pass;
   if (l < kW) { const u = BZ.io(clamp(l / kW)), bx = lerp(180, 900, u), by = lerp(1820, 1250, u), c = camBlock(l, kW, [{ s0: 1.3, s1: 1.3, x0: 300, x1: -300 }], 540, 1500);
     let s = pitch("bgP") + `<path d="M180,1820 L${f2(bx)},${f2(by)}" stroke="#f4f4f0" stroke-width="10" stroke-dasharray="30 24" opacity="0.7"/>` + whoV("front", { armL: [60, 0], armR: [40, -40], face: { mouth: "press", brow: 0.6 } }, C.tos, 180, 1900, 0.9) + ball(bx, by, 30);
     return c.open + s + c.close + SHADE(720, 0.35) + tag("THE PASS", l - 4, 1720, YEL); }
-  const k = l - kW, c = camBlock(k, len - kW, [{ s0: 1.5, s1: 1.6 }], 540, 850);
+  const k = l - kW, c = camBlock(k, len - kW, [{ s0: 1.4, s1: 1.7, y0: 20, y1: -30 }], 540, 850);
   return c.open + bg("bgK", "#3a3d44", "#0c0d10") + face(C.maz, { mouth: "press", brow: 0.9, look: [0, 0] }, l, { s: 2.9, hy: 760, armL: [6, -100], armR: [6, -100] }) + c.close + SHADE(700, 0.35) + tag("THE KEEPER", k - 2, 1720, YEL); }
 
 // ---------- 3 · Mazurkiewicz dispara para fora da área; Pelé chega antes ----------
@@ -103,7 +103,7 @@ function shSplit(l, len) { const kc = Math.round(len * 0.5), sw = l >= kc, u = B
 
 // ---------- 6 · o goleiro congelado, olhando para o lado errado (freeze) → "it's not over" ----------
 function shFrozen(l, len) { const kF = q(T.frozen) - S.froz, kO = q(T.over) - S.froz, hold = l >= kF && l < kF + 18, lt = hold ? kF : l >= kF + 18 ? l - 18 : l;
-  if (l < kO) { const c = camBlock(lt, kO - 18, [{ s0: 1.0, s1: 1.18 }], 540, 900);
+  if (l < kO) { const c = camBlock(lt, kO - 18, [{ s0: 1.0, s1: 1.3, x0: 0, x1: 30 }], 540, 900);
     let s = bg("bgF", "#3a3d44", "#0c0d10") + face(C.maz, { mouth: "o", brow: 0.9, look: [12, 0] }, lt, { s: 2.9, hy: 760, rot: 8, armL: [60, 20], armR: [60, 20] });
     if (hold) s += `<rect width="1080" height="1920" fill="#9ac8ff" fill-opacity="0.12"/>`;
     return c.open + s + c.close + SHADE(700, 0.35) + tag("FROZEN", l - 4, 1720, "#9ac8ff"); }
