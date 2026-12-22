@@ -4,6 +4,7 @@ import { M0523, SCP0203, RMA1617 } from "./kits3.mjs";
 import { PSG1314, AND1314, BRA50, URU50, BRA54, ZAI74, REF74, JUV0809, JUV0809C, RMA0809, CMR90, COL90, CAR99, PLY99, TEE_CREAM, SHIRT_DAD, BRA58, SWE58, MIL63W, MIL03W, MILHOME, MILHOME3, GRA92, BAR0405, CARDIGAN, TRACK, BRA14NEY, BRA14, BRA14C, GER14A, HOODIE, POR22, POR22CR, POR22GR, SUI22A, FRA31, ENG31, BRA70, ENG70, FRA02, KOR02, POR16CR, POR16CRX, POR16ED, POR16N, FRA16, MEDIC, ARG66, ENG66, REF66, FRA06Z, FRA06, ITA06, ENG06, WHT94, BRA94, ITA82, WHU96, WHU96_16, WHU96_10, KITMAN, REDG, BRA02A, BRA02A0, NOR9, SKY9, RED7, TEENAVY, CRO98AZ, SEN02, LIV05C, DEP04, ARG22, THOBE } from "./kits5.mjs";
 import { BAR8283, RMA8283, MUN9899, BAY99, BAY2223, TEE_YEL, COACH, SUIT, REF, gk, POR04, POR16, GRE04, BRA21, ARG21 } from "./kits4.mjs";
 import { player } from "./chars.mjs";
+import { KHAKI14, FGREY14, SKY10, DEN92, NED92, GER92, FRA92 } from "./kits6.mjs";
 const team = (kit, list) => Object.fromEntries(Object.entries(list).map(([k, t]) => [k, { kit, ...t }]));
 export const CASTS_L1 = {
   r5_dortmund: { title: "DORTMUND × MAINZ · 27/05/2023 · AS CAMISETAS JÁ IMPRESSAS", groups: [
@@ -528,3 +529,45 @@ CASTS_L1.p116_zlatan = { title: "ZLATAN × WENGER", groups: [
     zlA: { kit: WHT94, number: " ", label: "ZLATAN (Ajax, branco liso)", skin: "clara", hair: "escuro", style: "curto", build: AD52 } }],
   ["Arsenal", { wen: { kit: SUIT("#2a2420", "#3a3430"), label: "WENGER", skin: "clara", hair: "grisalho", style: "curto", build: { ...AD52, sy: 1.08 }, note: "alto, magro, sobretudo comprido" } }],
   ["outros", { messi: { kit: ARG22, label: "MESSI (silhueta)", skin: "clara", hair: "castanho", style: "medio", beard: "barba", build: AD52 } }] ] };
+// #117 · Kaká pede ao Milan para não receber: Kaká adulto de listras rubro-negras lisas (sem escudo, sem número), dirigente genérico de terno, torcedores genéricos, silhueta de camisa 7.
+CASTS_L1.p117_kaka = { title: "KAKÁ · NO SALARY", groups: [
+  ["Kaká", { ka: { kit: MILHOME, label: "KAKÁ (Milan, 2013)", skin: "clara", hair: "escuro", style: "curto", beard: "rala", build: AD52, note: "rosto fino, barba rala, sorriso contido" },
+    kaT: { kit: SHIRT_DAD, label: "KAKÁ (à paisana)", skin: "clara", hair: "escuro", style: "curto", beard: "rala", build: AD52 } }],
+  ["Milan", { dir: { kit: SUIT("#7a1c2b", "#2a2c32"), label: "DIRIGENTE (genérico)", skin: "clara", hair: "grisalho", style: "calvo", build: AD52, note: "terno escuro, gravata vermelha" },
+    fan1: { kit: MILHOME, label: "TORCEDOR 1", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    fan2: { kit: TEE_CREAM, label: "TORCEDORA 2", skin: "media", hair: "escuro", style: "longo", build: AD52 } }],
+  ["outros", { cr: { kit: RED7, label: "CRISTIANO (silhueta 7)", skin: "media", hair: "escuro", style: "espetado", build: AD52 } }] ] };
+// #113 · quiz México 1986: só silhuetas chapadas (jogador azul-celeste sem rosto/nome/número; marcadores e goleiro em sombra cinza).
+CASTS_L1.p113_quiz = { title: "QUIZ · MEXICO 1986", groups: [
+  ["silhuetas", { hero: { kit: TEE_CREAM, label: "JOGADOR (silhueta)", skin: "media", hair: "escuro", style: "afro", build: { head: 0.9, arm: 1.1, sx: 1.12, sy: 1.08, adult: 1 } },
+    d1: { kit: TEE_CREAM, label: "MARCADOR (sombra)", skin: "clara", hair: "loiro", style: "curto", build: AD52 },
+    d2: { kit: TEE_CREAM, label: "MARCADOR 2 (sombra)", skin: "clara", hair: "castanho", style: "medio", build: AD52 },
+    gk: { kit: TEE_CREAM, label: "GOLEIRO (sombra)", skin: "clara", hair: "escuro", style: "curto", build: { ...AD52, sy: 1.3 } } }] ] };
+// #22 · trégua de Natal 1914: soldado britânico (gorro de lã, bigode) e alemão (capacete com ponta desenhado na cena), oficial alemão, Bale e Rooney de terno (2014).
+CASTS_L1.p22_natal = { title: "CHRISTMAS TRUCE 1914", groups: [
+  ["1914", { brit: { kit: KHAKI14, label: "SOLDADO BRITÂNICO", skin: "clara", hair: "castanho", style: "curto", beard: "bigode", build: AD52, note: "bochechas vermelhas de frio" },
+    brit2: { kit: KHAKI14, label: "SOLDADO BRITÂNICO 2", skin: "clara", hair: "ruivo", style: "curto", build: AD52 },
+    ger: { kit: FGREY14, label: "SOLDADO ALEMÃO", skin: "clara", hair: "loiro", style: "curto", beard: "bigode", build: AD52 },
+    ger2: { kit: FGREY14, label: "SOLDADO ALEMÃO 2", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    off: { kit: FGREY14, label: "OFICIAL ALEMÃO", skin: "clara", hair: "grisalho", style: "calvo", beard: "bigode", build: AD52 } }],
+  ["2014", { bale: { kit: SUIT("#1c1d22", "#22252c"), label: "BALE (terno)", skin: "clara", hair: "castanho", style: "coque", beard: "barba", build: AD52, note: "coque, barba cheia" },
+    rooney: { kit: SUIT("#1c1d22", "#22252c"), label: "ROONEY (terno)", skin: "clara", hair: "castanho", style: "raspado", build: AD52, note: "rosto largo, cabelo bem curto" } }] ] };
+// #118 · snood: Tevez (City 2010, celeste liso), Nasri e Balotelli genéricos de celeste liso, dirigentes de terno, mão rival.
+CASTS_L1.p118_snood = { title: "SNOOD BANNED", groups: [
+  ["City 2010", { tev: { kit: SKY10, label: "TEVEZ", skin: "media", hair: "escuro", style: "curto", build: AD52, note: "rosto largo, olhar desafiador" },
+    nas: { kit: SKY10, label: "NASRI", skin: "media", hair: "preto", style: "raspado", build: AD52 },
+    bal: { kit: SKY10, label: "BALOTELLI", skin: "negra", hair: "preto", style: "raspado", build: AD52, note: "moicano curto" } }],
+  ["outros", { suit1: { kit: SUIT("#2a2d34", "#2f333b"), label: "DIRIGENTE 1", skin: "clara", hair: "grisalho", style: "calvo", build: AD52 },
+    suit2: { kit: SUIT("#7a1c2b", "#2a2c32"), label: "DIRIGENTE 2", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    riv: { kit: KHAKI14, label: "RIVAL (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 } }] ] };
+// #72 · Dinamarca Euro 92: Schmeichel (goleiro, camisa lisa verde), jogadores dinamarqueses de vermelho liso, Van Basten de laranja liso, Laudrup à paisana, Buffon (goleiro, cinza liso).
+CASTS_L1.p72_dk92 = { title: "DENMARK · EURO 92", groups: [
+  ["Dinamarca", { sch: { kit: gk("#2ab07a", "#0e4a30", " "), label: "SCHMEICHEL", skin: "clara", hair: "loiro", style: "curto", build: { ...AD52, sx: 1.24, sy: 1.26 }, note: "queixo largo, enorme" },
+    jen: { kit: DEN92, label: "JOHN JENSEN", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    vil: { kit: DEN92, label: "KIM VILFORT", skin: "clara", hair: "loiro", style: "medio", build: AD52 },
+    dk3: { kit: DEN92, label: "DINAMARCA 3", skin: "clara", hair: "loiro", style: "curto", beard: "bigode", build: AD52 },
+    lau: { kit: SHIRT_DAD, label: "M. LAUDRUP (casa)", skin: "clara", hair: "escuro", style: "medio", build: AD52 } }],
+  ["rivais", { vb: { kit: NED92, label: "VAN BASTEN", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    ger: { kit: GER92, label: "ALEMANHA", skin: "clara", hair: "loiro", style: "curto", build: AD52 },
+    fra: { kit: FRA92, label: "FRANÇA", skin: "media", hair: "escuro", style: "curto", build: AD52 },
+    buf: { kit: gk("#5a5f6a", "#2a2d34", " "), label: "BUFFON", skin: "clara", hair: "castanho", style: "longo", build: AD52 } }] ] };
