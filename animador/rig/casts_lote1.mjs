@@ -512,3 +512,19 @@ CASTS_L1.p96_barbados = { title: "BARBADOS × GRANADA 1994", groups: [
     g2: { kit: RED7, number: "11", label: "GRANADA 11", skin: "negra", hair: "preto", style: "raspado", build: AD52 },
     coach: { kit: SUIT("#2a2d34", "#3a3d44"), label: "TÉCNICO DE GRANADA (genérico)", skin: "negra", hair: "grisalho", style: "curto", build: AD52 } }],
   ["Euro 2000", { zid: { kit: FRA02, number: "10", label: "ZIDANE", skin: "media", hair: "escuro", style: "careca", build: AD52 } }] ] };
+// #90 · ranking gols de goleiro: Beckham jovem de vermelho liso sem número (franja loira); goleiros genéricos com camisas lisas de cores diferentes (não retratos); Howard careca com barba.
+CASTS_L1.p90_goleiros = { title: "GOLS DE GOLEIRO · RANKING", groups: [
+  ["Beckham", { beck: { kit: RED7, number: " ", label: "BECKHAM (jovem)", skin: "clara", hair: "loiro", style: "medio", build: AD52, note: "franja loira" } }],
+  ["goleiros", { gkHook: { kit: gk("#b8f135", "#14161c"), label: "GOLEIRO (gancho, genérico)", skin: "media", hair: "escuro", style: "curto", build: AD52 },
+    lon: { kit: gk("#2b6a3a", "#14161c"), label: "LONERGAN (genérico)", skin: "clara", hair: "castanho", style: "curto", build: AD52 },
+    rob: { kit: gk("#f2c40c", "#14161c"), label: "ROBINSON (genérico)", skin: "clara", hair: "castanho", style: "raspado", build: AD52 },
+    how: { kit: gk("#5a5f6a", "#14161c"), label: "HOWARD (genérico)", skin: "clara", hair: "escuro", style: "calvo", beard: "barba", build: AD52 },
+    beg: { kit: gk("#14161c", "#14161c"), label: "BEGOVIĆ (genérico)", skin: "clara", hair: "escuro", style: "curto", build: AD52 },
+    king: { kit: gk("#e85a1a", "#14161c"), label: "KING (genérico)", skin: "clara", hair: "castanho", style: "curto", beard: "rala", build: AD52 },
+    rival: { kit: gk("#2a5ad8", "#14161c"), label: "GOLEIRO RIVAL (genérico)", skin: "media", hair: "preto", style: "curto", build: AD52 } }] ] };
+// #116 · Zlatan × Wenger: Zlatan jovem (19) de celeste liso; Wenger de sobretudo comprido, grisalho; Zlatan em branco liso (Ajax, sem escudo); Messi em silhueta.
+CASTS_L1.p116_zlatan = { title: "ZLATAN × WENGER", groups: [
+  ["Zlatan", { zl: { kit: SKY9, number: " ", label: "ZLATAN (19)", skin: "clara", hair: "escuro", style: "curto", build: AD52, note: "nariz marcante, maxilar longo" },
+    zlA: { kit: WHT94, number: " ", label: "ZLATAN (Ajax, branco liso)", skin: "clara", hair: "escuro", style: "curto", build: AD52 } }],
+  ["Arsenal", { wen: { kit: SUIT("#2a2420", "#3a3430"), label: "WENGER", skin: "clara", hair: "grisalho", style: "curto", build: { ...AD52, sy: 1.08 }, note: "alto, magro, sobretudo comprido" } }],
+  ["outros", { messi: { kit: ARG22, label: "MESSI (silhueta)", skin: "clara", hair: "castanho", style: "medio", beard: "barba", build: AD52 } }] ] };
