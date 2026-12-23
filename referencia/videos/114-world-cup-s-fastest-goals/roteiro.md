@@ -1,6 +1,6 @@
 # #114 · world-cup-s-fastest-goals
 
-[18/12 04:05 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, atualizado 2026-12-18 03:07:41; brief 11 aplicado, tarefa 238). Grade: 2026-12-26 11:00 UTC.
+[23/12 00:40 · roteirista-agendado] Espelho do Supabase (content_queue, status roteiro, 23/12). Sem data na grade.
 
 ## script_md
 
@@ -23,7 +23,7 @@
 **LOOP:** "Eleven seconds. Hakan Şükür. Not Messi. Not Ronaldo." → "Fastest World Cup goal ever? Not Messi. Not Ronaldo."
 
 Comentário fixado: "Did we forget someone? Name him."
-Título: "Not Messi, Not Ronaldo: Fastest World Cup Goal? Wait for #1"
+Título: "The Fastest World Cup Goal Ever? Wait for #1 ⏱️ #shorts"
 Legenda (YouTube e TikTok):
 Fastest World Cup goal ever: not Messi, not Ronaldo. So who?
 Send this to a World Cup fan who always misses kickoff
